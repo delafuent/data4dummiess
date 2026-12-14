@@ -1,0 +1,167 @@
+critic_scores rows: 62900
+by source x method:
+source           method                                  
+metacritic       Metacritic                                      1
+                 Metascore                                   10779
+                 Rotten Tomatoes average of rated reviews        1
+                 average                                         5
+                 weighted average                                1
+                 NaN                                           571
+rotten_tomatoes  Audience reception                              1
+                 Popcornmeter score                              9
+                 Rotten Tomatoes average of rated reviews    24519
+                 Tomatometer score                           26936
+                 audience                                        1
+                 NaN                                            76
+unparsed scores: 54
+examples raw:
+source
+metacritic         [50/100, 44/100, 36/100, 84/100, 55/100, 89/10...
+rotten_tomatoes            [14%, 50%, 92%, 63%, 82%, 100%, 77%, 97%]
+
+matched films (>=1000 votes, metascore): 10236  with tomatometer too: 10020
+year range: 1930-2025; by decade:
+year
+1930      34
+1940      64
+1950     120
+1960     181
+1970     310
+1980     652
+1990    1168
+2000    2863
+2010    3086
+2020    1758
+corr(imdb, metascore) = 0.713
+median imdb*10 = 66.0, median metascore = 60.0, median gap = 6.0, mean gap = 6.51
+share audience > critics by 10+: 0.403; critics > audience by 10+: 0.111; within 10: 0.486
+sd imdb*10 = 9.18, sd metascore = 17.98
+
+imdb*10 by metascore bin:
+ mbin    n  p25  median  p75
+ 10.0  183 37.5    46.0 54.5
+ 20.0  399 48.0    54.0 59.0
+ 30.0  959 52.5    57.0 61.0
+ 40.0 1561 57.0    62.0 65.0
+ 50.0 1928 60.0    64.0 68.0
+ 60.0 2081 64.0    68.0 72.0
+ 70.0 1760 67.0    71.0 75.0
+ 80.0 1046 71.0    74.0 77.0
+ 90.0  319 75.0    78.0 81.0
+
+gap by genre (n>=150):
+                n  median_gap  mean_gap  median_imdb  median_meta
+genre                                                            
+Documentary   379        -1.0      -0.2         75.0         76.0
+History       477         3.0       3.9         71.0         67.0
+War           262         3.0       4.3         71.0         69.0
+Drama        6117         4.0       4.5         68.0         64.0
+Biography     856         4.0       4.9         70.0         65.0
+Music         376         5.0       4.8         68.0         64.0
+Animation     480         5.0       4.6         69.0         65.0
+Horror       1136         6.0       7.1         60.0         54.0
+Mystery      1068         6.0       6.9         64.0         58.0
+Romance      1762         7.0       6.8         66.0         58.0
+Thriller     1604         7.0       7.6         64.0         57.0
+Crime        1930         7.0       8.1         66.0         58.0
+Sci-Fi        676         8.0       8.0         63.0         55.0
+Comedy       3460         8.0       8.2         64.0         56.0
+Adventure    1674         8.0       8.5         65.0         56.0
+Family        432         9.0       8.2         63.0         53.0
+Fantasy       709         9.0       8.7         63.0         53.0
+Sport         214        10.0       9.7         69.0         59.0
+Action       2094        11.0      11.5         63.0         51.0
+
+gap by release decade:
+         n  median_gap  median_imdb  median_meta
+year                                            
+1930    34       -11.5         77.0         90.5
+1940    64        -9.0         75.5         86.0
+1950   120        -7.0         76.0         83.0
+1960   181        -2.0         74.0         75.0
+1970   310         2.0         71.0         68.0
+1980   652         8.0         67.0         58.0
+1990  1168         8.0         67.0         58.5
+2000  2863         9.0         66.0         56.0
+2010  3086         6.0         66.0         59.0
+2020  1758         1.0         64.0         63.0
+
+gap by number of imdb ratings:
+             n  median_gap  median_imdb  median_meta
+vbin                                                
+1k-10k    2227         2.0         65.0         62.0
+10k-50k   3722         7.0         65.0         58.0
+50k-200k  2909         8.0         66.0         57.0
+200k-1m   1287         6.0         72.0         65.0
+1m+         91         4.0         84.0         79.0
+
+regression gap ~ log10(votes) + genre dummies (ref: no genre flag; Drama dropped) + decade dummies:
+const         -11.73
+log10_votes    -0.31
+Action          6.79
+Adventure       1.90
+Animation      -1.54
+Biography       2.00
+Comedy          3.79
+Crime           2.01
+Documentary    -3.98
+Family          2.69
+Fantasy         2.47
+History         0.74
+Horror          2.50
+Music           1.32
+Mystery         2.60
+Romance         2.36
+Sci-Fi          1.18
+Sport           5.31
+Thriller        2.41
+War             1.76
+dec_1940        1.53
+dec_1950        5.26
+dec_1960        7.37
+dec_1970       10.59
+dec_1980       16.33
+dec_1990       16.21
+dec_2000       17.23
+dec_2010       14.81
+dec_2020        9.88
+
+popular films (>=100k votes): 2673
+
+audience loves, critics don't (top 15):
+                 title  year  rating  metascore  gap    votes
+              Cocktail  1988     6.0       12.0 48.0 100461.0
+         Billy Madison  1995     6.4       16.0 48.0 170391.0
+              I Am Sam  2001     7.6       28.0 48.0 164456.0
+           Elite Squad  2007     8.0       33.0 47.0 122253.0
+            Highlander  1986     7.0       24.0 46.0 162048.0
+  The Butterfly Effect  2004     7.6       30.0 46.0 566437.0
+                   8MM  1999     6.6       21.0 45.0 153737.0
+     Collateral Beauty  2016     6.8       23.0 45.0 110921.0
+The Life of David Gale  2003     7.5       31.0 44.0 134244.0
+                 Polar  2019     6.3       19.0 44.0 109493.0
+           Patch Adams  1998     6.9       26.0 43.0 132308.0
+       Friday the 13th  1980     6.3       22.0 41.0 184429.0
+                John Q  2002     7.1       30.0 41.0 158210.0
+        Sweet November  2001     6.7       27.0 40.0 100262.0
+           Equilibrium  2002     7.3       33.0 40.0 367241.0
+
+critics love, audience doesn't (top 15):
+                          title  year  rating  metascore   gap    votes
+                     Snow White  2025     2.2       50.0 -28.0 399744.0
+                      Pinocchio  1940     7.4       99.0 -25.0 175982.0
+                   Mean Streets  1973     7.1       96.0 -25.0 130783.0
+                      Moonlight  2016     7.4       99.0 -25.0 358483.0
+                          Dumbo  1941     7.2       96.0 -24.0 152790.0
+              American Graffiti  1973     7.4       97.0 -23.0 107372.0
+                      Notorious  1946     7.9      100.0 -21.0 114259.0
+           The Power of the Dog  2021     6.8       89.0 -21.0 246273.0
+                        Boyhood  2014     7.9      100.0 -21.0 385208.0
+               Zero Dark Thirty  2012     7.4       95.0 -21.0 347305.0
+                          Carol  2015     7.3       94.0 -21.0 156111.0
+Snow White and the Seven Dwarfs  1937     7.6       96.0 -20.0 242118.0
+                  Touch of Evil  1958     7.9       99.0 -20.0 116438.0
+              Three Colors: Red  1994     8.0      100.0 -20.0 117750.0
+                The Hurt Locker  2008     7.5       95.0 -20.0 502152.0
+
+robustness, tomatometer: n=10020, corr(imdb, tomatometer)=0.729, corr(meta, tomatometer)=0.893
