@@ -11,6 +11,7 @@ datasets, the analysis and the images that were posted, so anyone can check the 
 | Why is every movie so long now? | [`why_is_every_movie_so_long_now/`](why_is_every_movie_so_long_now/) | Median length of 451 755 feature films on IMDb, 1930-2025: the typical film still runs about 90 minutes, but the films people watch and the year's hits got longer. |
 | Are movie critics out of touch? | [`are_movie_critics_out_of_touch/`](are_movie_critics_out_of_touch/) | IMDb rating vs Metacritic metascore (from Wikidata, CC0) for 10 236 feature films, 1930-2025: the two scores move together, but audiences grade more gently, most of all for action films. |
 | How much is your master's degree worth? | [`how_much_is_your_masters_degree_worth/`](how_much_is_your_masters_degree_worth/) | Earnings of master's (or doctoral) graduates vs bachelor's in 39 countries (OECD Education at a Glance), by age and field of study, plus the tertiary premium by sector in the EU (Eurostat SES 2022). |
+| When did everyone become a runner? | [`when_did_everyone_become_a_runner/`](when_did_everyone_become_a_runner/) | Worldwide Google Trends interest in running vs yoga, pilates, padel and crossfit (2004-2026), searches for run clubs and parkrun, and London Marathon ballot applications (2011-2027 races). |
 
 More publications will be added as new folders.
 
