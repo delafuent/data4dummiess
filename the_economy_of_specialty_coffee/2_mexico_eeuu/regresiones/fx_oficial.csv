@@ -1,0 +1,8 @@
+"mercado","moneda","fuente","rol","fecha_captura","fecha_tc","dias_desfase","unidades_por_usd","usd_por_unidad"
+"CH","CHF","Fed H.10 noon buying rate (=FRED DEXSZUS)","principal",2026-12-06,2026-12-04,2,0.851,1.17508813160987
+"MX","MXN","Fed H.10 noon buying rate (=FRED DEXMXUS)","principal",2026-12-13,2026-12-04,9,19.744,0.0506482982171799
+"US","USD","USD (sin conversion)","principal",2026-12-13,2026-12-13,0,1,1
+"CH","CHF","BCE cruce via EUR (SNB diario no disponible por API)","robustez",2026-12-06,2026-12-04,2,0.853902416442922,1.17109400412013
+"MX","MXN","Banxico FIX","robustez",2026-12-13,2026-12-11,2,19.9222,0.0501952595596872
+"US","USD","USD (sin conversion)","robustez",2026-12-13,2026-12-13,0,1,1
+"MX","MXN","BCE cruce via EUR","referencia",2026-12-13,2026-12-11,2,19.9097042513863,0.0502267631589942

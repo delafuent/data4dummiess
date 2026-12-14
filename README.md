@@ -1,0 +1,45 @@
+# data4dummies
+
+Open data and code behind the **Data for Dummies** posts: short, visual explainers of everyday economics,
+built from data we collect ourselves. Every publication has its own folder with the scripts, the final
+datasets, the analysis and the images that were posted, so anyone can check the numbers or reuse them.
+
+| Publication | Folder | What it is |
+|---|---|---|
+| The economy of specialty coffee | [`the_economy_of_specialty_coffee/`](the_economy_of_specialty_coffee/) | Prices of 21 508 specialty-coffee offers (7 242 coffees, 209 sellers) scraped in Switzerland, Mexico and the United States in December 2026, plus hedonic price regressions: what makes a coffee expensive? |
+| The price of modern love | [`the_price_of_modern_love/`](the_price_of_modern_love/) | What the same date (cinema, dinner, drinks, taxi) costs in 15 cities, in US dollars and in hours of minimum wage. |
+
+More publications will be added as new folders.
+
+## Quick start
+
+- **Just want the data?** Open the CSV files in each publication's `output/` folder (or the CSV next to the
+  script for smaller publications). Each folder has a codebook or README that explains every column.
+- **Want to reproduce the analysis?** Python scripts need Python 3.13 and `pip install -r requirements.txt`
+  (in each stage folder). R scripts are meant to be run from RStudio by opening the `.Rproj` file of the
+  publication, so paths are relative to that folder.
+
+Most of the internal documentation is in Spanish; this README and the licence files are in English.
+
+## Licence
+
+- **Code** (`.py`, `.R`): [MIT](LICENSE).
+- **Data, tables, charts and texts** produced by this project: [CC BY 4.0](LICENSE-DATA.md).
+  You can reuse them for anything, including commercially, as long as you credit *Data for Dummies*
+  and link to this repository.
+
+## About the scraped data
+
+The coffee prices and product attributes were collected from publicly accessible web shops of coffee
+roasters for non-commercial academic research, with an identifiable crawler, at least 3 seconds between
+requests to the same site, respecting `robots.txt`, and without logging in or bypassing any access control.
+
+- Only structured facts (price, weight, origin, variety, process, etc.) and the product URL are published.
+  The raw downloaded pages (`raw/`) and the verbatim product descriptions (`raw_text` column) are **not**
+  included, because that content belongs to the shops.
+- Shop names, brands and product names belong to their owners. Prices are a snapshot of the collection
+  date and may have changed.
+- If you run a shop included in the data and want your entries removed, please open an issue.
+
+The price-of-love figures come from Numbeo (user-reported prices), official minimum-wage regulations and
+official exchange rates; sources and dates are listed in that folder's README and CSV.

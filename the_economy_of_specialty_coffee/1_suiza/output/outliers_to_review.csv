@@ -1,0 +1,52 @@
+seller_id,seller_name,product_name,variant_title,price_chf,weight_g,weight_raw,price_per_kg_chf,url
+8,PRINZBERG,Delicious Pack – Kopi Luwak Dark Roast 250 g,Whole bean / Bohnen,159.99,250.0,250 g,639.96,https://www.prinzberg.com/product/delicious-pack-kopi-luwak-dark-roast-250-g/
+8,PRINZBERG,Delicious Pack – Kopi Luwak Light Roast 250 g,Whole bean / Bohnen,159.99,250.0,250 g,639.96,https://www.prinzberg.com/product/delicious-pack-kopi-luwak-light-roast-250-g/
+8,PRINZBERG,Little Joy – Kopi Luwak Dark Roast 120 g,Whole bean / Bohnen,89.99,120.0,120 g,749.92,https://www.prinzberg.com/product/little-joy-kopi-luwak-dark-roast-120-g/
+8,PRINZBERG,Little Joy – Kopi Luwak Light Roast 120 g,Whole bean / Bohnen,89.99,120.0,120 g,749.92,https://www.prinzberg.com/product/little-joy-kopi-luwak-light-roast-120-g/
+8,PRINZBERG,Bespoke Roast – Kopi Luwak 500 g / 1 kg,500 g / Light / Whole bean / Bohnen,289.99,500.0,500 g,579.98,https://www.prinzberg.com/product/bespoke-roast-kopi-luwak/
+8,PRINZBERG,Bespoke Roast – Kopi Luwak 500 g / 1 kg,1 kg / Light / Whole bean / Bohnen,579.99,1000.0,1 kg,579.99,https://www.prinzberg.com/product/bespoke-roast-kopi-luwak/
+8,PRINZBERG,Delicious Pack – Kopi Luwak Medium Roast 250 g,Whole bean / Bohnen,159.99,250.0,250 g,639.96,https://www.prinzberg.com/product/delicious-pack-kopi-luwak-medium-roast-250-g/
+8,PRINZBERG,Little Joy – Kopi Luwak Medium Roast 120 g,Whole bean / Bohnen,89.99,120.0,120 g,749.92,https://www.prinzberg.com/product/little-joy-kopi-luwak-medium-roast-120-g/
+15,Fritz Bertschi AG,Saison-Kaffee Winter,500g / bohnen,9.75,500.0,500g,19.5,https://www.bertschi-cafe.ch/produkt/saison-kaffee-winter/
+15,Fritz Bertschi AG,Weihnachts-Kaffee,500g / bohnen,9.75,500.0,500g,19.5,https://www.bertschi-cafe.ch/produkt/weihnachts-kaffee/
+15,Fritz Bertschi AG,Basler Espresso,500g / bohnen,7.55,500.0,500g,15.1,https://www.bertschi-cafe.ch/produkt/basler-espresso/
+15,Fritz Bertschi AG,Basler Espresso,1kg / bohnen,15.1,1000.0,1kg,15.1,https://www.bertschi-cafe.ch/produkt/basler-espresso/
+15,Fritz Bertschi AG,Gastro Queen,500g / bohnen,8.55,500.0,500g,17.1,https://www.bertschi-cafe.ch/produkt/gastro-queen/
+15,Fritz Bertschi AG,Gastro Queen,1kg / bohnen,16.95,1000.0,1kg,16.95,https://www.bertschi-cafe.ch/produkt/gastro-queen/
+15,Fritz Bertschi AG,Gastro King,500g / bohnen,8.55,500.0,500g,17.1,https://www.bertschi-cafe.ch/produkt/gastro-king/
+15,Fritz Bertschi AG,Gastro King,1kg / bohnen,16.95,1000.0,1kg,16.95,https://www.bertschi-cafe.ch/produkt/gastro-king/
+15,Fritz Bertschi AG,Vienna,500g-ganze-bohnen,9.1,500.0,500g,18.2,https://www.bertschi-cafe.ch/produkt/vienna/
+15,Fritz Bertschi AG,Vienna,1kg-ganze-bohnen,18.0,1000.0,1kg,18.0,https://www.bertschi-cafe.ch/produkt/vienna/
+15,Fritz Bertschi AG,Espresso,1kg / bohnen,19.45,1000.0,1kg,19.45,https://www.bertschi-cafe.ch/produkt/espresso/
+15,Fritz Bertschi AG,Espresso,500g / bohnen,9.7,500.0,500g,19.4,https://www.bertschi-cafe.ch/produkt/espresso/
+15,Fritz Bertschi AG,Cappuccino,500g / bohnen,9.0,500.0,500g,18.0,https://www.bertschi-cafe.ch/produkt/cappuccino/
+15,Fritz Bertschi AG,Cappuccino,1kg / bohnen,18.0,1000.0,1kg,18.0,https://www.bertschi-cafe.ch/produkt/cappuccino/
+54,Carasso,Panama Geisha 581 – Light Roast,250g / None,79.5,250.0,250g,318.0,https://www.carasso.ch/boutique/cafes/specialty-coffees/panama-geisha-581-light-roast/
+54,Carasso,Kopi Luwak,250g / None,159.2,250.0,250g,636.8,https://www.carasso.ch/boutique/cafes/grands-terroirs/kopi-luwak/
+54,Carasso,Kona,250g / None,80.3,250.0,250g,321.2,https://www.carasso.ch/boutique/cafes/grands-terroirs/kona/
+77,Cretti & Co.,Vulcano,,9.25,500.0,500g,18.5,https://www.cretti.ch/store/vulcano
+77,Cretti & Co.,Elegance,,9.25,500.0,500g,18.5,https://www.cretti.ch/store/elegance
+77,Cretti & Co.,Gastro,,9.25,500.0,500g,18.5,https://www.cretti.ch/store/gastro
+80,Maillardos GmbH,Kaffeemischung aus Versuchen (1kg),,15.0,1000.0,1kg,15.0,https://www.maillardos.ch/produkt/kaffeemischung-aus-versuchen-1kg/
+100,MAME Coffee,Panama Geisha Christmas Party,4 x 60g,123.0,240.0,4 x 60g,512.5,https://mame.coffee/products/panama-geisha-christmas-party
+100,MAME Coffee,Finca Momoto Lot 25 Geisha Natural Omni,60g,32.0,60.0,60g,533.33,https://mame.coffee/products/finca-momoto-lot-25-geisha-natural-omni
+100,MAME Coffee,Finca Momoto Lot 25 Geisha Natural Omni,150g,78.0,150.0,150g,520.0,https://mame.coffee/products/finca-momoto-lot-25-geisha-natural-omni
+100,MAME Coffee,Finca Momoto Lot 25 Geisha Natural Omni,1kg,490.0,1000.0,1kg,490.0,https://mame.coffee/products/finca-momoto-lot-25-geisha-natural-omni
+110,Rose Coffee Roasters,Janson Washed Geisha #232,100g / Filter,32.0,100.0,100g,320.0,https://rose-coffee.com/products/janson-washed-geisha-232
+110,Rose Coffee Roasters,Janson Washed Geisha #232,100g / Espresso,32.0,100.0,100g,320.0,https://rose-coffee.com/products/janson-washed-geisha-232
+110,Rose Coffee Roasters,Bambito Estate Geisha Washed (Competition Lot),100g / Filter,50.0,100.0,100g,500.0,https://rose-coffee.com/products/bambito-estate-geisha-washed-competition-lot
+110,Rose Coffee Roasters,Bambito Estate Geisha Washed (Competition Lot),100g / Espresso,50.0,100.0,100g,500.0,https://rose-coffee.com/products/bambito-estate-geisha-washed-competition-lot
+110,Rose Coffee Roasters,Bambito Estate Geisha Washed (Competition Lot),200g / Filter,92.0,200.0,200g,460.0,https://rose-coffee.com/products/bambito-estate-geisha-washed-competition-lot
+110,Rose Coffee Roasters,Bambito Estate Geisha Washed (Competition Lot),200g / Espresso,92.0,200.0,200g,460.0,https://rose-coffee.com/products/bambito-estate-geisha-washed-competition-lot
+110,Rose Coffee Roasters,Bambito Estate Geisha Washed (Competition Lot),1kg / Filter,380.0,1000.0,1kg,380.0,https://rose-coffee.com/products/bambito-estate-geisha-washed-competition-lot
+110,Rose Coffee Roasters,Bambito Estate Geisha Washed (Competition Lot),1kg / Espresso,380.0,1000.0,1kg,380.0,https://rose-coffee.com/products/bambito-estate-geisha-washed-competition-lot
+110,Rose Coffee Roasters,Alo Main Station Dark Room Dry Natural,100g / Filter,35.0,100.0,100g,350.0,https://rose-coffee.com/products/alo-main-station-dark-room-dry-natural
+110,Rose Coffee Roasters,Alo Main Station Dark Room Dry Natural,200g / Filter,65.0,200.0,200g,325.0,https://rose-coffee.com/products/alo-main-station-dark-room-dry-natural
+110,Rose Coffee Roasters,Altieri Pre-dry Natural Geisha DFM,100g / Filter,46.0,100.0,100g,460.0,https://rose-coffee.com/products/altieri-pre-dry-natural-geisha
+110,Rose Coffee Roasters,Altieri Pre-dry Natural Geisha DFM,200g / Filter,88.0,200.0,200g,440.0,https://rose-coffee.com/products/altieri-pre-dry-natural-geisha
+110,Rose Coffee Roasters,Altieri Pre-dry Natural Geisha DFM,1kg / Filter,340.0,1000.0,1kg,340.0,https://rose-coffee.com/products/altieri-pre-dry-natural-geisha
+110,Rose Coffee Roasters,Rose Rejects,1kg,15.0,1000.0,1kg,15.0,https://rose-coffee.com/products/the-rejects
+115,Bean Bank,COLOMBIA - Sudan Rume Café Granja La Esperanza,,38.0,120.0,120 Grams,316.67,https://www.beanbank.ch/product-page/colombia-caf%C3%A9-granja-la-esperanza
+120,Four Hundred (MG),Hacienda La Esmeralda Panama - Jaramillo Natural Geisha,100 Grams / Filter Roast,39.0,100.0,100 Grams,390.0,https://fourhundredcoffee.com/products/hacienda-la-esmeralda-panama-jaramillo-natural-geisha
+120,Four Hundred (MG),Hacienda La Esmeralda Panama - Jaramillo Natural Geisha,200 Grams / Filter Roast,74.0,200.0,200 Grams,370.0,https://fourhundredcoffee.com/products/hacienda-la-esmeralda-panama-jaramillo-natural-geisha
+131,Chronic.,Janson Geisha 929,Default Title,32.0,100.0,100g,320.0,https://chronic.ch/products/janson-geisha-929

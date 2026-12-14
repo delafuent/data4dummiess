@@ -1,0 +1,159 @@
+seller_id,seller_name,site,platform,method,date,n_items_downloaded,n_catalog_pages,n_products_found,n_coffee_products,n_excluded,excluded_by_reason,n_rows_in_coffees_csv,blocked,robots_disallowed,errors
+1,Beanatic Coffee Roasters,https://beanatic.ch,WooCommerce,sitemap+HTML,2026-12-06,14,0,14,14,0,,42,,,
+2,Bulls Coffee,https://bulls-coffee.com,Shopify,API (Shopify products.json),2026-12-06,134,0,134,27,107,accessories / non-coffee: 21; capsules: 70; not coffee (other product): 16,55,,,
+3,Hubertus Kaffee,https://www.hubertuskaffee.ch,Shopify,API (Shopify products.json),2026-12-06,0,0,0,0,0,,0,,,
+4,P. Graf Kaffeerösterei AG,https://graf-kaffee.ch,Odoo,sitemap+HTML,2026-12-06,0,30,56,0,56,not coffee (other product): 56,0,,,
+5,Don Camillo,https://don-camillo.coffee,WooCommerce,API (WooCommerce Store API),2026-12-06,261,0,261,16,245,accessories / non-coffee: 224; capsules: 2; not coffee (other product): 19,61,,,
+6,BOHNUS Kaffeerösterei,https://www.bohnus.ch,other/unknown,link-crawl+HTML,2026-12-06,0,1,0,0,0,,0,,,
+7,Vertical Coffee Roasters,https://vertical.coffee,Shopify,API (Shopify products.json),2026-12-06,82,0,82,14,68,accessories / non-coffee: 20; capsules: 3; duplicate listing (translation): 1; gift box / mixed set: 1; not coffee (other product): 41; subscription without identified coffee: 2,25,,,
+8,PRINZBERG,https://www.prinzberg.com,WooCommerce,API (WooCommerce Store API),2026-12-06,12,0,12,7,5,capsules: 3; not coffee (other product): 2,8,,,
+9,Appenzeller Kaffee und Dessert,https://www.appenzellerkaffee.ch,other/unknown,link-crawl+HTML,2026-12-06,0,25,35,3,32,accessories / non-coffee: 1; capsules: 2; duplicate listing (translation): 9; gift box / mixed set: 1; not coffee (other product): 19,3,,,
+10,Kaffeemacher GmbH,https://kaffeemacher.ch,Shopify,API (Shopify products.json),2026-12-06,152,0,152,19,133,accessories / non-coffee: 19; gift box / mixed set: 1; green coffee: 3; not coffee (other product): 109; subscription without identified coffee: 1,25,,,
+11,La Columbiana,https://www.lacolumbiana.ch,other/unknown,sitemap+HTML,2026-12-06,0,0,0,0,0,,0,,,
+12,Hænowitz & Page,https://www.haenowitzpage.ch,Shopify,API (Shopify products.json),2026-12-06,21,0,21,18,3,accessories / non-coffee: 1; capsules: 2,18,,,
+13,Moccaraba,https://www.moccaraba.ch,Jimdo,sitemap+HTML,2026-12-06,0,0,0,0,0,,0,,,
+14,Kaffeerösterei Buser,https://buser-kaffee.ch,Shopify,API (Shopify products.json),2026-12-06,81,0,81,32,49,accessories / non-coffee: 45; green coffee: 4,276,,,
+15,Fritz Bertschi AG,https://www.bertschi-cafe.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,44,0,44,30,14,accessories / non-coffee: 5; duplicate listing (translation): 2; gift box / mixed set: 6; instant / soluble: 1,48,,,
+16,Delica AG,https://www.delica.com/de,NA,skipped (not specialty),2026-12-06,0,0,0,0,0,,0,,,excluded_not_specialty
+17,Caffè Barone,https://www.caffe-barone.ch,WordPress (no WooCommerce detected),sitemap+HTML,2026-12-06,0,1,10,5,5,accessories / non-coffee: 1; capsules: 1; not coffee (other product): 3,5,,,
+18,Kaffee Casablanca,https://kaffeecasablanca.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,24,0,24,7,17,accessories / non-coffee: 5; not coffee (other product): 12,11,,,
+19,Adriano’s Bar & Café,https://adrianos.ch,Shopify,API (Shopify products.json),2026-12-06,198,0,198,16,182,accessories / non-coffee: 55; capsules: 10; gift box / mixed set: 1; not coffee (other product): 115; subscription without identified coffee: 1,99,,,
+20,Cafefaro SA,https://www.cafefaro.ch,Squarespace,sitemap+HTML,2026-12-06,0,0,0,0,0,,0,,,
+21,Cafethek,https://cafethek.ch,WordPress (no WooCommerce detected),sitemap+HTML,2026-12-06,0,2,0,0,0,,0,,,
+22,Blaser Café AG,https://www.blasercafe.ch,other/unknown,sitemap+HTML,2026-12-06,0,30,0,0,0,,0,,,
+23,H&R Gastro AG,https://www.hr-kaffee.ch,other/unknown,sitemap+HTML,2026-12-06,6,0,0,0,0,,0,,,
+24,Die Showrösterei,https://www.showroesterei.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,71,0,71,13,58,accessories / non-coffee: 10; not coffee (other product): 48,16,,,
+25,Kafoj,https://kafoj.ch,WordPress (no WooCommerce detected),sitemap+HTML,2026-12-06,0,0,0,0,0,,0,,,
+26,Kafischmitte,https://www.kafischmitte.ch,Jimdo,sitemap+HTML,2026-12-06,2,0,0,0,0,,0,,,
+27,derkaffee GmbH,https://www.derkaffeeshop.ch,Wix,sitemap+HTML (separate shop domain),2026-12-06,87,0,87,22,65,accessories / non-coffee: 25; capsules: 5; duplicate listing (translation): 2; gift box / mixed set: 2; not coffee (other product): 31,22,,,
+28,Merkur Kaffee AG,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+29,Giger Café AG,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+30,ucc Coffee Switzerland AG,https://www.ucc-coffee.ch/,NA,skipped (not specialty),2026-12-06,0,0,0,0,0,,0,,,excluded_not_specialty
+31,G. Berger AG,https://berger-kaffee-shop.ch,WooCommerce,link-crawl+HTML (separate shop domain),2026-12-06,0,4,3,0,3,accessories / non-coffee: 3,0,,,
+32,Kolanda-Regina AG,https://www.kolanda-regina.ch/,NA,skipped (not specialty),2026-12-06,0,0,0,0,0,,0,,,excluded_not_specialty
+33,Cocuma caffè,https://cocuma.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,16,0,16,9,7,accessories / non-coffee: 5; gift box / mixed set: 2,53,,,
+34,KAF ART Rösterei KLG,https://www.kafart.ch,other/unknown,sitemap+HTML,2026-12-06,0,0,0,0,0,,0,,,
+35,Barista & more GmbH,https://barista-and-more.ch,WordPress (no WooCommerce detected),sitemap+HTML,2026-12-06,0,0,0,0,0,,0,,,
+36,Ojo de Café,https://www.ojodecafe.ch,Wix,sitemap+HTML,2026-12-06,46,0,46,18,28,accessories / non-coffee: 16; capsules: 3; cold brew / RTD: 1; gift box / mixed set: 1; not coffee (other product): 6; subscription without identified coffee: 1,18,,,
+37,Drip Coffee GmbH,https://driproasters.ch,Shopify,API (Shopify products.json),2026-12-06,163,0,163,16,147,accessories / non-coffee: 23; capsules: 1; drip bags: 2; gift box / mixed set: 1; not coffee (other product): 117; subscription without identified coffee: 3,44,,,
+38,Rösterei Adelboden,https://roestereiadelboden.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,0,0,7,1,6,accessories / non-coffee: 2; not coffee (other product): 4,1,,,store api page 1: exception:ConnectionError
+39,Kaffee-Fabrik,https://kaffee-fabrik.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,10,0,10,7,3,not coffee (other product): 3,21,,,
+40,Burgdorfer Kaffee,https://b5togo.mycommerce.shop,Ecwid,sitemap+HTML,2026-12-06,6,0,6,2,4,accessories / non-coffee: 3; gift box / mixed set: 1,2,,,
+41,Café Gold-Bach,https://www.gold-bach-cafe.ch,other/unknown,link-crawl+HTML,2026-12-06,0,0,0,0,0,,0,,,
+42,Aromawerk GmbH,https://www.aromawerk.ch,other/unknown,link-crawl+HTML,2026-12-06,0,30,77,3,71,accessories / non-coffee: 1; duplicate listing (translation): 2; gift box / mixed set: 2; not coffee (other product): 66,3,,,https://www.aromawerk.ch/kaffee-zubehoer: 404
+43,Kaffeerösterei Brosi,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+44,Simons Kaffee,https://simons-kaffee.ch,Shopify,API (Shopify products.json),2026-12-06,231,0,231,18,213,accessories / non-coffee: 171; capsules: 13; cold brew / RTD: 2; gift box / mixed set: 7; not coffee (other product): 14; subscription version (price merged into subscription_price_chf): 6,34,,,
+45,Rösterei & Café Heer,https://roestereiheer.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,84,0,84,54,30,accessories / non-coffee: 18; capsules: 8; duplicate listing (translation): 3; not coffee (other product): 1,109,,,variation 13376: exception:ConnectionError | variation 13263: exception:ConnectionError | variation 13166: exception:ConnectionError | variation 13161: exception:ConnectionError | variation 12382: exception:ConnectionError
+46,Bösigers Kafignuss KlG,https://www.kafignuss.ch,Wix,sitemap+HTML,2026-12-06,0,0,0,0,0,,0,,,
+47,Munzur Café Rösterei,https://munzurcaferoesterei.ch,WooCommerce,link-crawl+HTML,2026-12-06,0,0,0,0,0,,0,,,
+48,Quimbaya,https://www.quimbayacafe.ch,Squarespace,sitemap+HTML,2026-12-06,94,0,94,27,67,accessories / non-coffee: 28; capsules: 1; gift box / mixed set: 7; not coffee (other product): 27; subscription without identified coffee: 4,50,,,https://www.quimbayacafe.ch/shop-all/p/shop-all/p/vegane-weisse-trinkschokolade: 404
+49,Ferdinand Coffee,https://ferdinand-coffee.ch,Shopify,API (Shopify products.json),2026-12-06,25,0,25,9,16,accessories / non-coffee: 9; capsules: 1; duplicate listing (translation): 1; not coffee (other product): 5,18,,,
+50,Kaffeeplus,https://www.kaffeeplus.ch,Jimdo,sitemap+HTML,2026-12-06,42,0,42,13,29,accessories / non-coffee: 20; capsules: 6; gift box / mixed set: 2; not coffee (other product): 1,13,,,
+51,swisscoffeehouse.ch gmbH,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+52,Belém Café Rösterei AG,https://belemcafe.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,15,0,15,5,10,accessories / non-coffee: 1; gift box / mixed set: 1; instant / soluble: 1; not coffee (other product): 7,8,,,
+53,MOA Caffè,https://moacaffe.com,Shopify,API (Shopify products.json),2026-12-06,4,0,4,4,0,,24,,,
+54,Carasso,https://www.carasso.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,202,0,202,44,158,accessories / non-coffee: 124; accessories / non-coffee (implausible price per kg): 1; capsules: 15; cold brew / RTD: 1; gift box / mixed set: 2; not coffee (other product): 14; subscription without identified coffee: 1,82,,,
+55,Horace Café,https://www.horacecafe.ch,Shopify,API (Shopify products.json),2026-12-06,24,0,24,20,4,accessories / non-coffee: 2; not coffee (other product): 2,177,,,
+56,SOLO Kaffee GmbH,https://solokaffee.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,10,0,10,9,1,gift box / mixed set: 1,15,,,
+57,Les Cafés Esperanza GmbH,https://esperanza.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,383,0,383,19,364,accessories / non-coffee: 122; capsules: 2; cold brew / RTD: 4; gift box / mixed set: 1; not coffee (other product): 235,2,,,
+58,Kaffeerösterei Linthof,https://www.linthof-kaffee.ch,WordPress (no WooCommerce detected),sitemap+HTML,2026-12-06,0,1,1,0,1,accessories / non-coffee: 1,0,,,
+59,Les Cafés du Monde,https://www.cafedumonde.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,28,0,28,11,17,accessories / non-coffee: 3; capsules: 8; not coffee (other product): 6,28,,,
+60,Kaffee Badilatti + Co. AG,https://shop.buendner-kaffee.ch,other/unknown,"API (WooCommerce Store API, separate shop domain)",2026-12-06,57,0,57,10,47,accessories / non-coffee: 35; capsules: 6; gift box / mixed set: 1; not coffee (other product): 5,24,,,
+61,Bivio Rösterei GmbH,https://bivio.coffee,Shopify,API (Shopify products.json),2026-12-06,11,0,11,4,7,accessories / non-coffee: 5; gift box / mixed set: 1; not coffee (other product): 1,24,,,
+62,Cafè Bernina,https://cafe-bernina.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,4,0,4,2,2,not coffee (other product): 2,4,,,
+63,Rost AG,https://www.kaffee-knubel.ch,Ecwid,sitemap+HTML,2026-12-06,0,0,0,0,0,,0,,,
+64,La Semeuse SA,https://www.lasemeuse.ch,Magento,sitemap+HTML,2026-12-06,9,0,0,0,0,,0,,,https://www.lasemeuse.ch/espresso-martini-recipe: 404 | https://www.lasemeuse.ch/espresso-martini-rezept: 404 | https://www.lasemeuse.ch/kaffee-gesundheit-studien: 404
+65,Admir Cafés SA,https://admir-cafes.ch,WooCommerce,sitemap+HTML,2026-12-06,129,0,129,25,104,accessories / non-coffee: 25; capsules: 4; duplicate listing (translation): 1; not coffee (other product): 74,25,,,
+66,österei Maria-Rickenbach GmbH,https://roesterei-maria-rickenbach.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,77,0,77,6,71,accessories / non-coffee: 11; capsules: 8; green coffee: 1; not coffee (other product): 50; subscription without identified coffee: 1,12,,,
+67,Kaffeerösterei 13/15,https://www.xn--kaffeersterei-1315-j3b.ch,Wix,sitemap+HTML,2026-12-06,41,0,41,6,35,accessories / non-coffee: 12; capsules: 4; gift box / mixed set: 3; not coffee (other product): 16,6,,,
+68,Kaffeemacherei Bohnenblühn,https://www.bohnenbluehn.ch,Odoo,sitemap+HTML,2026-12-06,22,0,22,20,2,accessories / non-coffee: 2,20,,,
+69,Kaffeerösterei Hosennen AG,https://hosennen-kaffee.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,5,0,5,5,0,,13,,,
+70,Kaffee Rösterei Kessler,https://kafisack.ch,Shopify,API (Shopify products.json),2026-12-06,12,0,12,5,7,accessories / non-coffee: 7,15,,,
+71,Kaffeeroesterei-Senti,https://www.kaffeeroesterei-senti.ch,Jimdo,sitemap+HTML,2026-12-06,2,0,0,0,0,,0,,,
+72,Bean Goose Coffee GmbH,https://beangoosecoffee.com,WooCommerce,API (WooCommerce Store API),2026-12-06,28,0,28,11,17,accessories / non-coffee: 6; duplicate listing (translation): 10; gift box / mixed set: 1,21,,,
+73,Turm Handels AG,https://shop.turmkaffee.ch,other/unknown,"API (Shopify products.json, separate shop domain)",2026-12-06,108,0,108,37,71,accessories / non-coffee: 53; capsules: 3; duplicate listing (translation): 1; gift box / mixed set: 8; not coffee (other product): 6,50,,,
+74,A. Kuster Sirocco AG,https://sirocco.ch,Shopify,API (Shopify products.json),2026-12-06,220,0,220,24,196,accessories / non-coffee: 4; capsules: 29; duplicate listing (translation): 6; gift box / mixed set: 1; not coffee (other product): 156,25,,,
+75,RickliS Kaffeerösterei,https://www.ricklis.ch,WooCommerce,sitemap+HTML,2026-12-06,126,0,125,24,101,accessories / non-coffee: 14; capsules: 22; cold brew / RTD: 2; gift box / mixed set: 1; not coffee (other product): 62,158,,,
+76,Baumgartner & Co AG,https://baumgartnerkaffee.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,93,0,93,23,70,accessories / non-coffee: 1; capsules: 6; duplicate listing (translation): 2; not coffee (other product): 61,64,,,
+77,Cretti & Co.,https://www.cretti.ch,other/unknown,sitemap+HTML,2026-12-06,7,0,7,5,2,capsules: 2,5,,,
+78,G. Mannhart Gourmet-Kaffeerösterei,https://gourmetkaffee.ch,other/unknown,link-crawl+HTML,2026-12-06,0,0,0,0,0,,0,,,
+79,Kaffeehaus Zebraplatz GmbH,https://kaffeehaus.sg,WordPress (no WooCommerce detected),sitemap+HTML,2026-12-06,0,0,0,0,0,,0,,,
+80,Maillardos GmbH,https://www.maillardos.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,64,0,64,12,52,accessories / non-coffee: 37; capsules: 6; cold brew / RTD: 1; duplicate listing (translation): 1; gift box / mixed set: 4; not coffee (other product): 3,69,,,
+81,Kaffieggä,https://www.kaffieggae.ch,Wix,sitemap+HTML,2026-12-06,69,0,69,23,46,accessories / non-coffee: 11; accessories / non-coffee (implausible price per kg): 1; duplicate listing (translation): 16; not coffee (other product): 18,23,,,
+82,Beyer Beans,https://www.beyerbeans.com,Wix,sitemap+HTML,2026-12-06,8,0,8,7,1,accessories / non-coffee: 1,7,,,
+83,Sigma Coffee Roasters,https://sigmacoffee.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,10,0,10,7,3,accessories / non-coffee: 1; gift box / mixed set: 1; not coffee (other product): 1,13,,,
+84,ProTable,https://www.protable.ch,other/unknown,link-crawl+HTML,2026-12-06,0,0,0,0,0,,0,,,https://www.protable.ch/produkte/glas/iittala: 404 | https://www.protable.ch/produkte/haushalt/horl-rollschleifer: exception:ConnectionError
+85,Jorges Rösterei,https://www.jorges-kafi.ch,NA,skipped (http_404),2026-12-06,0,0,0,0,0,,0,,,http_404
+86,Gray Market,https://graymarket.ch,other/unknown,sitemap+HTML,2026-12-06,0,0,0,0,0,,0,,,
+87,Genuss-Schmiede,https://www.genuss-schmiede.ch,other/unknown,sitemap+HTML,2026-12-06,138,0,138,20,118,accessories / non-coffee: 75; capsules: 5; duplicate listing (translation): 19; gift box / mixed set: 1; not coffee (other product): 16; subscription without identified coffee: 2,15,,,
+88,Caffè Chicco d’Oro,https://shop.chiccodoro.com,WordPress (no WooCommerce detected),"API (Shopify products.json, separate shop domain)",2026-12-06,153,0,153,9,144,accessories / non-coffee: 12; capsules: 25; duplicate listing (translation): 1; gift box / mixed set: 1; instant / soluble: 4; not coffee (other product): 101,9,,,
+89,Blum Kaffee,https://www.blumkaffee.ch,NA,skipped (blocked_403),2026-12-06,0,0,0,0,0,,0,blocked_403,,blocked_403
+90,Cafés Cuendet Torréfaction SA,https://cafesroger.ch,NA,skipped (http_503),2026-12-06,0,0,0,0,0,,0,,,http_503
+91,Café Moccador SA,https://cafemoccador.ch,other/unknown,link-crawl+HTML,2026-12-06,0,1,1,0,1,not coffee (other product): 1,0,,,
+92,Amici Caffè AG,https://amici.ch,Shopify,API (Shopify products.json),2026-12-06,126,0,126,13,113,accessories / non-coffee: 27; capsules: 8; not coffee (other product): 78,13,,,
+93,Radical Beans,https://www.hemmi.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,168,0,168,43,125,accessories / non-coffee: 15; capsules: 1; not coffee (other product): 109,302,,,
+94,Röstlabor,https://roestlabor.coffee,Shopify,API (Shopify products.json),2026-12-06,36,0,36,16,20,accessories / non-coffee: 16; gift box / mixed set: 2; green coffee: 1; not coffee (other product): 1,23,,,
+95,Beanwatch,https://beanwatch.ch,Shopify,API (Shopify products.json),2026-12-06,13,0,13,11,2,accessories / non-coffee: 1; not coffee (other product): 1,11,,,
+96,Kaffeemanufaktur Zürich,https://www.kaffeebrief.ch,Wix,sitemap+HTML,2026-12-06,58,0,58,6,52,accessories / non-coffee: 13; capsules: 8; duplicate listing (translation): 5; gift box / mixed set: 8; not coffee (other product): 14; subscription without identified coffee: 4,6,,,
+97,Jack Le Fleur,https://jacklefleur.ch,Shopify,API (Shopify products.json),2026-12-06,28,0,28,26,2,gift box / mixed set: 1; subscription without identified coffee: 1,45,,,
+98,Balloon Coffee Roasters,https://balloon.coffee,Shopify,API (Shopify products.json),2026-12-06,12,0,12,8,4,accessories / non-coffee: 4,16,,,
+99,Cafiosa AG,https://cafiosa.ch,Shopify,API (Shopify products.json),2026-12-06,43,0,43,13,30,accessories / non-coffee: 10; capsules: 9; cold brew / RTD: 2; not coffee (other product): 9,91,,,
+100,MAME Coffee,https://mame.coffee,Shopify,API (Shopify products.json),2026-12-06,33,0,33,5,28,accessories / non-coffee: 9; gift box / mixed set: 1; not coffee (other product): 15; subscription without identified coffee: 3,14,,,
+101,miró manufactura de café,https://mirocoffee.co,WooCommerce,API (WooCommerce Store API),2026-12-06,129,0,129,27,102,accessories / non-coffee: 53; duplicate listing (translation): 25; gift box / mixed set: 1; not coffee (other product): 12; subscription without identified coffee: 11,141,,,
+102,ViCAFE,https://vicafe.ch,Shopify,API (Shopify products.json),2026-12-06,271,0,271,21,250,accessories / non-coffee: 225; capsules: 3; cold brew / RTD: 1; duplicate listing (translation): 1; gift box / mixed set: 6; not coffee (other product): 9; subscription version (price merged into subscription_price_chf): 1; subscription without identified coffee: 4,81,,,
+103,Stoll Kaffee,https://www.stoll-kaffee.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,78,0,78,15,63,accessories / non-coffee: 55; capsules: 6; not coffee (other product): 1; subscription without identified coffee: 1,32,,,
+104,Henauer Kaffee,https://henauer.ch,other/unknown,link-crawl+HTML,2026-12-06,0,0,0,0,0,,0,,,
+105,H. Schwarzenbach Kolonialwaren,https://www.schwarzenbach.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,3238,0,3238,22,3216,accessories / non-coffee: 46; duplicate listing (translation): 18; not coffee (other product): 3152,66,,,
+106,Café Noir,https://cafe-noir.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,44,0,44,11,33,accessories / non-coffee: 6; capsules: 1; not coffee (other product): 26,15,,,
+107,Desta's Coffee,https://shop.destascoffee.ch,other/unknown,"API (Shopify products.json, separate shop domain)",2026-12-06,33,0,33,7,26,accessories / non-coffee: 10; capsules: 8; duplicate listing (translation): 2; gift box / mixed set: 3; not coffee (other product): 3,10,,,
+108,Caffè Due Leoni,https://dueleoni.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,8,0,8,8,0,,48,,,
+109,Hosoe Caffè,http://hosoecaffe.ch,NA,skipped (blocked_403),2026-12-06,0,0,0,0,0,,0,blocked_403,,blocked_403
+110,Rose Coffee Roasters,https://rose-coffee.com,Shopify,API (Shopify products.json),2026-12-06,24,0,24,15,9,accessories / non-coffee: 5; gift box / mixed set: 2; subscription without identified coffee: 2,57,,,
+111,Coffee Architects,https://www.coffee-architects.com,Shopify,API (Shopify products.json),2026-12-06,7,0,7,5,2,not coffee (other product): 2,8,,,
+112,Birchbach Coffee,https://www.birchbach.coffee,Shopify,API (Shopify products.json),2026-12-06,4,0,4,3,1,accessories / non-coffee: 1,3,,,
+113,Dritta,https://dritta.ch,Shopify,API (Shopify products.json),2026-12-06,0,0,0,0,0,,0,,,
+114,Kaffeepur,https://kaffeepur.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,72,0,72,31,41,accessories / non-coffee: 39; subscription without identified coffee: 2,91,,,
+115,Bean Bank,https://www.beanbank.ch,Wix,sitemap+HTML,2026-12-06,53,0,53,26,27,accessories / non-coffee: 24; duplicate listing (translation): 1; not coffee (other product): 2,25,,,
+116,Coffee Addict,https://www.coffee-addict.ch,Squarespace,sitemap+HTML,2026-12-06,0,0,0,0,0,,0,,,
+117,Nappi Kaffi,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+118,BONDADE Coffee,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+119,PINKY Coffee,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+120,Four Hundred (MG),https://fourhundredcoffee.com,Shopify,API (Shopify products.json),2026-12-06,17,0,17,14,3,accessories / non-coffee: 1; instant / soluble: 2,40,,,
+121,El Imposible Roasters,https://www.roasters.ch,other/unknown,sitemap+HTML,2026-12-06,88,0,88,10,78,accessories / non-coffee: 55; capsules: 6; gift box / mixed set: 1; not coffee (other product): 16,10,,,
+122,Der Kaffee-Sommelier (Willy Zemp),https://willyzemp.ch,other/unknown,link-crawl+HTML,2026-12-06,0,0,0,0,0,,0,,,
+123,Rast Kaffee,https://www.rastshop.ch,Strato,sitemap+HTML (separate shop domain),2026-12-06,0,0,0,0,0,,0,,,
+124,Hochstrasser Kaffeerösterei,https://www.hochstrasser.ch,other/unknown,sitemap+HTML,2026-12-06,0,0,0,0,0,,0,,,
+125,Utopia Coffee,https://utopiacoffee.ch,Squarespace,sitemap+HTML,2026-12-06,38,0,38,0,38,accessories / non-coffee: 24; cold brew / RTD: 6; not coffee (other product): 8,0,,,
+126,The Goodlife Coffee Company,https://thegoodlifecoffee.com,Shopify,API (Shopify products.json),2026-12-06,91,0,91,46,45,accessories / non-coffee: 24; cold brew / RTD: 1; drip bags: 1; gift box / mixed set: 5; not coffee (other product): 14,142,,,
+127,Vaga Bon Café,https://www.vagaboncafe.ch,Shopify,API (Shopify products.json),2026-12-06,30,0,30,21,9,accessories / non-coffee: 3; capsules: 1; not coffee (other product): 5,20,,,
+128,CaféOli,https://cafeoli.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,19,0,19,7,12,accessories / non-coffee: 6; cold brew / RTD: 1; gift box / mixed set: 1; not coffee (other product): 4,19,,,
+129,Zahno Cafés de Spécialité,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+130,Kooka Coffee,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+131,Chronic.,https://chronic.ch,Shopify,API (Shopify products.json),2026-12-06,224,0,224,17,207,accessories / non-coffee: 185; capsules: 1; drip bags: 1; gift box / mixed set: 8; not coffee (other product): 12,43,,,
+132,Boréal Coffee,https://borealcoffee.ch,NA,skipped (blocked_403),2026-12-06,0,0,0,0,0,,0,blocked_403,,blocked_403
+133,TORPEDO Coffee,https://www.torpedocoffee.org,Squarespace,sitemap+HTML,2026-12-06,120,0,120,17,103,accessories / non-coffee: 75; capsules: 3; duplicate listing (translation): 1; gift box / mixed set: 3; green coffee: 1; not coffee (other product): 20,89,,,
+134,MUYU Coffee Roasters,https://muyu.coffee,Squarespace,sitemap+HTML,2026-12-06,20,0,20,7,13,accessories / non-coffee: 12; not coffee (other product): 1,9,,,
+135,Caffè Suiso,https://www.caffesuiso.ch,Shopify,API (Shopify products.json),2026-12-06,21,0,21,12,9,accessories / non-coffee: 5; gift box / mixed set: 3; subscription without identified coffee: 1,96,,,
+136,Torrefazione Caffè Ferrini,https://caffeferrini.ch,NA,skipped (blocked_403),2026-12-06,0,0,0,0,0,,0,blocked_403,,blocked_403
+137,Caffè Carlito,https://www.carlito.ch,NA,skipped (exception:SSLError),2026-12-06,0,0,0,0,0,,0,,,exception:SSLError
+138,Black & Blaze,https://www.blackandblaze.com,WooCommerce,API (WooCommerce Store API),2026-12-06,29,0,29,7,22,accessories / non-coffee: 18; capsules: 1; gift box / mixed set: 1; not coffee (other product): 2,12,,,
+139,Quintacoira Kaffeerösterei,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+140,PATAP Kaffee,https://patap.ch,WooCommerce,API (WooCommerce Store API),2026-12-06,23,0,23,23,0,,67,,,
+141,somos café,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+142,bullet&beans | kaffeerösterei riehen,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+143,Roasticious,https://roasticious.com,WooCommerce,API (WooCommerce Store API),2026-12-06,21,0,21,16,5,accessories / non-coffee: 3; gift box / mixed set: 1; green coffee: 1,43,,,
+144,Berghaus & Rösterei Schwefelberg,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+145,Code Brew Beans,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+146,Kupferbohne,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+147,ISULE Coffee,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+148,LE PEDALEUR,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+149,Torracafé,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+150,Glarner Kaffeebar & Rösterei,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+151,Café Tacuba,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+152,Caffè Uno Espressobars & Rösterei,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+153,Suave Kaffee,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+154,Röstpost,https://roestpost.ch,custom (Next.js),sitemap+HTML,2026-12-06,88,19,176,84,92,accessories / non-coffee: 2; duplicate listing (catalogue tile of a product page): 88; not coffee (other product): 2,232,,,
+155,Stadtrösterei,https://stadtroesterei.ch,Magento,link-crawl+HTML,2026-12-06,8,0,8,4,4,duplicate listing (translation): 4,7,,,
+156,Masaba Coffee,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+157,Caffè Créor,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url
+158,Ex Machina,NA,NA,skipped (no_url),2026-12-06,0,0,0,0,0,,0,,,no_url

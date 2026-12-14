@@ -1,0 +1,87 @@
+seller_id,name,type,city,canton,url,roasts_own,specialty_flag,exclusion_reason,found_via,market_country
+U001,Bean & Bean,tostador,New York,NY,https://beannbeancoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U002,Bird Rock,tostador,San Diego,CA,https://birdrockcoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U003,Black & White,tostador,Raleigh,NC,https://blackwhiteroasters.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U004,BlendIn,tostador,Sugar Land,TX,https://blendincoffeeclub.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U005,Brandywine,tostador,Wilmington,DE,https://www.brandywinecoffeeroasters.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U006,Brooklyn Roasting,tostador,Brooklyn,NY,https://brooklynroasting.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U007,Camano Island,tostador,Camano Island,WA,https://camanoislandcoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U008,Cat & Cloud,tostador,Santa Cruz,CA,https://catandcloud.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U009,Counter Culture,tostador,Durham,NC,https://counterculturecoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U010,Dessert Oasis,tostador,Ferndale,MI,https://dessertoasiscoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U011,Dogwood,tostador,Minneapolis,MN,https://dogwoodcoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U012,Dune,tostador,Carpinteria,CA,https://dunecoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U013,Equator,tostador,San Rafael,CA,https://equatorcoffees.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U014,Flower Child,tostador,Oakland,CA,https://flowerchildcoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U015,French Truck,tostador,New Orleans,LA,https://www.frenchtruckcoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U016,Frequent,tostador,San Diego,CA,https://frequentcoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U017,George Howell,tostador,Acton,MA,https://georgehowellcoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U018,Greater Goods,tostador,Austin,TX,https://greatergoodsroasting.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U019,H&S Coffee Roasters,tostador,Laramie,WY,https://hscoffeeroasters.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U020,Hatchet,tostador,Boone,NC,https://hatchetcoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U021,Heart,tostador,Portland,OR,https://heartroasters.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U022,Helm,tostador,Indianapolis,IN,https://helmcoffeeroasters.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U023,HEX,tostador,Charlotte,NC,https://hex.coffee,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U024,Huckleberry,tostador,Denver,CO,https://huckleberryroasters.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U025,Hula Daddy,tostador,Holualoa,HI,https://huladaddy.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U026,Hydrangea,tostador,Berkeley,CA,https://hydrangea.coffee,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U027,Ilse,tostador,Canaan,CT,https://ilsecoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U028,Intelligentsia,tostador,Chicago,IL,https://intelligentsia.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U029,Klatch,tostador,Rancho Cucamonga,CA,https://klatchcoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U030,Kuma,tostador,Seattle,WA,https://kumacoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U031,Little Waves,tostador,Durham,NC,https://littlewaves.coffee,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U032,Little Wolf,tostador,Ipswich,MA,https://littlewolf.coffee,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U033,Methodical,tostador,Greenville,SC,https://methodicalcoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U034,Metric,tostador,Chicago,IL,https://metriccoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U035,Moonwake,tostador,San Jose,CA,https://moonwakecoffeeroasters.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U036,Moxie,tostador,Phoenix,AZ,https://moxiecoffeeco.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U037,Nguyen Coffee Supply,tostador,Brooklyn,NY,https://nguyencoffeesupply.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U038,Onyx Coffee Lab,tostador,Rogers,AR,https://onyxcoffeelab.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U039,Partners,tostador,Brooklyn,NY,https://partnerscoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U040,Passenger,tostador,Lancaster,PA,https://passengercoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U041,Perc,tostador,Savannah,GA,https://perccoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U042,Presta,tostador,Tucson,AZ,https://prestacoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U043,Prodigal,tostador,Boulder,CO,https://getprodigal.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U044,Proud Mary,tostador,Portland,OR,https://proudmarycoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U045,ReAnimator,tostador,Philadelphia,PA,https://reanimatorcoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U046,Rowan,tostador,Asheville,NC,https://rowancoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U047,Ruby,tostador,Nelsonville,WI,https://rubycoffeeroasters.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U048,Sey,tostador,Brooklyn,NY,https://seycoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U049,Shoebox,tostador,Chicago,IL,https://shoebox.coffee,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U050,Sightglass,tostador,San Francisco,CA,https://sightglasscoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U051,Stovetop,tostador,Holland,MI,https://stovetoproasters.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U052,Stumptown,tostador,Portland,OR,https://stumptowncoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U053,Sweet Bloom,tostador,Lakewood,CO,https://sweetbloomcoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U054,Tandem,tostador,Portland,ME,https://tandemcoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U055,Temple,tostador,Sacramento,CA,https://templecoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U056,Variety,tostador,Brooklyn,NY,https://varietycoffeeroasters.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U057,Verve,tostador,Santa Cruz,CA,https://vervecoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U058,Vigilante,tostador,Hyattsville,MD,https://vigilantecoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U059,Vignette,tostador,Greensboro,NC,https://vignettecoffee.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U060,Wonderstate,tostador,Viroqua,WI,https://wonderstate.com,yes,yes,,lotandorigin.com/api/roasters (roaster directory),US
+U061,Coava Coffee Roasters,tostador,Portland,OR,https://coavacoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U062,Blue Bottle Coffee,tostador,Oakland,CA,https://bluebottlecoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U063,Ritual Coffee Roasters,tostador,San Francisco,CA,https://ritualcoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U064,Madcap Coffee,tostador,Grand Rapids,MI,https://madcapcoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U065,Olympia Coffee Roasting,tostador,Olympia,WA,https://www.olympiacoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U066,Parlor Coffee,tostador,Brooklyn,NY,https://parlorcoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U067,Saint Frank Coffee,tostador,San Francisco,CA,https://saintfrankcoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U068,Corvus Coffee Roasters,tostador,Denver,CO,https://corvuscoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U069,Camber Coffee,tostador,Bellingham,WA,https://cambercoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U070,Messenger Coffee,tostador,Kansas City,MO,https://messengercoffee.co,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U071,Tinker Coffee,tostador,Indianapolis,IN,https://tinkercoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U072,Vibrant Coffee Roasters,tostador,,,https://vibrantcoffeeroasters.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U073,Dayglow Coffee,tostador,Chicago,IL,https://dayglow.coffee,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U074,Ceremony Coffee Roasters,tostador,Annapolis,MD,https://ceremonycoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U075,Augie's Coffee,tostador,Redlands,CA,https://augiescoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U076,Joe Coffee Company,tostador,New York,NY,https://joecoffeecompany.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U077,Water Avenue Coffee,tostador,Portland,OR,https://wateravenuecoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U078,Elm Coffee Roasters,tostador,Seattle,WA,https://elmcoffeeroasters.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U079,Herkimer Coffee,tostador,Seattle,WA,https://herkimercoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U080,Kickapoo Coffee,tostador,Viroqua,WI,https://kickapoocoffee.com,yes,no,same business as U060 (Kickapoo rebranded as Wonderstate; site redirects),"candidate list (project brief / researcher), verified by 01_detect",US
+U081,Novo Coffee,tostador,Denver,CO,https://novocoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U082,Panther Coffee,tostador,Miami,FL,https://panthercoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U083,Steady State Roasting,tostador,Carlsbad,CA,https://steadystateroasting.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U084,Mostra Coffee,tostador,San Diego,CA,https://mostracoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U085,Archetype Coffee,tostador,Omaha,NE,https://archetypecoffee.com,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US
+U086,Rose Coffee,tostador,,,https://rosecoffee.co,yes,yes,,"candidate list (project brief / researcher), verified by 01_detect",US

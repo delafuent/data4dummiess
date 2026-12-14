@@ -1,0 +1,206 @@
+seller_id,seller_name,market_country,product_name,variant_title,price_original,currency_original,url
+M001,Almanegra Café,MX,Modbar Pour Over,Default Title,151299.0,MXN,https://almanegra.cafe/products/modbar-pour-over
+M001,Almanegra Café,MX,Pasaporte Mexicano del Café de Especialidad,Default Title,150.0,MXN,https://almanegra.cafe/products/pasaporte-mexicano-del-cafe-de-especialidad
+M003,Cucurucho Café,MX,Mazateca - Oaxaca,,250.0,MXN,https://cucuruchocafe.com/tienda/p/mazateca-oaxaca
+M003,Cucurucho Café,MX,Playera edición Mazateca Oaxaca - Paloma,Mediano,400.0,MXN,https://cucuruchocafe.com/tienda/p/playera-edicin-mazateca-oaxaca-paloma
+M003,Cucurucho Café,MX,Playera edición Mazateca Oaxaca - Flor,Mediano,400.0,MXN,https://cucuruchocafe.com/tienda/p/playera-edicin-mazateca-oaxaca-flor
+M003,Cucurucho Café,MX,L’Oro di Napoli — Espresso Napolitano (Edición México),,310.0,MXN,https://cucuruchocafe.com/tienda/p/oro-di-napoli
+M006,Café Negro Coyoacán,MX,San Pellegrino Melograno & Arancia,Default Title,59.0,MXN,https://cafenegrocoyoacan.com/products/san-pellegrino-melograno-arancia
+M006,Café Negro Coyoacán,MX,Felix-Schorle Maracuyá Veracruz,Default Title,59.0,MXN,https://cafenegrocoyoacan.com/products/felix-schorle-maracuya-veracruz
+M006,Café Negro Coyoacán,MX,Búho Jamaica-Granada,Default Title,59.0,MXN,https://cafenegrocoyoacan.com/products/buho-jamaica-granada
+M007,Exploradores de Café,MX,Flair Espresso,PRO 3 BLACK,6500.0,MXN,https://www.exploradores.cafe/products/flair-espresso
+M007,Exploradores de Café,MX,Brew — Tu mejor café en casa,Por persona,800.0,MXN,https://www.exploradores.cafe/products/brew-tu-mejor-cafe-en-casa
+M009,Café Tal,MX,Mandil CAFÉ TAL,,200.0,MXN,https://www.cafe-tal.com.mx/product-page/mandil-caf%C3%A9-tal
+M010,Café Brújula,MX,House Blend + Mezcal,Default Title,750.0,MXN,https://cafebrujula.com/products/house-blend-mezcal
+M010,Café Brújula,MX,Café con mezcal,100 grm,114.0,MXN,https://cafebrujula.com/products/cafe-de-especialidad-reposado-con-mezcal-artesanal
+M010,Café Brújula,MX,Negro Santo,100 grm,96.0,MXN,https://cafebrujula.com/products/darth-roasted
+M010,Café Brújula,MX,House Blend,100 grm,83.0,MXN,https://cafebrujula.com/products/house-blend
+M010,Café Brújula,MX,House Blend + Negro Santo,Default Title,697.0,MXN,https://cafebrujula.com/products/house-blend-negro-santo
+M011,Cafeología,MX,Tueste y Cata,Básico del 04 al 07 de Agosto 2026,10725.0,MXN,https://tienda.cafeologia.cafe/products/tueste
+M016,Capeltic,MX,sCapel Antsetic - Café de Mujeres EN GRANO,,120.0,MXN,https://cafecapeltic.agrojusto.com/products/scapel-antsetic-cafe-de-mujeres-en-grano
+M018,Café Gila,MX,Paquete Especial GILA Regiones,Default Title,489.0,MXN,https://cafegila.com/products/3pack-gila-regiones
+M023,Cardommo,MX,"AVELLINO | Notas de Avellana. Café Córdoba, Veracruz.",,190.0,MXN,https://www.cardommo.com/product-page/avellino-notas-de-avellana-caf%C3%A9-c%C3%B3rdoba-veracruz
+M023,Cardommo,MX,"CAFFETO INTENSO | Tueste Oscuro. Córdoba, Veracruz.",,160.0,MXN,https://www.cardommo.com/product-page/caffeto-intenso-tueste-oscuro-c%C3%B3rdoba-veracruz
+M023,Cardommo,MX,"CAFÉ DE OLLA | Café Veracruz mezclado con piloncillo, canela, y anís.",,290.0,MXN,https://www.cardommo.com/product-page/caf%C3%A9-de-olla-caf%C3%A9-veracruz-mezclado-con-piloncillo-canela-y-an%C3%ADs
+M023,Cardommo,MX,"CAFFETO | Córdoba, Veracruz. Tueste Medio Oscuro.",,160.0,MXN,https://www.cardommo.com/product-page/caffeto-c%C3%B3rdoba-veracruz-tueste-medio-oscuro
+M023,Cardommo,MX,"LONGFORT | Notas de Crema Irlandesa. Café Córdoba, Veracruz.",,190.0,MXN,https://www.cardommo.com/product-page/longfort-notas-de-vainilla-francesa-caf%C3%A9-c%C3%B3rdoba-veracruz
+M023,Cardommo,MX,"GALLIA | Notas de Vainilla Francesa. Café Córdoba, Veracruz.",,190.0,MXN,https://www.cardommo.com/product-page/gallia-notas-de-vainilla-francesa-caf%C3%A9-c%C3%B3rdoba-veracruz
+M023,Cardommo,MX,"Café SELECCIÓN | Veracruz, Tueste Medio; mezcla con semillas de cardamomo.",,190.0,MXN,https://www.cardommo.com/product-page/caf%C3%A9-selecci%C3%B3n-chiapas-tueste-medio-mezcla-con-semillas-de-cardamomo
+M023,Cardommo,MX,"MEZCLA ESPECIAL Dos Tuestes | Córdoba, Veracruz.",,160.0,MXN,https://www.cardommo.com/product-page/mezcla-especial-dos-tuestes-c%C3%B3rdoba-veracruz
+M023,Cardommo,MX,SUBLEMMO | Veracruz & Chiapas; mezcla de origen y tuestes.,,160.0,MXN,https://www.cardommo.com/product-page/sublemmo-veracruz-chiapas-mezcla-de-origen-y-tuestes
+M023,Cardommo,MX,"CHIAPAS 1400| Soconusco, Chiapas, Tueste Medio.",,160.0,MXN,https://www.cardommo.com/product-page/chiapas-1400-soconusco-chiapas-tueste-medio
+M034,Gran Café de la Parroquia,MX,Paquete 25 Bolsas,,5000.0,MXN,https://grancafedelaparroquia.com/producto/paquete-25-bolsas/
+M034,Gran Café de la Parroquia,MX,Paquete 10 Bolsas,,2000.0,MXN,https://grancafedelaparroquia.com/producto/paquete-10-bolsas/
+M034,Gran Café de la Parroquia,MX,Mousepad Café Tostado,,100.0,MXN,https://grancafedelaparroquia.com/producto/mousepad-cafe-tostado/
+M036,Cafiver,MX,Cafiver monodosis (300 pzas),Default Title,1842.0,MXN,https://tienda.cafiver.com/products/cafiver-monodosis-300-pzas
+M036,Cafiver,MX,Cafiver monodosis descafeinado (300 pzas),Default Title,1914.0,MXN,https://tienda.cafiver.com/products/cafiver-monodosis-descafeinado-300-pzas
+M036,Cafiver,MX,Negro Café de 32g en Doypack,Default Title,30.0,MXN,https://tienda.cafiver.com/products/negro-cafe-de-32g-en-doypack
+M064,Ámbar Café Especial,MX,Cata de cafés de especialidad,Por definir,400.0,MXN,https://ambarcafeespecial.com/products/cata-de-cafes-de-especialidad
+U004,BlendIn,US,Gesha Village Honey Lot E25,Default,40.0,USD,https://blendincoffeeclub.com/products/gesha-village-honey-lot-e25
+U004,BlendIn,US,Elida Washed Torre Centro,Default Title,40.0,USD,https://blendincoffeeclub.com/products/elida-washed-torre-centro
+U004,BlendIn,US,Agricola Alto Jaramillo Natural Geisha Lot 14,Default Title,40.0,USD,https://blendincoffeeclub.com/products/agricola-alto-jaramillo-natural-geisha-lot-14
+U004,BlendIn,US,La Negrita Wush Wush,Default Title,40.0,USD,https://blendincoffeeclub.com/products/la-negrita-wush-wush-pinnacle
+U004,BlendIn,US,Finca Los Cenizos Geisha Honey Lot 162,Default Title,40.0,USD,https://blendincoffeeclub.com/products/finca-los-cenizos-geisha-honey-lot-162
+U004,BlendIn,US,BlendIn x Meraki - Panelita,Default Title,19.0,USD,https://blendincoffeeclub.com/products/blendin-x-meraki-panelita
+U004,BlendIn,US,Adaura Natural Absolu,Default Title,40.0,USD,https://blendincoffeeclub.com/products/adaura-natural-absolu
+U004,BlendIn,US,Hachi Sutera #4 Sous-vide,Default Title,40.0,USD,https://blendincoffeeclub.com/products/panama-hachi-sutera-4-sous-vide-geisha
+U004,BlendIn,US,BlendIn x Meraki - Final Round,Default Title,20.0,USD,https://blendincoffeeclub.com/products/blendin-x-meraki-final-round
+U005,Brandywine,US,India - Kerehaklu - Anoxic Natural,Default Title,28.0,USD,https://www.brandywinecoffeeroasters.com/products/india-kerehaklu-anoxic-natural
+U005,Brandywine,US,Filthy Animal 2026,Default Title,28.0,USD,https://www.brandywinecoffeeroasters.com/products/filthy-animal-2026
+U005,Brandywine,US,Colombia - Finca La Concepcion - Washed,Default Title,28.0,USD,https://www.brandywinecoffeeroasters.com/products/colombia-la-concepcion-double-fermentation-washed
+U005,Brandywine,US,Ethiopia - Decaf UVVW - Natural,Default Title,26.0,USD,https://www.brandywinecoffeeroasters.com/products/ethiopia-decaf-evvw-natural
+U005,Brandywine,US,Upcycled Spoon Rest (BCR),Default Title,30.0,USD,https://www.brandywinecoffeeroasters.com/products/upcycled-spoon-rest
+U005,Brandywine,US,Brandywine Coffee Roasters Dog Toy!,Default Title,10.0,USD,https://www.brandywinecoffeeroasters.com/products/brandywine-coffee-roasters-dog-toy
+U007,Camano Island,US,Java Jackets,,61.44,USD,https://camanoislandcoffee.com/shop-for-coffee-and-gifts/wholesale-coffee/hot-sleeves/
+U009,Counter Culture,US,Elmer Perez,Default Title,25.0,USD,https://counterculturecoffee.com/products/elmer-perez
+U009,Counter Culture,US,Finca Idania – Pacamara Variety,Default Title,28.0,USD,https://counterculturecoffee.com/products/finca-idania-pacamara-variety
+U009,Counter Culture,US,Finca El Puente Swiss Water Decaf,Default Title,29.0,USD,https://counterculturecoffee.com/products/decaf-finca-el-puente
+U009,Counter Culture,US,Laba Gesha - Natural Sundried,Default Title,26.0,USD,https://counterculturecoffee.com/products/laba-gesha-natural-sundried
+U009,Counter Culture,US,El Conacaste – Java Variety,Default Title,26.0,USD,https://counterculturecoffee.com/products/el-conacaste-java-variety
+U009,Counter Culture,US,Finca El Puente - Honey Processed,Default Title,26.0,USD,https://counterculturecoffee.com/products/finca-el-puente-honey
+U009,Counter Culture,US,Finca El Puente – Anaerobic Washed,Default Title,27.0,USD,https://counterculturecoffee.com/products/finca-el-puente-anaerobic-washed
+U009,Counter Culture,US,Finca Santa Elena - Pacamara Honey,Default Title,23.0,USD,https://counterculturecoffee.com/products/finca-santa-elena-pacamara-honey
+U009,Counter Culture,US,Fundochamba - Extended Fermentation,Default Title,27.0,USD,https://counterculturecoffee.com/products/fundochamba-extended-fermentation
+U009,Counter Culture,US,Esgar Fernandez,Default Title,27.0,USD,https://counterculturecoffee.com/products/esgar-fernandez
+U009,Counter Culture,US,El Buen Pastor,Default Title,28.0,USD,https://counterculturecoffee.com/products/el-buen-pastor
+U009,Counter Culture,US,Sanctuary,Default Title,24.0,USD,https://counterculturecoffee.com/products/sanctuary
+U009,Counter Culture,US,Shiferaw Dukale - Natural Sundried,Default Title,27.0,USD,https://counterculturecoffee.com/products/shiferaw-dukale-natural-sundried
+U009,Counter Culture,US,Finca Virgen de Copacabana,Default Title,23.0,USD,https://counterculturecoffee.com/products/finca-virgen-de-copacabana
+U009,Counter Culture,US,Buliza Dark Roast,Default Title,23.0,USD,https://counterculturecoffee.com/products/buliza-dark-roast
+U009,Counter Culture,US,Yacuanquer,Default Title,24.0,USD,https://counterculturecoffee.com/products/yacuanquer
+U009,Counter Culture,US,Damian Espinoza,Default Title,27.0,USD,https://counterculturecoffee.com/products/damian-espinoza
+U009,Counter Culture,US,Los Charapanos,Default Title,22.0,USD,https://counterculturecoffee.com/products/los-charapanos-1
+U010,Dessert Oasis,US,"Espresso Masterclass | January 23, 2027","Saturday | January 23, 2027 | 9am-5pm",842.95,USD,https://docr.coffee/products/espresso-masterclass-january-23-2027
+U010,Dessert Oasis,US,Colorful Coffee,Default Title,21.95,USD,https://docr.coffee/products/coffee-subscription
+U012,Dune,US,Aiden Precision Coffee Maker,Matte Black,376.95,USD,https://www.dunecoffee.com/products/aiden-precision-coffee-maker
+U014,Flower Child,US,Elida Estate - Gesha,Default Title,73.95,USD,https://flowerchildcoffee.com/products/elida-estate-gesha
+U014,Flower Child,US,Danche White Honey,Default Title,26.95,USD,https://flowerchildcoffee.com/products/danche
+U014,Flower Child,US,La Esmeralda Gesha,Default Title,70.95,USD,https://flowerchildcoffee.com/products/la-esmeralda-gesha
+U018,Greater Goods,US,Intermediate Espresso,Single,175.0,USD,https://greatergoodsroasting.com/products/intermediate-espresso-1
+U018,Greater Goods,US,Pour Over Pouches,1 Pouch / Good Vibes,3.0,USD,https://greatergoodsroasting.com/products/pour-over-pouches
+U018,Greater Goods,US,Intro to Espresso,Individual,125.0,USD,https://greatergoodsroasting.com/products/intro-to-espresso
+U025,Hula Daddy,US,Hula Daddy Hale Coffee,Medium / Whole bean,49.95,USD,https://huladaddy.com/products/hula-daddy-hale-coffee
+U025,Hula Daddy,US,Hula Daddy Coffee of the Month,Whole Bean,104.95,USD,https://huladaddy.com/products/coffee-of-the-month
+U026,Hydrangea,US,Coal,Default Title,29.95,USD,https://hydrangea.coffee/products/secret-shop
+U029,Klatch,US,SCA Intro To Coffee,October 3rd - 10:00 AM - 2:30 PM - Saturday / 8767 Onyx Ave Rancho Cucamonga CA 91730,295.0,USD,https://www.klatchcoffee.com/products/sca-intro-to-coffee
+U037,Nguyen Coffee Supply,US,Truegrit (100% Robusta),Whole Beans,22.0,USD,https://nguyencoffeesupply.com/products/grit-100-peaberry-robusta
+U037,Nguyen Coffee Supply,US,Loyalty (Robusta & Arabica),Ground,22.0,USD,https://nguyencoffeesupply.com/products/local-brooklyn-roasted-vietnamese-robusta-arabica-coffee
+U038,Onyx Coffee Lab,US,Southern Weather - Cometeer,450lbs,4725.0,USD,https://onyxcoffeelab.com/products/southern-weather-cometeer
+U038,Onyx Coffee Lab,US,Solace,Default Title,87.6,USD,https://onyxcoffeelab.com/products/solace
+U038,Onyx Coffee Lab,US,Aiden Precision Coffee Maker,Matte Black,399.95,USD,https://onyxcoffeelab.com/products/aiden-precision-coffee-maker-1
+U038,Onyx Coffee Lab,US,Power Nap - Cometeer,Supersack (450lb),5737.5,USD,https://onyxcoffeelab.com/products/power-nap-cometeer
+U038,Onyx Coffee Lab,US,Decaf Espresso - Peru Norandino - Sample Only,Default Title,15.0,USD,https://onyxcoffeelab.com/products/decaf-espresso-peru-norandino-sample-only
+U038,Onyx Coffee Lab,US,Mexico Coke Case,Default Title,45.27,USD,https://onyxcoffeelab.com/products/mexico-coke-case
+U038,Onyx Coffee Lab,US,Mexico Sprite Case,Default Title,45.27,USD,https://onyxcoffeelab.com/products/mexico-sprite-case
+U040,Passenger,US,Edgar Garcia Ossa Gesha - 2022,,14.5,USD,https://drinkpassenger.com/products/edgar-garcia-ossa-gesha
+U040,Passenger,US,Montecarlos Gesha - 2022,,14.25,USD,https://drinkpassenger.com/products/montecarlos-gesha
+U040,Passenger,US,Ratnagiri Estate - Anaerobic Process,,13.5,USD,https://drinkpassenger.com/products/ratnagiri-estate-anaerobic-process
+U040,Passenger,US,Kerehaklu Robusta - Anoxic Dry Process - 2022,,8.0,USD,https://drinkpassenger.com/products/kerehaklu-robusta-anoxic-dry-process
+U040,Passenger,US,Three Education Lots from India,,38.5,USD,https://drinkpassenger.com/products/3-education-lots-from-india
+U040,Passenger,US,Nesru Abanura - Dry Process - 2023,,11.5,USD,https://drinkpassenger.com/products/nesru-abanura-dry-process
+U040,Passenger,US,Ninga - Honey Process,,13.25,USD,https://drinkpassenger.com/products/ninga-honey-processed
+U040,Passenger,US,Mikuba - Dry Process - 2022,,14.25,USD,https://drinkpassenger.com/products/mikuba-dry-processed
+U040,Passenger,US,Roasted Dong Ding,,33.25,USD,https://drinkpassenger.com/products/roasted-dong-ding
+U040,Passenger,US,Gesha Village Estate - Oma Dry Process - 2024,,39.25,USD,https://drinkpassenger.com/products/gesha-village-oma-dry-process
+U040,Passenger,US,Saut Farmers - Dry Process - 2022,,20.25,USD,https://drinkpassenger.com/products/saut-farmers
+U040,Passenger,US,Ivan Gutierrez SL28 - 2024,,24.5,USD,https://drinkpassenger.com/products/ivan-gutierrez-sl28
+U040,Passenger,US,Ivan Gutierrez Gesha - 2024,,49.25,USD,https://drinkpassenger.com/products/ivan-gutierrez-gesha
+U040,Passenger,US,Divino NiÃ±o Gesha - Education Lot - 2024,,25.5,USD,https://drinkpassenger.com/products/divino-nino-gesha-wet-process-education-lot-2024
+U040,Passenger,US,Gesha Village Lot #106 - Dry Process,,36.25,USD,https://drinkpassenger.com/products/gesha-village-lot-106-dry-process
+U040,Passenger,US,Gesha Village Lot #76 - Honey Process,,36.25,USD,https://drinkpassenger.com/products/gesha-village-lot-76-honey-process
+U040,Passenger,US,Monteverde Gesha - 2015,,23.5,USD,https://drinkpassenger.com/products/monteverde-gesha
+U041,Perc,US,Wild Fundle,Default Title,78.95,USD,https://perccoffee.com/products/wild-fundle
+U041,Perc,US,Mild Fundle,Default Title,63.95,USD,https://perccoffee.com/products/mild-fundle
+U041,Perc,US,The Physics of Filter Coffee,Default Title,42.95,USD,https://perccoffee.com/products/the-physics-of-filter-coffee
+U041,Perc,US,Archive: Ethiopia Niguse Nara,Default Title,25.95,USD,https://perccoffee.com/products/ethiopia-niguse-nara
+U043,Prodigal,US,Prodigal Holiday Party - 2026,9am - 12pm | Sunday December 13,10.0,USD,https://getprodigal.com/products/prodigal-holiday-party-2026
+U043,Prodigal,US,El Itacayo DRD Geisha,Default Title,42.0,USD,https://getprodigal.com/products/el-itacayo-drd-geisha
+U043,Prodigal,US,Heyvis Sagastume,Default Title,35.0,USD,https://getprodigal.com/products/heyvis-sagastume
+U043,Prodigal,US,La Estrella,Default Title,35.0,USD,https://getprodigal.com/products/la-estrella
+U043,Prodigal,US,Jorge Rojas Lot #10,Default Title,30.0,USD,https://getprodigal.com/products/jorge-rojas-lot-10
+U043,Prodigal,US,El Obraje,Default Title,37.0,USD,https://getprodigal.com/products/el-obraje-1
+U043,Prodigal,US,El Itacayo,Default Title,35.0,USD,https://getprodigal.com/products/el-itacayo
+U043,Prodigal,US,Habtamu Guji G1,Default Title,24.0,USD,https://getprodigal.com/products/habtamu-guji-g1
+U043,Prodigal,US,Finca El Tabor,Default Title,32.0,USD,https://getprodigal.com/products/finca-el-tabor
+U043,Prodigal,US,Zuria Blend,Default Title,25.0,USD,https://getprodigal.com/products/zuria-blend
+U043,Prodigal,US,THE PHYSICS OF ESPRESSO,Default Title,45.0,USD,https://getprodigal.com/products/the-physics-of-espresso
+U043,Prodigal,US,WORLD ATLAS OF COFFEE,Default Title,29.0,USD,https://getprodigal.com/products/world-atlas-of-coffee-by-james-hoffmann
+U043,Prodigal,US,THE COFFEE ROASTERS COMPANION,Default Title,45.0,USD,https://getprodigal.com/products/the-coffee-roasters-companion
+U043,Prodigal,US,DEAR COFFEE BUYER,Default Title,39.0,USD,https://getprodigal.com/products/dear-coffee-buyer-by-ryan-brown
+U043,Prodigal,US,COFFEE ROASTING BEST PRACTICES,Default Title,45.0,USD,https://getprodigal.com/products/coffee-roasting-best-practices
+U044,Proud Mary,US,LIMITED | PANAMA | Finca Momoto - Camino | Geisha | Natural,Default Title,32.95,USD,https://proudmarycoffee.com/products/limited-panama-finca-momoto-camino-geisha-natural
+U047,Ruby,US,Ethiopia Flash-Chilled Coffee (4-pack),Default Title,19.0,USD,https://rubycoffeeroasters.com/products/ruby-canned-black-coffee-4-pack
+U047,Ruby,US,Ethiopia Flash-Chilled Coffee (4-pack) - WholesaleMerch,Default Title,15.8,USD,https://rubycoffeeroasters.com/products/ethiopia-canned-cold-coffee-wholesalemerch
+U048,Sey,US,2022 Carmen Del Socorro; La Granada - Colombia,Default Title,151.95,USD,https://www.seycoffee.com/products/carmen-del-socorro
+U048,Sey,US,2022 Eladio Chamaya; La Palta - Peru,Default Title,21.95,USD,https://www.seycoffee.com/products/eladio-chamaya
+U048,Sey,US,2022 Ticuna; El Mirador - Colombia,Default Title,21.95,USD,https://www.seycoffee.com/products/ticuna-typica
+U048,Sey,US,2022 Ticuna; El Esquilino - Colombia,Default Title,21.95,USD,https://www.seycoffee.com/products/ticuna-sl28
+U048,Sey,US,"2022 Ticuna; El Diviso, Pink Bourbon - Colombia",Default Title,21.95,USD,https://www.seycoffee.com/products/ticuna-pink-bourbon
+U048,Sey,US,"2022 Ticuna; El Diviso, Gesha - Colombia",Default Title,21.95,USD,https://www.seycoffee.com/products/ticuna-gesha
+U048,Sey,US,2022 Marleny Imbachi; Las Asturias - Colombia,Default Title,21.95,USD,https://www.seycoffee.com/products/marleny-imbachi
+U048,Sey,US,2021 Felipe Luzon; Finca Los Eucaliptos - Ecuador,Default Title,22.95,USD,https://www.seycoffee.com/products/felipe-luzon
+U048,Sey,US,2021 Jhonny Saavedra; El Acerillo - Peru,Default Title,21.95,USD,https://www.seycoffee.com/products/jhonny-saavedra
+U048,Sey,US,2021 Wilmer Galindez; Napoles - Colombia,Default Title,21.95,USD,https://www.seycoffee.com/products/wilmer-galindez
+U048,Sey,US,2021 Guerrero Quispe Onias; El Toche - Peru,Default Title,21.95,USD,https://www.seycoffee.com/products/guerrero-quispe-onias
+U048,Sey,US,2021 Maximiliano García Abad; El Huabo - Peru,Default Title,21.95,USD,https://www.seycoffee.com/products/maximiliano-garcia-abad
+U048,Sey,US,2021 Ulises Cerron; El Aguacate - Colombia,Default Title,21.95,USD,https://www.seycoffee.com/products/ulises-cerron
+U048,Sey,US,2021 Anyi Abigail Gomez; El Pinto - Honduras,Default Title,21.95,USD,https://www.seycoffee.com/products/anyi-abigail-gomez
+U048,Sey,US,"2021 Robert Pilliume; La Rerforma, Bourbon - Colombia",Default Title,21.95,USD,https://www.seycoffee.com/products/robert-pilliume-bourbon
+U048,Sey,US,2021 Teshome Gemechu - Ethiopia,Default Title,21.95,USD,https://www.seycoffee.com/products/teshome-gemechu
+U048,Sey,US,2021 Mapendo; Buchiro & Chebumba - Democratic Republic of the Congo,Default Title,21.95,USD,https://www.seycoffee.com/products/mapendo
+U048,Sey,US,2021 Apolonio Canales; El Picacho #2 - Honduras,Default Title,21.95,USD,https://www.seycoffee.com/products/apolonio-canales
+U048,Sey,US,2021 Olga Leticia Cabrera; Las Mandarinas - Honduras,Default Title,21.95,USD,https://www.seycoffee.com/products/olga-leticia-cabrera
+U048,Sey,US,"2021 Robert Pilliume; La Rerforma, Field Blend - Colombia",Default Title,21.95,USD,https://www.seycoffee.com/products/robert-pilliume-field-blend
+U048,Sey,US,2021 Oscar & Diego Hoyos; La Fortuna - Colombia,Default Title,21.95,USD,https://www.seycoffee.com/products/oscar-diego-hoyos
+U048,Sey,US,"2021 Mario Moreno; Piedras Amarillas, Gesha - Honduras",Default Title,29.95,USD,https://www.seycoffee.com/products/piedras-amarillas-gesha
+U048,Sey,US,2021 Gildardo Hoyos; El Calamar - Colombia,Default Title,21.95,USD,https://www.seycoffee.com/products/gildardo-hoyos
+U048,Sey,US,"2021 Isaias Fernandez; La Fincona, Catuai - Honduras",Default Title,21.95,USD,https://www.seycoffee.com/products/isaias-fernandez-catuai
+U048,Sey,US,2021 Chelbesa - Ethiopia,Default Title,20.95,USD,https://www.seycoffee.com/products/chelbesa
+U048,Sey,US,2021 Assefa Dukamo; Hamasho - Ethiopia,Default Title,40.95,USD,https://www.seycoffee.com/products/assefa-dukamo
+U048,Sey,US,2021 Heleanna Georgalis; Segera - Ethiopia,Default Title,21.95,USD,https://www.seycoffee.com/products/heleanna-georgalis-segera
+U048,Sey,US,2021 Olvin Moreno; Piranes - Honduras,Default Title,21.95,USD,https://www.seycoffee.com/products/olvin-moreno
+U049,Shoebox,US,Colombia Rigoberto Sánchez Pink Bourbon Washed,Bc-25 OTL 12/3,19.0,USD,https://shoebox.coffee/products/colombia-rigoberto-sanchez-pink-bourbon-washed
+U049,Shoebox,US,Guatemala Monte De Oro Gesha Natural,OTL 10/31,22.0,USD,https://shoebox.coffee/products/guatemala-monte-de-oro-gesha-natural
+U049,Shoebox,US,Panama Hachi Kōhaku Caturra Washed,OTL 10/30,22.0,USD,https://shoebox.coffee/products/panama-hachi-kohaku-caturra-washed
+U049,Shoebox,US,Ethiopia Tuma Tesso Lot 1 Washed,OTL - 9/15 batch,18.0,USD,https://shoebox.coffee/products/ethiopia-tuma-tesso-lot-1-washed
+U049,Shoebox,US,India Ratnagiri Estate Lot HH01 SLN9 Honey DRD,OTL,20.0,USD,https://shoebox.coffee/products/india-ratnagiri-estate-lot-hh01-sln9-honey-drd
+U049,Shoebox,US,Ethiopia Chelchele Washed,OTL,20.0,USD,https://shoebox.coffee/products/ethiopia-chelchele-washed
+U049,Shoebox,US,Bambito Estate Gesha Washed,OTL,35.0,USD,https://shoebox.coffee/products/bambito-estate-gesha-washed
+U049,Shoebox,US,Colombia Huila PB Field Blend Washed,OTL,15.0,USD,https://shoebox.coffee/products/colombia-huila-pb-field-blend-washed
+U049,Shoebox,US,Ecuador Los Toles Typica Double Washed,OTL,15.0,USD,https://shoebox.coffee/products/ecuador-los-toles-typica-double-washed
+U051,Stovetop,US,Flash Chilled Coffee Cans,Ethiopia Worka Chelbessa / 4 Pack,18.0,USD,https://stovetoproasters.com/products/flash-chilled-coffee-cans
+U051,Stovetop,US,Flash Chilled Coffee Cans - Wholesale,Ethiopia Worka Chelbessa / 4 Pack,14.0,USD,https://stovetoproasters.com/products/flash-chilled-coffee-cans-wholesale
+U053,Sweet Bloom,US,The Fermentation Project - Sold Out,Default Title,50.0,USD,https://sweetbloomcoffee.com/products/the-fermentation-project
+U057,Verve,US,Everlight Holiday Blend,Default Title,23.0,USD,https://www.vervecoffee.com/products/everlight-holiday-blend
+U059,Vignette,US,Toll Roasting,Default Title,2.0,USD,https://vignettecoffee.com/products/toll-roasting
+U059,Vignette,US,Personal Coffee Class at the Roastery - Any Level,1 hour,60.0,USD,https://vignettecoffee.com/products/personal-coffee-class-at-the-roastery-any-level
+U059,Vignette,US,Dialed-In Espresso - Level 2,Default Title,60.0,USD,https://vignettecoffee.com/products/dialed-in-espresso
+U059,Vignette,US,Personal Online Coffee Class - Any Level,1 hour,60.0,USD,https://vignettecoffee.com/products/personal-online-coffee-class
+U061,Coava Coffee Roasters,US,Aiden Precision Coffee Maker,Matte Black,399.95,USD,https://shop.coavacoffee.com/products/aiden-precision-coffee-maker
+U063,Ritual Coffee Roasters,US,"Farami Gesha, Costa Rica",,29.0,USD,https://ritualcoffee.com/shop/coffee/farami-gesha-costa-rica/
+U067,Saint Frank Coffee,US,Little Brother Espresso,Bulk lbs.,23.0,USD,https://www.saintfrankcoffee.com/products/little-brother-espresso
+U067,Saint Frank Coffee,US,Brother Sun,Bulk lbs.,22.0,USD,https://www.saintfrankcoffee.com/products/brother-sun
+U069,Camber Coffee,US,Colombia Oporapa Pink Bourbon,,33.0,USD,https://cambercoffee.com/product/colombia-oporapa-pink-bourbon/
+U069,Camber Coffee,US,Honduras Geovany Rivera,,24.0,USD,https://cambercoffee.com/product/honduras-geovany-rivera/
+U069,Camber Coffee,US,Ethiopia Gogogu,,28.0,USD,https://cambercoffee.com/product/ethiopia-gogogu/
+U069,Camber Coffee,US,Kenya Kianjiru AA,,26.5,USD,https://cambercoffee.com/product/kenya-kianjiru-aa/
+U069,Camber Coffee,US,Skyline Espresso,,23.0,USD,https://cambercoffee.com/product/skyline-espresso/
+U069,Camber Coffee,US,Big Joy Espresso,,23.0,USD,https://cambercoffee.com/product/big-joy-espresso/
+U069,Camber Coffee,US,Guatemala Santa Isabel,,24.0,USD,https://cambercoffee.com/product/guatemala-santa-isabel/
+U069,Camber Coffee,US,Frosthaven <BR>Winter Blend,,25.0,USD,https://cambercoffee.com/product/frosthaven/
+U072,Vibrant Coffee Roasters,US,Breville the Bambino™,,299.95,USD,https://www.vibrantcoffeeroasters.com/shop/p/bambino
+U072,Vibrant Coffee Roasters,US,Breville the Bambino Plus™,,499.95,USD,https://www.vibrantcoffeeroasters.com/shop/p/bambinoplus
+U072,Vibrant Coffee Roasters,US,Breville the Barista Express™,,699.95,USD,https://www.vibrantcoffeeroasters.com/shop/p/baristaexpress
+U072,Vibrant Coffee Roasters,US,Breville the Dual Boiler™,,1599.95,USD,https://www.vibrantcoffeeroasters.com/shop/p/dualboiler
+U072,Vibrant Coffee Roasters,US,Breville the Barista Touch™,,999.95,USD,https://www.vibrantcoffeeroasters.com/shop/p/baristatouch
+U072,Vibrant Coffee Roasters,US,Breville The Oracle Jet,,1999.95,USD,https://www.vibrantcoffeeroasters.com/shop/p/oraclejet
+U073,Dayglow Coffee,US,Muchagara AB,Default Title,29.95,USD,https://dayglow.coffee/products/muchagara-ab
+U073,Dayglow Coffee,US,Linacro Rodriguez,Default Title,32.95,USD,https://dayglow.coffee/products/linacro-rodriguez
+U073,Dayglow Coffee,US,La Catarata,Default Title,21.95,USD,https://dayglow.coffee/products/la-catarata-1
+U073,Dayglow Coffee,US,La Guaca,Default Title,23.95,USD,https://dayglow.coffee/products/la-guaca-1
+U073,Dayglow Coffee,US,Don Eli,Default Title,23.95,USD,https://dayglow.coffee/products/don-eli
+U073,Dayglow Coffee,US,El Silencio,Default Title,24.95,USD,https://dayglow.coffee/products/el-silencio-1
+U073,Dayglow Coffee,US,Kahawa Endelevu,Default Title,26.95,USD,https://dayglow.coffee/products/kahawa-endelevu
+U074,Ceremony Coffee Roasters,US,Something Special,Default Title,21.0,USD,https://ceremonycoffee.com/products/roasters-choice-blend
+U076,Joe Coffee Company,US,Honey Oat Latte,Default Title,40.0,USD,https://joecoffeecompany.com/products/honey-oat-latte
+U076,Joe Coffee Company,US,Amsterdam Coffee,20 count,34.0,USD,https://joecoffeecompany.com/products/amsterdam-coffee

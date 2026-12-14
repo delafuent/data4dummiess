@@ -1,0 +1,46 @@
+round,variable,n_checked,n_errors,n_wrong,n_missed,error_rate_pct
+1,in_scope (inclusion),30,11,11,0,36.7
+1,price,19,0,0,0,0.0
+1,weight,17,0,0,0,0.0
+1,origin,19,2,1,1,10.5
+1,is_blend,19,1,1,0,5.3
+1,variety,19,5,1,4,26.3
+1,process,19,3,3,0,15.8
+1,altitude,19,0,0,0,0.0
+1,tasting_notes,19,5,2,3,26.3
+1,roast_level,19,7,0,7,36.8
+1,intended_use,19,2,0,2,10.5
+1,species,19,0,0,0,0.0
+1,decaf,19,0,0,0,0.0
+1,organic,19,0,0,0,0.0
+1,cupping_score,0,0,0,0,
+2,in_scope (inclusion),30,2,2,0,6.7
+2,price,28,1,1,0,3.6
+2,weight,25,4,1,3,16.0
+2,origin,28,4,2,2,14.3
+2,is_blend,28,0,0,0,0.0
+2,variety,28,4,3,1,14.3
+2,process,28,2,2,0,7.1
+2,altitude,28,2,1,1,7.1
+2,tasting_notes,28,10,3,7,35.7
+2,roast_level,28,2,0,2,7.1
+2,intended_use,28,3,0,3,10.7
+2,species,28,1,1,0,3.6
+2,decaf,28,0,0,0,0.0
+2,organic,28,0,0,0,0.0
+2,cupping_score,28,0,0,0,0.0
+3,in_scope (inclusion),30,2,2,0,6.7
+3,price,28,0,0,0,0.0
+3,weight,26,0,0,0,0.0
+3,origin,28,3,2,1,10.7
+3,is_blend,28,0,0,0,0.0
+3,variety,28,0,0,0,0.0
+3,process,28,3,1,2,10.7
+3,altitude,28,3,2,1,10.7
+3,tasting_notes,28,6,1,5,21.4
+3,roast_level,28,2,1,1,7.1
+3,intended_use,28,1,0,1,3.6
+3,species,28,0,0,0,0.0
+3,decaf,28,0,0,0,0.0
+3,organic,28,0,0,0,0.0
+3,cupping_score,28,0,0,0,0.0

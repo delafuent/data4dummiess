@@ -1,0 +1,496 @@
+Rscript.exe : Warning messages:
+Au caractère Ligne:1 : 368
++ ... tch {} } }; & "C:\Program Files\R\R-4.3.2\bin\Rscript.exe" regresione ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning messages::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+1: package 'lmtest' was built under R version 4.3.3 
+2: package 'zoo' was built under R version 4.3.3 
+H.10 publicado: Release Date: December 7, 2026 
+       fecha    MXN    CHF
+1 2026-11-30 19.727 0.8425
+2 2026-12-01 19.653 0.8463
+3 2026-12-02 19.575 0.8501
+4 2026-12-03 19.694 0.8518
+5 2026-12-04 19.744 0.8510
+       fecha     FIX
+3 2026-12-11 19.9222
+4 2026-12-10 19.8703
+5 2026-12-09 19.7590
+6 2026-12-08 19.9158
+7 2026-12-07 19.8195
+  mercado moneda                                               fuente
+1      CH    CHF            Fed H.10 noon buying rate (=FRED DEXSZUS)
+2      MX    MXN            Fed H.10 noon buying rate (=FRED DEXMXUS)
+3      US    USD                                 USD (sin conversion)
+4      CH    CHF BCE cruce via EUR (SNB diario no disponible por API)
+5      MX    MXN                                          Banxico FIX
+6      US    USD                                 USD (sin conversion)
+7      MX    MXN                                    BCE cruce via EUR
+         rol fecha_captura   fecha_tc dias_desfase unidades_por_usd
+1  principal    2026-12-06 2026-12-04            2        0.8510000
+2  principal    2026-12-13 2026-12-04            9       19.7440000
+3  principal    2026-12-13 2026-12-13            0        1.0000000
+4   robustez    2026-12-06 2026-12-04            2        0.8539024
+5   robustez    2026-12-13 2026-12-11            2       19.9222000
+6   robustez    2026-12-13 2026-12-13            0        1.0000000
+7 referencia    2026-12-13 2026-12-11            2       19.9097043
+  usd_por_unidad
+1     1.17508813
+2     0.05064830
+3     1.00000000
+4     1.17109400
+5     0.05019526
+6     1.00000000
+7     0.05022676
+[1] 21508    89
+  market_country price_per_kg_usd price_per_kg_usd_oficial
+1             CH            52.00                 52.17391
+2             MX            40.58                 40.92382
+3             US            74.43                 74.43000
+    
+     bebida preparada (litros) cafe con azucar (producto soluble/preparado)
+  MX                         4                                            9
+  US                         0                                            0
+    
+     concentrado liquido dulce de cafe
+  MX                   1             1
+  US                   0             0
+    
+     granos para 'curar' molinos, no para consumo
+  MX                                            0
+  US                                            1
+    
+     no es cafe en grano/molido (cuaderno/kit)
+  MX                                         1
+  US                                         0
+    
+     precio de relleno de la tienda (94.218,95 USD por 4 oz)
+  MX                                                       0
+  US                                                       1
+    
+     precio mayorista / marca blanca (etiqueta bigface-ws), no minorista
+  MX                                                                   0
+  US                                                                   5
+    
+     FALSE TRUE
+  CH   377 3327
+  MX   349  886
+  US  9339 6523
+
+  CH   MX   US 
+3243  780 4540 
+
+##### M1_CH   N = 3243   productos = 1096   vendedores = 79   R2 aj. = 0.605 
+                       variable      b ee_cluster         p prima_pct
+1                   (Intercept)  5.129     0.1966 3.83e-136   16777.6
+41                 pais_jamaica  1.276     0.1146  2.96e-28     258.1
+2                      log_peso -0.197     0.0260  3.98e-14     -17.9
+8                 varfam_geisha  0.444     0.0845  1.60e-07      55.9
+62          tueste_medium_light -0.326     0.0689  2.38e-06     -27.8
+11              varfam_exoticas  0.497     0.1148  1.51e-05      64.5
+38                  pais_panama  0.985     0.2353  2.90e-05     167.9
+14 procgr_fermentacion_especial  0.238     0.0592  6.14e-05      26.8
+63                tueste_medium -0.236     0.0647  2.66e-04     -21.0
+48                        blend -0.213     0.0633  7.78e-04     -19.2
+39           pais_latin_america  0.468     0.1423  1.02e-03      59.6
+68                  vend_tienda  0.325     0.1002  1.21e-03      38.4
+13               procgr_natural  0.138     0.0435  1.48e-03      14.8
+15                 procgr_honey  0.162     0.0530  2.25e-03      17.6
+34                 pais_ecuador  0.272     0.0956  4.45e-03      31.3
+
+##### M1_CH_todos   N = 3610   productos = 1218   vendedores = 81   R2 aj. = 0.646 
+                       variable      b ee_cluster         p prima_pct
+1                   (Intercept)  5.121     0.1850 8.02e-153   16654.0
+40                 pais_jamaica  1.215     0.1115  3.04e-27     237.1
+2                      log_peso -0.196     0.0246  2.37e-15     -17.8
+37                  pais_panama  1.070     0.1833  5.77e-09     191.5
+8                 varfam_geisha  0.445     0.0857  2.15e-07      56.1
+14 procgr_fermentacion_especial  0.254     0.0538  2.42e-06      28.9
+64          tueste_medium_light -0.317     0.0715  9.76e-06     -27.1
+65                tueste_medium -0.241     0.0586  3.94e-05     -21.4
+50                        blend -0.215     0.0579  2.15e-04     -19.3
+33                 pais_ecuador  0.253     0.0691  2.57e-04      28.8
+11              varfam_exoticas  0.424     0.1235  6.04e-04      52.8
+70                  vend_tienda  0.327     0.0979  8.49e-04      38.7
+43                    pais_cuba  0.164     0.0498  1.02e-03      17.8
+41           pais_latin_america  0.441     0.1397  1.62e-03      55.4
+15                 procgr_honey  0.152     0.0500  2.32e-03      16.5
+
+##### M1_CH_formato   N = 3243   productos = 1096   vendedores = 79   R2 aj. = 0.619 
+                       variable      b ee_cluster        p prima_pct
+1                   (Intercept)  4.014     0.0693 0.00e+00    5439.1
+40                 pais_jamaica  1.159     0.1050 7.50e-28     218.7
+72                     fmt_1000 -0.230     0.0355 1.05e-10     -20.6
+70                  fmt_400_599 -0.166     0.0261 2.42e-10     -15.3
+10              varfam_exoticas  0.530     0.1075 8.63e-07      69.9
+7                 varfam_geisha  0.394     0.0827 1.97e-06      48.3
+61          tueste_medium_light -0.313     0.0723 1.55e-05     -26.9
+13 procgr_fermentacion_especial  0.233     0.0562 3.43e-05      26.3
+37                  pais_panama  0.920     0.2391 1.21e-04     151.0
+62                tueste_medium -0.226     0.0647 4.70e-04     -20.3
+47                        blend -0.205     0.0593 5.44e-04     -18.6
+38           pais_latin_america  0.456     0.1432 1.46e-03      57.8
+68                  fmt_100_199  0.499     0.1576 1.55e-03      64.8
+12               procgr_natural  0.135     0.0425 1.55e-03      14.4
+67                  vend_tienda  0.323     0.1020 1.58e-03      38.1
+
+##### M1_MX   N = 780   productos = 342   vendedores = 38   R2 aj. = 0.589 
+                       variable      b ee_cluster        p prima_pct
+1                   (Intercept)  4.967     0.2686 5.93e-63   14253.4
+2                      log_peso -0.281     0.0342 1.03e-15     -24.5
+7                 varfam_geisha  0.629     0.1327 2.58e-06      87.5
+46               vend_cafeteria  0.468     0.1000 3.46e-06      59.7
+45             vend_cooperativa -0.492     0.1271 1.20e-04     -38.8
+13                 procgr_honey  0.338     0.0979 5.89e-04      40.2
+17                pais_colombia  0.641     0.1990 1.34e-03      89.8
+18                    pais_otra  0.583     0.1835 1.56e-03      79.1
+12 procgr_fermentacion_especial  0.353     0.1140 2.05e-03      42.3
+40                  tueste_dark -0.304     0.1013 2.75e-03     -26.2
+11               procgr_natural  0.153     0.0549 5.61e-03      16.5
+43                  vend_cadena -0.332     0.1255 8.26e-03     -28.3
+38                tueste_medium -0.170     0.0857 4.77e-02     -15.6
+44                   vend_finca -0.260     0.1321 4.94e-02     -22.9
+16                pais_ethiopia  0.313     0.1624 5.43e-02      36.8
+
+##### M1_MX_todos   N = 1020   productos = 483   vendedores = 38   R2 aj. = 0.535 
+           variable      b ee_cluster        p prima_pct
+1       (Intercept)  5.114     0.3093 2.82e-54   16540.9
+2          log_peso -0.294     0.0418 3.44e-12     -25.5
+53 vend_cooperativa -0.507     0.0907 2.89e-08     -39.8
+25       pais_yemen  0.579     0.1090 1.36e-07      78.4
+54   vend_cafeteria  0.515     0.1036 7.78e-07      67.4
+22      pais_rwanda  0.606     0.1278 2.42e-06      83.3
+26        pais_otra  0.747     0.1817 4.24e-05     111.1
+7     varfam_geisha  0.509     0.1283 7.83e-05      66.3
+48      tueste_dark -0.388     0.0998 1.07e-04     -32.2
+19    pais_colombia  0.594     0.1668 3.86e-04      81.2
+21       pais_kenya  0.420     0.1198 4.85e-04      52.1
+18    pais_ethiopia  0.352     0.1027 6.46e-04      42.1
+44         uso_omni -0.185     0.0558 9.19e-04     -16.9
+23     pais_burundi  0.511     0.1608 1.53e-03      66.7
+51      vend_cadena -0.337     0.1202 5.13e-03     -28.6
+
+##### M1_MX_formato   N = 780   productos = 342   vendedores = 38   R2 aj. = 0.61 
+                       variable      b ee_cluster        p prima_pct
+1                   (Intercept)  3.387     0.1535 4.90e-83    2857.8
+50                     fmt_1000 -0.386     0.0653 5.26e-09     -32.0
+6                 varfam_geisha  0.610     0.1332 5.48e-06      84.1
+48                  fmt_400_599 -0.273     0.0661 4.03e-05     -23.9
+45               vend_cafeteria  0.516     0.1252 4.14e-05      67.6
+39                  tueste_dark -0.317     0.0821 1.22e-04     -27.2
+12                 procgr_honey  0.335     0.1018 1.06e-03      39.8
+11 procgr_fermentacion_especial  0.357     0.1127 1.63e-03      42.8
+16                pais_colombia  0.622     0.2022 2.19e-03      86.2
+44             vend_cooperativa -0.383     0.1263 2.51e-03     -31.8
+17                    pais_otra  0.525     0.1965 7.69e-03      69.1
+10               procgr_natural  0.149     0.0569 8.76e-03      16.1
+42                  vend_cadena -0.333     0.1392 1.71e-02     -28.3
+24               blend_sin_info  0.292     0.1322 2.72e-02      34.0
+14                  pais_mexico  0.263     0.1231 3.31e-02      30.1
+
+##### M1_US   N = 4540   productos = 1670   vendedores = 78   R2 aj. = 0.424 
+                       variable       b ee_cluster         p prima_pct
+1                   (Intercept)  5.8407     0.1521 4.75e-279  34301.36
+2                      log_peso -0.2524     0.0223  2.56e-29    -22.31
+37           pais_united_states  1.5954     0.1864  1.52e-17    393.05
+7                 varfam_geisha  0.5568     0.0716  8.83e-15     74.50
+48                        blend -0.1721     0.0260  4.09e-11    -15.81
+30                 pais_ecuador  0.6308     0.1297  1.19e-06     87.90
+14 procgr_fermentacion_especial  0.1510     0.0318  2.16e-06     16.30
+65                  tueste_dark -0.1200     0.0318  1.62e-04    -11.30
+22                   pais_kenya  0.1790     0.0522  6.11e-04     19.60
+34        pais_papua_new_guinea -0.0921     0.0311  3.07e-03     -8.80
+63                tueste_medium -0.1113     0.0390  4.34e-03    -10.53
+15                 procgr_honey  0.1022     0.0399  1.04e-02     10.76
+62          tueste_medium_light -0.1315     0.0521  1.17e-02    -12.32
+3         varfam_caturra_catuai -0.0730     0.0308  1.77e-02     -7.04
+6         varfam_hibridos_timor -0.0845     0.0381  2.67e-02     -8.11
+
+##### M1_US_todos   N = 11897   productos = 4963   vendedores = 79   R2 aj. = 0.602 
+                       variable       b ee_cluster         p prima_pct
+1                   (Intercept)  5.9634     0.1705 3.56e-255  38793.45
+19                  pais_panama  0.6085     0.0585  3.26e-25     83.77
+25                 pais_ecuador  0.3804     0.0375  4.33e-24     46.28
+2                      log_peso -0.2595     0.0276  6.49e-21    -22.85
+52                        blend -0.1701     0.0236  6.21e-13    -15.64
+3                 varfam_geisha  0.5260     0.0737  1.03e-12     69.22
+66          tueste_medium_light -0.2027     0.0355  1.15e-08    -18.35
+69                  tueste_dark -0.1745     0.0310  1.78e-08    -16.02
+61                     d_premio  0.0743     0.0148  4.97e-07      7.71
+5         varfam_caturra_catuai -0.0832     0.0179  3.43e-06     -7.98
+14 procgr_fermentacion_especial  0.1099     0.0238  3.79e-06     11.61
+7         varfam_hibridos_timor -0.0755     0.0172  1.12e-05     -7.27
+35        pais_papua_new_guinea -0.1452     0.0334  1.37e-05    -13.52
+39           pais_united_states  1.2316     0.2890  2.05e-05    242.67
+23                  pais_brazil -0.1163     0.0311  1.83e-04    -10.98
+
+##### M1_US_formato   N = 4540   productos = 1670   vendedores = 78   R2 aj. = 0.456 
+                       variable       b ee_cluster        p prima_pct
+1                   (Intercept)  4.4836     0.0505 0.00e+00   8754.91
+69                  fmt_600_999 -0.3112     0.0363 1.29e-17    -26.74
+36           pais_united_states  1.5258     0.2053 1.28e-13    359.87
+6                 varfam_geisha  0.5012     0.0726 5.87e-12     65.06
+47                        blend -0.1687     0.0248 1.25e-11    -15.53
+67                  fmt_300_399 -0.2316     0.0410 1.78e-08    -20.67
+13 procgr_fermentacion_especial  0.1442     0.0270 1.00e-07     15.52
+29                 pais_ecuador  0.5655     0.1137 6.79e-07     76.04
+21                   pais_kenya  0.1671     0.0442 1.59e-04     18.19
+64                  tueste_dark -0.1111     0.0312 3.67e-04    -10.51
+33        pais_papua_new_guinea -0.1320     0.0375 4.42e-04    -12.37
+66                  fmt_100_199  0.3476     0.1015 6.20e-04     41.57
+68                  fmt_400_599 -0.2098     0.0638 1.03e-03    -18.92
+5         varfam_hibridos_timor -0.0918     0.0313 3.39e-03     -8.77
+2         varfam_caturra_catuai -0.0785     0.0292 7.15e-03     -7.55
+
+##### M2_internacional   N = 8563   productos = 3108   vendedores = 195   R2 aj. = 0.568 
+                       variable      b ee_cluster         p prima_pct
+1                   (Intercept)  5.460     0.1381 7.80e-314   23402.4
+4                      log_peso -0.245     0.0175  2.48e-44     -21.7
+48                 pais_jamaica  1.204     0.1121  1.06e-26     233.2
+10                varfam_geisha  0.550     0.0539  2.26e-24      73.4
+78             vend_cooperativa -0.594     0.0740  1.09e-15     -44.8
+46           pais_united_states  1.477     0.2050  6.23e-13     338.1
+79               vend_cafeteria  0.527     0.0747  1.85e-12      69.4
+55                        blend -0.166     0.0272  9.99e-10     -15.3
+16 procgr_fermentacion_especial  0.190     0.0322  3.87e-09      20.9
+77                   vend_finca -0.470     0.0812  7.45e-09     -37.5
+3                    mercado_US  0.246     0.0490  4.99e-07      28.0
+35                 pais_ecuador  0.422     0.0884  1.86e-06      52.4
+76                  vend_cadena -0.389     0.0838  3.59e-06     -32.2
+70                tueste_medium -0.183     0.0403  5.90e-06     -16.7
+2                    mercado_MX -0.391     0.0914  1.91e-05     -32.4
+
+##### M2_tc_robustez   N = 8563   productos = 3108   vendedores = 195   R2 aj. = 0.57 
+                       variable      b ee_cluster         p prima_pct
+1                   (Intercept)  5.456     0.1381 1.78e-313   23322.5
+4                      log_peso -0.245     0.0175  2.48e-44     -21.7
+48                 pais_jamaica  1.204     0.1121  1.06e-26     233.2
+10                varfam_geisha  0.550     0.0539  2.26e-24      73.4
+78             vend_cooperativa -0.594     0.0740  1.09e-15     -44.8
+46           pais_united_states  1.477     0.2050  6.23e-13     338.1
+79               vend_cafeteria  0.527     0.0747  1.85e-12      69.4
+55                        blend -0.166     0.0272  9.99e-10     -15.3
+16 procgr_fermentacion_especial  0.190     0.0322  3.87e-09      20.9
+77                   vend_finca -0.470     0.0812  7.45e-09     -37.5
+3                    mercado_US  0.250     0.0490  3.47e-07      28.4
+35                 pais_ecuador  0.422     0.0884  1.86e-06      52.4
+76                  vend_cadena -0.389     0.0838  3.59e-06     -32.2
+70                tueste_medium -0.183     0.0403  5.90e-06     -16.7
+2                    mercado_MX -0.397     0.0914  1.45e-05     -32.8
+
+##### M2_todos   N = 16527   productos = 6664   vendedores = 198   R2 aj. = 0.669 
+                       variable      b ee_cluster         p prima_pct
+1                   (Intercept)  5.565     0.1421 6.24e-321   26008.0
+50                 pais_jamaica  1.252     0.0763  4.32e-60     249.8
+4                      log_peso -0.255     0.0208  2.98e-34     -22.5
+23                  pais_panama  0.660     0.0566  2.50e-31      93.6
+29                 pais_ecuador  0.392     0.0372  6.87e-26      48.0
+82             vend_cooperativa -0.573     0.0585  1.24e-22     -43.6
+5                 varfam_geisha  0.531     0.0617  8.20e-18      70.0
+83               vend_cafeteria  0.511     0.0631  6.11e-16      66.7
+59                        blend -0.183     0.0251  3.24e-13     -16.7
+3                    mercado_US  0.296     0.0447  3.92e-11      34.4
+47           pais_united_states  1.312     0.2117  5.84e-10     271.5
+81                   vend_finca -0.475     0.0781  1.26e-09     -37.8
+80                  vend_cadena -0.417     0.0751  2.74e-08     -34.1
+16 procgr_fermentacion_especial  0.133     0.0246  6.76e-08      14.2
+74                tueste_medium -0.192     0.0362  1.18e-07     -17.5
+
+##### M2_region   N = 8563   productos = 3108   vendedores = 195   R2 aj. = 0.552 
+                       variable      b ee_cluster         p prima_pct
+1                   (Intercept)  5.507     0.1404 1.33e-309   24548.8
+4                      log_peso -0.252     0.0177  3.31e-45     -22.3
+23         region_islas_premium  1.335     0.1450  4.03e-20     280.1
+10                varfam_geisha  0.581     0.0687  3.19e-17      78.8
+53             vend_cooperativa -0.612     0.0755  6.22e-16     -45.8
+54               vend_cafeteria  0.530     0.0757  2.83e-12      69.8
+30                        blend -0.177     0.0256  5.58e-12     -16.2
+16 procgr_fermentacion_especial  0.175     0.0308  1.32e-08      19.1
+52                   vend_finca -0.471     0.0856  3.86e-08     -37.6
+3                    mercado_US  0.255     0.0469  5.59e-08      29.0
+51                  vend_cadena -0.398     0.0804  7.44e-07     -32.8
+45                tueste_medium -0.193     0.0391  8.48e-07     -17.5
+44          tueste_medium_light -0.289     0.0606  1.95e-06     -25.1
+2                    mercado_MX -0.372     0.0835  8.59e-06     -31.0
+17                 procgr_honey  0.119     0.0308  1.17e-04      12.6
+
+##### M3_interacciones   N = 8563   productos = 3108   vendedores = 195   R2 aj. = 0.569 
+                       variable      b ee_cluster         p prima_pct
+1                   (Intercept)  5.456     0.1483 5.42e-275   23306.7
+4                      log_peso -0.246     0.0176  8.21e-44     -21.8
+23         region_islas_premium  1.356     0.1360  2.74e-23     288.0
+30                        blend -0.176     0.0249  1.82e-12     -16.1
+53             vend_cooperativa -0.540     0.0972  2.96e-08     -41.7
+45                tueste_medium -0.192     0.0351  4.21e-08     -17.5
+10                varfam_geisha  0.557     0.1017  4.58e-08      74.5
+44          tueste_medium_light -0.279     0.0534  1.85e-07     -24.3
+3                    mercado_US  0.308     0.0679  5.92e-06      36.0
+52                   vend_finca -0.431     0.1001  1.66e-05     -35.0
+16 procgr_fermentacion_especial  0.246     0.0590  3.11e-05      27.9
+2                    mercado_MX -0.498     0.1224  4.80e-05     -39.2
+54               vend_cafeteria  0.384     0.0967  7.11e-05      46.9
+47                  tueste_dark -0.135     0.0341  7.21e-05     -12.7
+17                 procgr_honey  0.119     0.0302  7.87e-05      12.7
+                       atributo mercado        b     ee prima_pct ic95_inf_pct
+1                 varfam_geisha      CH  0.55654 0.1017    74.462       42.930
+2                 varfam_geisha      MX  0.61494 0.1306    84.955       43.186
+3                 varfam_geisha      US  0.58943 0.0971    80.296       49.038
+4                procgr_natural      CH  0.14256 0.0450    15.322        5.597
+5                procgr_natural      MX  0.15555 0.0602    16.830        3.829
+6                procgr_natural      US  0.01476 0.0207     1.486       -2.548
+7  procgr_fermentacion_especial      CH  0.24594 0.0590    27.883       13.915
+8  procgr_fermentacion_especial      MX  0.34627 0.1165    41.378       12.514
+9  procgr_fermentacion_especial      US  0.11982 0.0308    12.730        6.121
+10                region_africa      CH  0.04454 0.0455     4.555       -4.360
+11                region_africa      MX  0.45907 0.1268    58.260       23.429
+12                region_africa      US  0.02902 0.0219     2.944       -1.391
+13  region_centroamerica_caribe      CH  0.06561 0.0374     6.781       -0.758
+14  region_centroamerica_caribe      MX  0.14299 0.0960    15.372       -4.412
+15  region_centroamerica_caribe      US  0.01135 0.0287     1.142       -4.385
+16            region_sudamerica      CH -0.03543 0.0418    -3.481      -11.081
+17            region_sudamerica      MX  0.75139 0.2292   111.994       35.278
+18            region_sudamerica      US  0.04150 0.0232     4.237       -0.402
+19                 altitud_c_km      CH  0.16787 0.0634    18.279        4.453
+20                 altitud_c_km      MX  0.17694 0.1588    19.356      -12.568
+21                 altitud_c_km      US  0.07123 0.0677     7.383       -5.967
+22                tiene_altitud      CH  0.06289 0.0422     6.491       -1.956
+23                tiene_altitud      MX  0.02912 0.0882     2.955      -13.385
+24                tiene_altitud      US -0.00571 0.0375    -0.569       -7.621
+25                      d_decaf      CH -0.02698 0.0408    -2.662      -10.145
+26                      d_decaf      MX -0.10360 0.0636    -9.841      -20.402
+27                      d_decaf      US -0.04221 0.0261    -4.133       -8.907
+28           d_lote_competicion      CH  0.33834 0.1889    40.262       -3.149
+29           d_lote_competicion      MX  0.28715 0.2452    33.262      -17.585
+30           d_lote_competicion      US -0.00363 0.0541    -0.362      -10.386
+   ic95_sup_pct p_igualdad
+1       112.951    0.93462
+2       138.910    0.93462
+3       118.112    0.93462
+4        25.943    0.00443
+5        31.458    0.00443
+6         5.688    0.00443
+7        43.564    0.03979
+8        77.646    0.03979
+9        19.750    0.03979
+10       14.301    0.00337
+11      102.921    0.00337
+12        7.470    0.00337
+13       14.893    0.28285
+14       39.251    0.28285
+15        6.988    0.28285
+16        4.768    0.00139
+17      232.213    0.00139
+18        9.092    0.00139
+19       33.934    0.53855
+20       62.936    0.53855
+21       22.629    0.53855
+22       15.665    0.43939
+23       22.378    0.43939
+24        7.021    0.43939
+25        5.443    0.60323
+26        2.121    0.60323
+27        0.891    0.60323
+28      103.131    0.09988
+29      115.480    0.09988
+30       10.782    0.09988
+
+##### M4_fe_vendedor   N = 8563   productos = 3108   vendedores = 195   R2 aj. = 0.75 
+                       variable       b ee_cluster        p prima_pct
+1                   (Intercept)  5.2616     0.1030 0.00e+00  19178.82
+46                 pais_jamaica  1.5422     0.1154 2.55e-40    367.47
+2                      log_peso -0.2001     0.0164 8.44e-34    -18.13
+8                 varfam_geisha  0.5239     0.0555 4.88e-21     68.86
+53                        blend -0.1247     0.0160 7.55e-15    -11.73
+14 procgr_fermentacion_especial  0.1849     0.0264 2.90e-12     20.31
+42                 pais_bolivia  0.1980     0.0364 5.68e-08     21.89
+30                  pais_panama  0.4756     0.0913 1.92e-07     60.89
+22                   pais_kenya  0.1358     0.0298 5.38e-06     14.55
+70                  tueste_dark -0.0852     0.0226 1.68e-04     -8.17
+45                    pais_cuba  0.1067     0.0294 2.89e-04     11.26
+33                 pais_ecuador  0.3110     0.0944 9.95e-04     36.48
+10              varfam_exoticas  0.1889     0.0671 4.91e-03     20.79
+15                 procgr_honey  0.0798     0.0288 5.67e-03      8.31
+20                  pais_brazil -0.0529     0.0191 5.67e-03     -5.16
+             modelo     N productos vendedores    r2 r2_ajustado
+1             M1_CH  3243      1096         79 0.613       0.605
+2       M1_CH_todos  3610      1218         81 0.653       0.646
+3     M1_CH_formato  3243      1096         79 0.627       0.619
+4             M1_MX   780       342         38 0.613       0.589
+5       M1_MX_todos  1020       483         38 0.559       0.535
+6     M1_MX_formato   780       342         38 0.634       0.610
+7             M1_US  4540      1670         78 0.432       0.424
+8       M1_US_todos 11897      4963         79 0.604       0.602
+9     M1_US_formato  4540      1670         78 0.464       0.456
+10 M2_internacional  8563      3108        195 0.572       0.568
+11   M2_tc_robustez  8563      3108        195 0.574       0.570
+12         M2_todos 16527      6664        198 0.671       0.669
+13        M2_region  8563      3108        195 0.555       0.552
+14 M3_interacciones  8563      3108        195 0.573       0.569
+15   M4_fe_vendedor  8563      3108        195 0.758       0.750
+   mercado bruto_pct M2_pct M2_tc_rob_pct M2_todos_pct
+MX      MX     -29.5  -32.4         -32.8        -28.7
+US      US      36.7   28.0          28.4         34.4
+      CH       MX       US 
+52.76146 32.92139 67.58000 
+
+Listo. Archivos en 2_mexico_eeuu/regresiones :
+ [1] "excluidos_regresion.csv"     "fx_oficial.csv"             
+ [3] "fx_raw"                      "grafico_primas_m3.png"      
+ [5] "grafico_primas_por_pais.png" "graficos"                   
+ [7] "informe_regresiones.md"      "nivel_precios_mercado.csv"  
+ [9] "primas_m3_por_mercado.csv"   "regresiones_hedonicas.R"    
+[11] "resumen_modelos.csv"         "run_log.txt"                
+[13] "tablas_regresion.csv"        "tablas_regresion.html"      
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+There were 31 warnings (use warnings() to see them)
+There were 14 warnings (use warnings() to see them)
+Warning messages:
+1: In prettyNum(r, big.mark = big.mark, big.interval = big.interval,  :
+  'big.mark' and 'decimal.mark' are both '.', which could be confusing
+2: In prettyNum(r, big.mark = big.mark, big.interval = big.interval,  :
+  'big.mark' and 'decimal.mark' are both '.', which could be confusing
+`height` was translated to `width`.
+`height` was translated to `width`.
+
+Graficos generados:
+ [1] "comparativo_distribucion_precios.png"
+ [2] "comparativo_nivel_precios.png"       
+ [3] "comparativo_primas_por_pais.png"     
+ [4] "coef_M1_CH.png"                      
+ [5] "coef_M1_MX.png"                      
+ [6] "coef_M1_US.png"                      
+ [7] "coef_M2_internacional.png"           
+ [8] "coef_M2_region.png"                  
+ [9] "coef_M2_tc_robustez.png"             
+[10] "coef_M2_todos.png"                   
+[11] "coef_M3_interacciones.png"           
+[12] "coef_M4_fe_vendedor.png"             
+[13] "ajuste_M1_CH.png"                    
+[14] "ajuste_M1_MX.png"                    
+[15] "ajuste_M1_US.png"                    
+[16] "ajuste_M2_internacional.png"         
+[17] "ajuste_M2_todos.png"                 
+[18] "ajuste_M3_interacciones.png"         
+[19] "ajuste_M4_fe_vendedor.png"           
+[20] "coef_M1_CH_formato.png"              
+[21] "coef_M1_CH_todos.png"                
+[22] "coef_M1_MX_formato.png"              
+[23] "coef_M1_MX_todos.png"                
+[24] "coef_M1_US_formato.png"              
+[25] "coef_M1_US_todos.png"                

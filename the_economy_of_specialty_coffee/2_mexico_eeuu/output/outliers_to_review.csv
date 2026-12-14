@@ -1,0 +1,627 @@
+seller_id,seller_name,market_country,product_name,variant_title,price_original,currency_original,weight_g,weight_raw,price_per_kg_usd,url
+M001,Almanegra Café,MX,Papua Nueva Guinea Finca Korgua,5/32 kg (156.25 gr),1350.0,MXN,156.0,5/32 kg,434.66,https://almanegra.cafe/products/papua-nueva-guinea-finca-korgua
+M001,Almanegra Café,MX,2.75 lts de Café Americano On the move,Sin vasos,384.0,MXN,3000.0,shopify grams field: 3000,6.43,https://almanegra.cafe/products/2-75-lts-de-cafe-americano-on-the-move
+M007,Exploradores de Café,MX,Bitácora de Café,Default Title,40.0,MXN,450.0,shopify grams field: 450,4.46,https://www.exploradores.cafe/products/bitcora-de-caf
+M032,Cafés Basa de Córdoba,MX,Café Córdoba 50g,,299.6,MXN,50.0,50g,300.96,https://cafecordoba.com.mx/productos/cafe-cordoba-50g/
+M033,Café La Flor de Córdoba,MX,Paquete 20 pzs Granit´s®,Caja 20 pzs,660.0,MXN,50.0,50g,663.0,https://www.cafelaflordecordoba.com/products/paquete-granit-s
+M036,Cafiver,MX,Negro Café Regular de 45g Charola de 12 Frascos,Default Title,615.0,MXN,45.0,45g,686.44,https://tienda.cafiver.com/products/negro-cafe-regular-de-45g-charola-de-12-frascos
+U001,Bean & Bean,US,El Salvador Cup of Excellence #7 Pacamara Honey [Score 88.35],4oz / Whole Bean,40.0,USD,113.0,4oz,353.98,https://beannbeancoffee.com/products/el-salvador-mileydi-pacamara-honey
+U001,Bean & Bean,US,Pepe Ecuador Soledad Sidra Washed,4oz / Whole Bean,35.0,USD,113.0,4oz,309.73,https://beannbeancoffee.com/products/ecuador-soledad-sidra-washed
+U001,Bean & Bean,US,Altieri Chombi Mima Estate Gesha Natural [Score: 91.50],4oz / Whole Bean,78.0,USD,113.0,4oz,690.27,https://beannbeancoffee.com/products/altieri-mima-gs-nat-chombi
+U001,Bean & Bean,US,Panama Hacienda La Esmeralda Gesha Washed Portón 5AFB [Score: 92.00],4oz / Whole Bean,119.0,USD,113.0,4oz,1053.1,https://beannbeancoffee.com/products/panama-hle-porton5afb
+U001,Bean & Bean,US,Honduras Cup of Excellence #5 Gesha Washed [Score 88.88],4oz / Whole Bean,54.0,USD,113.0,4oz,477.88,https://beannbeancoffee.com/products/honduras-coe5-gesha-26
+U001,Bean & Bean,US,Jamie's Competition Coffee: Panama Janson Gesha Washed 1010,4oz / Whole Bean,63.0,USD,113.0,4oz,557.52,https://beannbeancoffee.com/products/panama-janson-gesha-washed-1010
+U001,Bean & Bean,US,Taiwan Alishan Royal Bean Gesha Washed,4oz / Whole Bean,88.88,USD,113.0,4oz,786.55,https://beannbeancoffee.com/products/taiwan-rb-gesha-washed
+U001,Bean & Bean,US,Panama Elida Estate Vuelta Gesha Washed DRD,4oz / Whole Bean,90.0,USD,113.0,4oz,796.46,https://beannbeancoffee.com/products/elida-vuelta-gesha-washed
+U001,Bean & Bean,US,Panama Hacienda La Esmeralda Gesha Washed Montaña 6 FB [Score: 92.00],4oz / Whole Bean,119.0,USD,113.0,4oz,1053.1,https://beannbeancoffee.com/products/panama-hle-montana6fb
+U001,Bean & Bean,US,Panama Hacienda La Esmeralda Gesha Natural Guabo 3 BANC [Score: 91.25],4oz / Whole Bean,119.0,USD,113.0,4oz,1053.1,https://beannbeancoffee.com/products/panama-hle-guabo-3banc
+U001,Bean & Bean,US,Panama Hacienda La Esmeralda Gesha Natural Tumaco 5NC [Score: 92.75],4oz / Whole Bean,119.0,USD,113.0,4oz,1053.1,https://beannbeancoffee.com/products/panama-esmeralda-gesha-tumaco-5nc
+U001,Bean & Bean,US,Altieri Dilgo Mima Estate Gesha Natural 2025 [Score: 91.0],4oz / Whole Bean,78.0,USD,113.0,4oz,690.27,https://beannbeancoffee.com/products/altieri-dilgo-mima-estate-gesha-natural
+U001,Bean & Bean,US,Panama Lérida Estate Lot 5 Montaña Gesha Washed,4oz / Whole Bean,62.0,USD,113.0,4oz,548.67,https://beannbeancoffee.com/products/panama-lerida-gesha-lot5
+U001,Bean & Bean,US,Panama Lérida Estate Lot 6 Gesha Cold Room Black Honey,4oz / Whole Bean,62.0,USD,113.0,4oz,548.67,https://beannbeancoffee.com/products/panama-lerida-lot6-gesha-bh
+U001,Bean & Bean,US,Brazil Cup of Excellence #3 Natural [Score 90.06] LAST BATCH,11oz / Whole Bean,126.0,USD,312.0,11oz,403.85,https://beannbeancoffee.com/products/brazil-cup-of-excellence-3-natural-score-90-6
+U001,Bean & Bean,US,Peru Cup of Excellence #2 Gesha Bourbon Washed [Score 90.21],4oz / Whole Bean,90.0,USD,113.0,4oz,796.46,https://beannbeancoffee.com/products/peru-of-excellence-3-washed-score-90-21
+U001,Bean & Bean,US,Peru Cup of Excellence #2 Gesha Bourbon Washed [Score 90.21],10.9oz / Whole Bean,218.0,USD,309.0,10.9oz,705.5,https://beannbeancoffee.com/products/peru-of-excellence-3-washed-score-90-21
+U001,Bean & Bean,US,Mexico Cup of Excellence #5 Honey [Score: 89.00],4oz / Whole Bean,35.0,USD,113.0,4oz,309.73,https://beannbeancoffee.com/products/mexico-cup-of-excellence-5-honey-score-89-00
+U001,Bean & Bean,US,Ecuador La Soledad Pepe Jijon Wave Cold Ferment Typica Mejorado,4oz / Whole,45.0,USD,113.0,4oz,398.23,https://beannbeancoffee.com/products/pepe-jijon-wave-cold-ferment-typica
+U001,Bean & Bean,US,Ecuador Putushio Typica Mejorado Washed,4oz / Whole,35.0,USD,113.0,4oz,309.73,https://beannbeancoffee.com/products/ecuador-putushio-typica-mejorado-washed
+U001,Bean & Bean,US,Taiwan Alishan Zou Zhou Yuan Estate Gesha Natural 鄒築園,4oz / Whole Bean,63.0,USD,113.0,4oz,557.52,https://beannbeancoffee.com/products/taiwan-alishan-zou-zhou-yuan-estate-gesha-natural
+U001,Bean & Bean,US,Taiwan Alishan Jing Long Gesha Washed 璟隆咖啡莊園,4oz / Whole Bean,63.0,USD,113.0,4oz,557.52,https://beannbeancoffee.com/products/taiwan-alishan-jing-long-gesha-washed
+U001,Bean & Bean,US,El Salvador Cup of Excellence #1 Honey [Score: 92.00],4oz / Whole Bean,70.0,USD,113.0,4oz,619.47,https://beannbeancoffee.com/products/el-salvador-cup-of-excellence-1-honey-score-92-00
+U001,Bean & Bean,US,El Salvador Cup of Excellence #1 Honey [Score: 92.00],10.9oz / Whole Bean,191.0,USD,309.0,10.9oz,618.12,https://beannbeancoffee.com/products/el-salvador-cup-of-excellence-1-honey-score-92-00
+U001,Bean & Bean,US,El Salvador Cup of Excellence #1 Honey [Score: 92.00],80oz / Whole Bean,990.4,USD,2268.0,80oz,436.68,https://beannbeancoffee.com/products/el-salvador-cup-of-excellence-1-honey-score-92-00
+U001,Bean & Bean,US,Panama Hacienda La Esmeralda Gesha Natural Tumaco 3NC [Score: 92.0],4oz / Whole Bean,127.0,USD,113.0,4oz,1123.89,https://beannbeancoffee.com/products/hacienda-la-esmeralda-canas-verdes-estate-gesha-natural-score-92-0
+U001,Bean & Bean,US,Mexico Cup of Excellence #2 Marsellesa & Costa Rica Washed [Score 90.63],4oz / Whole Bean,39.0,USD,113.0,4oz,345.13,https://beannbeancoffee.com/products/mexico-cup-of-excellence-2-momokiemo-marsellesa-costa-rica-washed-score-90-63
+U001,Bean & Bean,US,Costa Rica Cup of Excellence #3 Experimental [Score 90.42],4oz / Whole Bean,35.0,USD,113.0,4oz,309.73,https://beannbeancoffee.com/products/costa-rica-cup-of-excellence-3-experimental-score-90-42
+U001,Bean & Bean,US,Honduras Cup of Excellence #5 Gesha Washed 2024 [Score 90.04],4oz / Whole Bean,58.0,USD,113.0,4oz,513.27,https://beannbeancoffee.com/products/honduras-cup-of-excellence-5-gesha-score-90-42
+U001,Bean & Bean,US,Altieri Mima Estate Gesha Washed [Score: 90.5],4oz / Whole Bean,65.0,USD,113.0,4oz,575.22,https://beannbeancoffee.com/products/altieri-mima-estate-gesha-washed-score-90-5
+U001,Bean & Bean,US,Altieri Mima Estate Gesha Washed [Score: 90.5],11oz / Whole Bean,179.0,USD,312.0,11oz,573.72,https://beannbeancoffee.com/products/altieri-mima-estate-gesha-washed-score-90-5
+U001,Bean & Bean,US,Elida Estate Gesha Washed [Score: 91.50],4oz / Whole Bean,83.0,USD,113.0,4oz,734.51,https://beannbeancoffee.com/products/elida-estate-gesha-washed-score-91-50
+U001,Bean & Bean,US,Panama Janson Gesha Washed,4oz / Whole Bean,35.0,USD,113.0,4oz,309.73,https://beannbeancoffee.com/products/panama-janson-gesha
+U002,Bird Rock,US,Las Brujas Geisha,6oz / Whole Bean / Sold Out,64.95,USD,170.0,6oz,382.06,https://www.birdrockcoffee.com/products/las-brujas-geisha
+U002,Bird Rock,US,La Bandera | Geisha,6oz / Whole Bean / 12/15/2026,54.95,USD,170.0,6oz,323.24,https://www.birdrockcoffee.com/products/la-bandera-geisha
+U002,Bird Rock,US,The Hummingbird,6oz / Whole Bean / Roasts and Ships Every Tuesday,83.95,USD,170.0,6oz,493.82,https://www.birdrockcoffee.com/products/the-hummingbird
+U002,Bird Rock,US,Trapiche Geisha,4oz / Whole Bean / Sold Out,83.95,USD,113.0,4oz,742.92,https://www.birdrockcoffee.com/products/trapiche-geisha
+U003,Black & White,US,Arturo Paz - El Tango Waves,100g,32.0,USD,100.0,100g,320.0,https://www.blackwhiteroasters.com/products/r-arturo-paz-el-tango-waves
+U003,Black & White,US,El Burro - Washed Lot F,100g,32.0,USD,100.0,100g,320.0,https://www.blackwhiteroasters.com/products/r-el-burro-washed-lot-f
+U003,Black & White,US,Finca Deborah - Symbiosis,100g,32.0,USD,100.0,100g,320.0,https://www.blackwhiteroasters.com/products/r-finca-deborah-symbiosis
+U003,Black & White,US,Gesha Village - E12 Anaerobic Natural,100g,32.0,USD,100.0,100g,320.0,https://www.blackwhiteroasters.com/products/r-gesha-village-e12-anaerobic-natural
+U003,Black & White,US,Elida Estate - Washed Gesha Lot C,100g,32.0,USD,100.0,100g,320.0,https://www.blackwhiteroasters.com/products/r-elida-estate-washed-gesha-lot-c
+U003,Black & White,US,Diego Bermudez - Luna Gesha,100g,32.0,USD,100.0,100g,320.0,https://www.blackwhiteroasters.com/products/r-diego-bermudez-luna-gesha
+U003,Black & White,US,Benjamin Paz - DRD Natural Gesha,100g,32.0,USD,100.0,100g,320.0,https://www.blackwhiteroasters.com/products/benjamin-paz-drd-natural-gesha
+U003,Black & White,US,El Burro - Natural Gesha Lot E,100g,32.0,USD,100.0,100g,320.0,https://www.blackwhiteroasters.com/products/r-el-burro-natural-gesha-lot-e
+U003,Black & White,US,Jose Jijón - Putushio Washed,100g,32.0,USD,100.0,100g,320.0,https://www.blackwhiteroasters.com/products/r-jose-jijon-putushio-washed
+U003,Black & White,US,Finca Deborah - Symmetry,100g,32.0,USD,100.0,100g,320.0,https://www.blackwhiteroasters.com/products/r-finca-deborah-symmetry-old
+U003,Black & White,US,Hacienda La Esmeralda - Jaramillo Natural Gesha,100g,32.0,USD,100.0,100g,320.0,https://www.blackwhiteroasters.com/products/r-hacienda-la-esmeralda-jaramillo-natural-gesha
+U003,Black & White,US,Iris Estate - Vivid Gesha,100g,32.0,USD,100.0,100g,320.0,https://www.blackwhiteroasters.com/products/r-iris-estate-vivid-gesha
+U003,Black & White,US,Gesha Village - Lot 50,100g,32.0,USD,100.0,100g,320.0,https://www.blackwhiteroasters.com/products/r-gesha-village-lot-50
+U004,BlendIn,US,Chevas Geisha Washed Lot 16,100g,40.0,USD,100.0,100g,400.0,https://blendincoffeeclub.com/products/chevas-geisha-washed-lot-16
+U004,BlendIn,US,Gesha Village Honey Lot E25,100g,38.0,USD,100.0,100g,380.0,https://blendincoffeeclub.com/products/gesha-village-honey-lot-e25-retail
+U004,BlendIn,US,El Porvenir Gesha Honey,100g,40.0,USD,100.0,100g,400.0,https://blendincoffeeclub.com/products/el-porvenir-gesha-honey
+U004,BlendIn,US,Altieri Mima's Gold,100g,100.0,USD,100.0,100g,1000.0,https://blendincoffeeclub.com/products/altieri-mimas-gold
+U004,BlendIn,US,Kotowa Las Brujas Geisha Natural Lot 3891,100g,40.0,USD,100.0,100g,400.0,https://blendincoffeeclub.com/products/kotowa-las-brujas-geisha-natural-lot-3891
+U004,BlendIn,US,Adaura 2-Phase Geisha Washed,100g,35.0,USD,100.0,100g,350.0,https://blendincoffeeclub.com/products/adaura-2-phase-geisha-washed
+U004,BlendIn,US,Adaura Geisha Natural Enfleurage,100g,40.0,USD,100.0,100g,400.0,https://blendincoffeeclub.com/products/adaura-geisha-natural-enfleurage
+U004,BlendIn,US,Altieri Geisha Natural DFM Dilgo,100g,40.0,USD,100.0,100g,400.0,https://blendincoffeeclub.com/products/altieri-geisha-natural-dfm-dilgo
+U004,BlendIn,US,Frinj Mraz Family Farms Geisha Yeast Washed,100g,40.0,USD,100.0,100g,400.0,https://blendincoffeeclub.com/products/frinj-mraz-family-farms-geisha-yeast-washed
+U004,BlendIn,US,Agricola Alto Jaramillo Natural Geisha Lot 14,100g,35.0,USD,100.0,100g,350.0,https://blendincoffeeclub.com/products/agricola-alto-jaramillo-natural-geisha-lot-14-retail
+U004,BlendIn,US,Altieri Geisha Natural RFF5 Ale,100g,40.0,USD,100.0,100g,400.0,https://blendincoffeeclub.com/products/altieri-geisha-natural-rff5-ale
+U005,Brandywine,US,12 Nights of Weird Coffee: Winter Spirits,Default Title,135.0,USD,85.0,3oz,1588.24,https://www.brandywinecoffeeroasters.com/products/12-nights-of-weird-coffee-1
+U009,Counter Culture,US,Hassan Assalol - Natural Sundried - SOLD OUT!,4 oz,35.0,USD,113.0,4 oz,309.73,https://counterculturecoffee.com/products/hassan-assalol-natural-sundried
+U009,Counter Culture,US,Twelve Days of Coffee - SOLD OUT,12 - 4oz bags,150.0,USD,113.0,4oz,1327.43,https://counterculturecoffee.com/products/12-days-of-coffee
+U009,Counter Culture,US,Finca Nuguo - Gesha Variety 4oz Tin,4 oz,120.0,USD,113.0,4 oz,1061.95,https://counterculturecoffee.com/products/finca-nuguo-gesha-variety
+U011,Dogwood,US,Aiden Precision Coffee Maker,Matte Black,399.95,USD,340.0,12oz,1176.32,https://www.dogwoodcoffee.com/products/aiden-precision-coffee-maker
+U017,George Howell,US,"La Esmeralda Tumaco, Panama",4 oz / Whole Bean,120.0,USD,113.0,4 oz,1061.95,https://georgehowellcoffee.com/products/tumaco-panama
+U017,George Howell,US,"Gesha Village Estate Lot E22, Ethiopia",8oz,88.0,USD,227.0,8oz,387.67,https://georgehowellcoffee.com/products/gesha-village-estate-lot-e-22-ethiopia
+U017,George Howell,US,"Gesha Village Estate Lot 143, Ethiopia",8oz,76.0,USD,227.0,8oz,334.8,https://georgehowellcoffee.com/products/gesha-village-estate-lot-143-ethiopia
+U017,George Howell,US,"Bani Murrah Lot R4, Yemen",4 oz,85.0,USD,113.0,4 oz,752.21,https://georgehowellcoffee.com/products/bani-murrah-yemen
+U017,George Howell,US,"Llaqta Pata, Peru",4oz,65.0,USD,113.0,4oz,575.22,https://georgehowellcoffee.com/products/llaqta-pata-peru
+U017,George Howell,US,"Hejrat Al Ain, Yemen",4 oz / Whole Bean,80.0,USD,113.0,4 oz,707.96,https://georgehowellcoffee.com/products/hejrat-al-ain-yemen
+U017,George Howell,US,"Wadi Al-Sail Z110, Yemen",4 oz,59.0,USD,113.0,4 oz,522.12,https://georgehowellcoffee.com/products/z110-harazi-yemen
+U019,H&S Coffee Roasters,US,Ecuador Bernie Uhe El Dorado auction,100g (3.5oz),67.95,USD,100.0,100g,679.5,https://hscoffeeroasters.com/products/ecuador-bernie-uhe-el-dorado-auction
+U022,Helm,US,"Ecuador Finca Soledad, Pepe Jijon, Wave Natural Typica Mejorado",100g (3.5oz),30.95,USD,100.0,100g,309.5,https://helmcoffeeroasters.com/products/ecuador-finca-soledad-pepe-jijon-wave-natural-typica-mejorado
+U022,Helm,US,"Ecuador Finca del Putushio, Jose Jijon, Washed Typica Mejorado",100g (3.5oz),30.95,USD,100.0,100g,309.5,https://helmcoffeeroasters.com/products/ecuador-finca-del-putushio-jose-jijon-washed-typica-mejorado
+U022,Helm,US,"Ecuador Finca Soledad, Pepe Jijon, Wave Washed Sidra #22/32",100g (3.5oz),30.95,USD,100.0,100g,309.5,https://helmcoffeeroasters.com/products/ecuador-finca-soledad-pepe-jijon-wave-washed-sidra-22-32
+U022,Helm,US,Panama Lost Origin Burac Natural Gesha 206,100g (3.5oz),65.95,USD,100.0,100g,659.5,https://helmcoffeeroasters.com/products/panama-lost-origin-burac-natural-gesha-206
+U022,Helm,US,Panama Hacienda La Esmeralda Guabo 3 FC Gesha,100g (3.5oz),70.95,USD,100.0,100g,709.5,https://helmcoffeeroasters.com/products/panama-hacienda-la-esmeralda-guabo-3-fc-gesha
+U022,Helm,US,Panama Hacienda La Esmeralda Buenos Aires 4 FC Gesha,100g (3.5oz),70.95,USD,100.0,100g,709.5,https://helmcoffeeroasters.com/products/panama-hacienda-la-esmeralda-buenos-aires-4-fc-gesha
+U022,Helm,US,Panama Finca Deborah Aether Argon Macerated Washed Gesha,100g (3.5oz),65.95,USD,100.0,100g,659.5,https://helmcoffeeroasters.com/products/panama-finca-deborah-aether-argon-macerated-washed-gesha
+U022,Helm,US,Panama Iris Estate Terroir Washed Gesha,100g (3.5oz),47.95,USD,100.0,100g,479.5,https://helmcoffeeroasters.com/products/panama-iris-estate-terroir-washed-gesha
+U025,Hula Daddy,US,OLI,WHOLE BEAN / 8 oz,74.95,USD,227.0,8 oz,330.18,https://huladaddy.com/products/oli-16-oz-dark
+U025,Hula Daddy,US,OLI,WHOLE BEAN / 16oz,149.95,USD,454.0,16oz,330.29,https://huladaddy.com/products/oli-16-oz-dark
+U025,Hula Daddy,US,Hula Daddy Kona Mocca™ 8 oz,Medium Roast / Whole Bean,249.95,USD,227.0,8 oz,1101.1,https://huladaddy.com/products/hula-daddy-kona-https-huladaddy-com-collections-online-coffee-catalog-products-xhula-daddy-kona-mocca-c2-ae-8-ouncmedium-roasted-variant-47930048348452
+U025,Hula Daddy,US,Laura's Secret Coffee 8 Ounces,$99.95 / $99.95,99.95,USD,227.0,8 Ounces,440.31,https://huladaddy.com/products/lauras-secret-coffee-8-ounces
+U025,Hula Daddy,US,Hula Daddy Holiday Coffee - Medium Roast,$129.95 / $129.95,129.95,USD,227.0,8 oz.,572.47,https://huladaddy.com/products/holiday-coffee-8-oz-medium
+U025,Hula Daddy,US,KAHIKO CINNAMON 8 oz,Default Title,99.95,USD,227.0,8 oz,440.31,https://huladaddy.com/products/kahiko-cinnamon-8-oz
+U025,Hula Daddy,US,Hula Daddy Bourbon Pointu Laurina,Whole Bean / Medium / 8 OUNCES,169.95,USD,227.0,8 OUNCES,748.68,https://huladaddy.com/products/z-laurina-pointu
+U025,Hula Daddy,US,Hula Daddy IO - K7  Variety,16 oz / Dark Roast / Whole Bean,189.95,USD,454.0,16 oz,418.39,https://huladaddy.com/products/hula-daddy-io-k7-variety
+U025,Hula Daddy,US,Hula Daddy IO - K7  Variety,8 oz / Dark Roast / Whole Bean,99.95,USD,227.0,8 oz,440.31,https://huladaddy.com/products/hula-daddy-io-k7-variety
+U025,Hula Daddy,US,Kahiko Orange 8 oz.,Whole bean,129.95,USD,227.0,8 oz.,572.47,https://huladaddy.com/products/kahiko-orange
+U025,Hula Daddy,US,HULA DADDY ESPRESSO CUPS (2) 4 OUNCE,Default Title,39.95,USD,113.0,4 OUNCE,353.54,https://huladaddy.com/products/hula-daddy-espresso-cups-2-4-ounce
+U025,Hula Daddy,US,Hula Daddy Kahiko,16 oz / Dark Roast / Whole Bean,139.95,USD,454.0,16 oz,308.26,https://huladaddy.com/products/z-kahiko
+U025,Hula Daddy,US,Hula Daddy Kahiko,8 oz / Dark Roast / Whole Bean,69.95,USD,227.0,8 oz,308.15,https://huladaddy.com/products/z-kahiko
+U025,Hula Daddy,US,Hula Daddy Kona Sweet,16 oz / Light Roast / Whole Bean,169.95,USD,454.0,16 oz,374.34,https://huladaddy.com/products/z-kona-sweet
+U025,Hula Daddy,US,Hula Daddy Kona Sweet,8 oz / Light Roast / Whole Bean,84.95,USD,227.0,8 oz,374.23,https://huladaddy.com/products/z-kona-sweet
+U026,Hydrangea,US,"Gesha - Mosto Natural ""April Rain"" - TNT Lab, Bambito Verde",4oz (114g),58.95,USD,113.0,4oz,521.68,https://hydrangea.coffee/products/specs-tbd-gesha-natural-april-rain-tnt-lab-bambito-verde
+U026,Hydrangea,US,"Gesha - Mosto Natural ""April Rain"" - TNT Lab, Bambito Verde",8oz (227g),105.95,USD,227.0,8oz,466.74,https://hydrangea.coffee/products/specs-tbd-gesha-natural-april-rain-tnt-lab-bambito-verde
+U026,Hydrangea,US,Gesha - Washed - Carmen Lot 16,4oz (114g),37.95,USD,113.0,4oz,335.84,https://hydrangea.coffee/products/gesha-washed-carmen-lot-16
+U026,Hydrangea,US,"Chiroso - Anaerobic Natural - Blackmoon Farm, Lot 2",4oz (114g),40.95,USD,113.0,4oz,362.39,https://hydrangea.coffee/products/chiroso-anaerobic-natural-blackmoon-farm-lot-2
+U026,Hydrangea,US,"Gesha - Washed - Abu Coffee, GW‑4250",4oz (114g),48.95,USD,113.0,4oz,433.19,https://hydrangea.coffee/products/gesha-washed-abu-coffee-gw-4250
+U026,Hydrangea,US,"Gesha - Washed - Abu Coffee, GW‑4250",8oz (227g),82.95,USD,227.0,8oz,365.42,https://hydrangea.coffee/products/gesha-washed-abu-coffee-gw-4250
+U026,Hydrangea,US,"Sudan Rume - Natural ""Napoleon"" - Finca Las Margaritas, Cafe Granja La Esperanza",4oz (114g),69.95,USD,113.0,4oz,619.03,https://hydrangea.coffee/products/sudan-rume-natural-napoleon-finca-las-margaritas-cafe-granja-la-esperanza-copy
+U026,Hydrangea,US,"Sudan Rume - Natural ""Napoleon"" - Finca Las Margaritas, Cafe Granja La Esperanza",8oz (227g),127.95,USD,227.0,8oz,563.66,https://hydrangea.coffee/products/sudan-rume-natural-napoleon-finca-las-margaritas-cafe-granja-la-esperanza-copy
+U026,Hydrangea,US,"Sudan Rume - Natural ""Napoleon"" - Finca Las Margaritas, Cafe Granja La Esperanza",2lbs (907g),477.95,USD,907.0,2lbs,526.96,https://hydrangea.coffee/products/sudan-rume-natural-napoleon-finca-las-margaritas-cafe-granja-la-esperanza-copy
+U026,Hydrangea,US,"[Rested/Ultralight] Gesha - Washed - Altieri Coffee, Lot Alessa",4oz (114g) - 11/8,48.95,USD,113.0,4oz,433.19,https://hydrangea.coffee/products/rested-ultralight-gesha-washed-altieri-coffee-lot-alessa
+U026,Hydrangea,US,"Gesha - Washed - Altieri Coffee, Lot Alessa",4oz (114g),48.95,USD,113.0,4oz,433.19,https://hydrangea.coffee/products/gesha-washed-altieri-coffee-lot-alessa
+U026,Hydrangea,US,"Gesha - Washed - Altieri Coffee, Lot Alessa",8oz (227g),82.95,USD,227.0,8oz,365.42,https://hydrangea.coffee/products/gesha-washed-altieri-coffee-lot-alessa
+U026,Hydrangea,US,"Gesha - Washed - Altieri Coffee, Lot Alessa",2lbs (907g),301.95,USD,907.0,2lbs,332.91,https://hydrangea.coffee/products/gesha-washed-altieri-coffee-lot-alessa
+U026,Hydrangea,US,"Gesha - Washed DRD - Elida Estate, Lot Aguacate",4oz (114g),50.95,USD,113.0,4oz,450.88,https://hydrangea.coffee/products/gesha-washed-drd-elida-estate-lot-aguacate
+U026,Hydrangea,US,"Gesha - Washed DRD - Elida Estate, Lot Aguacate",8oz (227g),89.95,USD,227.0,8oz,396.26,https://hydrangea.coffee/products/gesha-washed-drd-elida-estate-lot-aguacate
+U026,Hydrangea,US,"Gesha - Washed DRD - Elida Estate, Lot Aguacate",2lbs (907g),326.95,USD,907.0,2lbs,360.47,https://hydrangea.coffee/products/gesha-washed-drd-elida-estate-lot-aguacate
+U026,Hydrangea,US,"Gesha - Natural DRD - Elida Estate, Lot Torre",4oz (114g),50.95,USD,113.0,4oz,450.88,https://hydrangea.coffee/products/gesha-natural-drd-elida-estate-lot-torre
+U026,Hydrangea,US,"Gesha - Natural DRD - Elida Estate, Lot Torre",8oz (227g),89.95,USD,227.0,8oz,396.26,https://hydrangea.coffee/products/gesha-natural-drd-elida-estate-lot-torre
+U026,Hydrangea,US,"Gesha - Natural DRD - Elida Estate, Lot Torre",2lbs (907g),326.95,USD,907.0,2lbs,360.47,https://hydrangea.coffee/products/gesha-natural-drd-elida-estate-lot-torre
+U026,Hydrangea,US,"Gesha - Natural ""Polar Bear"" - TNT Lab, Digna Nuñez",4oz (114g),56.95,USD,113.0,4oz,503.98,https://hydrangea.coffee/products/gesha-natural-polar-bear-tnt-lab-talamanca-specs-tbd
+U026,Hydrangea,US,"Gesha - Natural ""Polar Bear"" - TNT Lab, Digna Nuñez",8oz (227g),98.95,USD,227.0,8oz,435.9,https://hydrangea.coffee/products/gesha-natural-polar-bear-tnt-lab-talamanca-specs-tbd
+U026,Hydrangea,US,"Gesha - Natural - Hacienda La Esmeralda, Bosque 3BANC",4oz (114g),64.95,USD,113.0,4oz,574.78,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-bosque-3banc
+U026,Hydrangea,US,"Gesha - Natural - Hacienda La Esmeralda, Bosque 3BANC",8oz (227g),112.95,USD,227.0,8oz,497.58,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-bosque-3banc
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Higo 6FB",4oz (114g),64.95,USD,113.0,4oz,574.78,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-higo-6fb
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Higo 6FB",8oz (227g),112.95,USD,227.0,8oz,497.58,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-higo-6fb
+U026,Hydrangea,US,"Gesha - Natural ASD RF2D DRD - Elida Estate, Lot Falda",4oz (114g),48.95,USD,113.0,4oz,433.19,https://hydrangea.coffee/products/gesha-natural-asd-rf2d-drd-elida-estate-lot-falda
+U026,Hydrangea,US,"Gesha - Natural ASD RF2D DRD - Elida Estate, Lot Falda",8oz (227g),83.95,USD,227.0,8oz,369.82,https://hydrangea.coffee/products/gesha-natural-asd-rf2d-drd-elida-estate-lot-falda
+U026,Hydrangea,US,"Gesha - Natural ASD RF2D DRD - Elida Estate, Lot Falda",2lbs (907g),304.95,USD,907.0,2lbs,336.22,https://hydrangea.coffee/products/gesha-natural-asd-rf2d-drd-elida-estate-lot-falda
+U026,Hydrangea,US,"Gesha - Washed CRD - Elida Estate, Lot Falda",4oz (114g),48.95,USD,113.0,4oz,433.19,https://hydrangea.coffee/products/gesha-washed-elida-estate-falda-lot
+U026,Hydrangea,US,"Gesha - Washed CRD - Elida Estate, Lot Falda",8oz (227g),84.95,USD,227.0,8oz,374.23,https://hydrangea.coffee/products/gesha-washed-elida-estate-falda-lot
+U026,Hydrangea,US,"Gesha - Washed CRD - Elida Estate, Lot Falda",2lbs (907g),304.95,USD,907.0,2lbs,336.22,https://hydrangea.coffee/products/gesha-washed-elida-estate-falda-lot
+U026,Hydrangea,US,"Gesha - Natural DRD - Elida Estate, Lot Vuelta",4oz (114g),50.95,USD,113.0,4oz,450.88,https://hydrangea.coffee/products/gesha-natural-drd-elida-estate-lot-vuelta
+U026,Hydrangea,US,"Gesha - Natural DRD - Elida Estate, Lot Vuelta",8oz (227g),89.95,USD,227.0,8oz,396.26,https://hydrangea.coffee/products/gesha-natural-drd-elida-estate-lot-vuelta
+U026,Hydrangea,US,"Gesha - Natural DRD - Elida Estate, Lot Vuelta",2lbs (907g),326.95,USD,907.0,2lbs,360.47,https://hydrangea.coffee/products/gesha-natural-drd-elida-estate-lot-vuelta
+U026,Hydrangea,US,"Gesha - Washed DRD - Elida Estate, Lot Torre",4oz (114g),50.95,USD,113.0,4oz,450.88,https://hydrangea.coffee/products/gesha-washed-drd-elida-estate-torre-lot
+U026,Hydrangea,US,"Gesha - Washed DRD - Elida Estate, Lot Torre",8oz (227g),89.95,USD,227.0,8oz,396.26,https://hydrangea.coffee/products/gesha-washed-drd-elida-estate-torre-lot
+U026,Hydrangea,US,"Gesha - Washed DRD - Elida Estate, Lot Torre",2lbs (907g),326.95,USD,907.0,2lbs,360.47,https://hydrangea.coffee/products/gesha-washed-drd-elida-estate-torre-lot
+U026,Hydrangea,US,"Gesha - Washed - Finca Mi Finquita, Lot Y",4oz (114g),51.95,USD,113.0,4oz,459.73,https://hydrangea.coffee/products/gesha-washed-finca-mi-finquita-lot-y
+U026,Hydrangea,US,"Gesha - Washed - Finca Mi Finquita, Lot Y",8oz (227g),92.95,USD,227.0,8oz,409.47,https://hydrangea.coffee/products/gesha-washed-finca-mi-finquita-lot-y
+U026,Hydrangea,US,"Gesha - Natural - Finca Mi Finquita, Lot K",4oz (114g),51.95,USD,113.0,4oz,459.73,https://hydrangea.coffee/products/gesha-natural-finca-mi-finquita-lot-k
+U026,Hydrangea,US,"Gesha - Natural - Finca Mi Finquita, Lot K",8oz (227g),92.95,USD,227.0,8oz,409.47,https://hydrangea.coffee/products/gesha-natural-finca-mi-finquita-lot-k
+U026,Hydrangea,US,"Gesha - Washed CRD - Elida Estate, Centro Loma Lot",4oz (114g),48.95,USD,113.0,4oz,433.19,https://hydrangea.coffee/products/gesha-washed-crd-elida-estate-centro-loma-lot
+U026,Hydrangea,US,"Gesha - Washed CRD - Elida Estate, Centro Loma Lot",8oz (227g),83.95,USD,227.0,8oz,369.82,https://hydrangea.coffee/products/gesha-washed-crd-elida-estate-centro-loma-lot
+U026,Hydrangea,US,"Gesha - Washed CRD - Elida Estate, Centro Loma Lot",2lbs (907g),303.95,USD,907.0,2lbs,335.12,https://hydrangea.coffee/products/gesha-washed-crd-elida-estate-centro-loma-lot
+U026,Hydrangea,US,"Gesha - Natural Mosto RF1D DRD - Elida Estate, Loma Lot",4oz (114g),45.95,USD,113.0,4oz,406.64,https://hydrangea.coffee/products/gesha-natural-mosto-rf1d-drd-elida-estate-loma-lot
+U026,Hydrangea,US,"Gesha - Natural Mosto RF1D DRD - Elida Estate, Loma Lot",8oz (227g),77.95,USD,227.0,8oz,343.39,https://hydrangea.coffee/products/gesha-natural-mosto-rf1d-drd-elida-estate-loma-lot
+U026,Hydrangea,US,"Gesha - Natural Mosto RF1D DRD - Elida Estate, Loma Lot",2lbs (907g),277.95,USD,907.0,2lbs,306.45,https://hydrangea.coffee/products/gesha-natural-mosto-rf1d-drd-elida-estate-loma-lot
+U026,Hydrangea,US,"Gesha - Natural - Hacienda La Esmeralda, Bosque 7NC",4oz (114g),64.95,USD,113.0,4oz,574.78,https://hydrangea.coffee/products/gesha-natural-hacienda-la-esmeralda-bosque-7nc
+U026,Hydrangea,US,"Gesha - Natural - Hacienda La Esmeralda, Bosque 7NC",8oz (227g),112.95,USD,227.0,8oz,497.58,https://hydrangea.coffee/products/gesha-natural-hacienda-la-esmeralda-bosque-7nc
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Mario Abajo 6FB",4oz (114g),64.95,USD,113.0,4oz,574.78,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-mario-abajo-6fb
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Mario Abajo 6FB",8oz (227g),112.95,USD,227.0,8oz,497.58,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-mario-abajo-6fb
+U026,Hydrangea,US,"Gesha - Anaerobic Natural - Hacienda La Esmeralda, Mario Arriba 6ANC",4oz (114g),64.95,USD,113.0,4oz,574.78,https://hydrangea.coffee/products/gesha-anaerobic-natural-hacienda-la-esmeralda-mario-arriba-6anc
+U026,Hydrangea,US,"Gesha - Anaerobic Natural - Hacienda La Esmeralda, Mario Arriba 6ANC",8oz (227g),112.95,USD,227.0,8oz,497.58,https://hydrangea.coffee/products/gesha-anaerobic-natural-hacienda-la-esmeralda-mario-arriba-6anc
+U026,Hydrangea,US,Gesha - Lot 26‑130 Washed - Janson,4oz (114g),37.95,USD,113.0,4oz,335.84,https://hydrangea.coffee/products/gesha-lot-130-washed-janson
+U026,Hydrangea,US,Gesha - Natural Lot 26‑215 - Janson,4oz (114g),42.95,USD,113.0,4oz,380.09,https://hydrangea.coffee/products/gesha-natural-lot-215-janson
+U026,Hydrangea,US,Gesha - Natural Lot 26‑215 - Janson,8oz (227g),70.95,USD,227.0,8oz,312.56,https://hydrangea.coffee/products/gesha-natural-lot-215-janson
+U026,Hydrangea,US,"Gesha - Washed - El Burro Lot 17 (2025 Vintage, from Freezer)",4oz (114g),40.95,USD,113.0,4oz,362.39,https://hydrangea.coffee/products/gesha-washed-el-burro-2025-vintage-frozen
+U026,Hydrangea,US,"Gesha - Natural DRD - El Burro, Lot 15",4oz (114g),57.95,USD,113.0,4oz,512.83,https://hydrangea.coffee/products/gesha-natural-drd-el-burro-lot-15
+U026,Hydrangea,US,"Gesha - Natural DRD - El Burro, Lot 15",8oz (227g),101.95,USD,227.0,8oz,449.12,https://hydrangea.coffee/products/gesha-natural-drd-el-burro-lot-15
+U026,Hydrangea,US,"Gesha - Natural DRD - El Burro, Lot 15",2lbs (907g),376.95,USD,907.0,2lbs,415.6,https://hydrangea.coffee/products/gesha-natural-drd-el-burro-lot-15
+U026,Hydrangea,US,"CGLE17  - Hybrid Washed - Finca Las Margaritas, Cafe Granja La Esperanza",4oz (114g),33.95,USD,113.0,4oz,300.44,https://hydrangea.coffee/products/cgle17-hybrid-washed-cafe-granja-la-esperanza-copy
+U026,Hydrangea,US,"Gesha - Hybrid Washed -  Mikava Estates, Marsella (Ultralight)",4oz (114g),42.95,USD,113.0,4oz,380.09,https://hydrangea.coffee/products/gesha-hybrid-washed-mikava-estates-marsella-ultralight
+U026,Hydrangea,US,"Gesha - Hybrid Washed -  Mikava Estates, Marsella (Ultralight)",8oz (227g),72.95,USD,227.0,8oz,321.37,https://hydrangea.coffee/products/gesha-hybrid-washed-mikava-estates-marsella-ultralight
+U026,Hydrangea,US,"Sudan Rume - Natural ""XO"" - Finca Las Margaritas, Cafe Granja La Esperanza",4oz (114g),69.95,USD,113.0,4oz,619.03,https://hydrangea.coffee/products/sudan-rume-natural-xo-las-margaritas-cafe-granja-la-esperanza
+U026,Hydrangea,US,"Sudan Rume - Natural ""XO"" - Finca Las Margaritas, Cafe Granja La Esperanza",8oz (227g),127.95,USD,227.0,8oz,563.66,https://hydrangea.coffee/products/sudan-rume-natural-xo-las-margaritas-cafe-granja-la-esperanza
+U026,Hydrangea,US,"Sudan Rume - Natural ""XO"" - Finca Las Margaritas, Cafe Granja La Esperanza",2lbs (907g),477.95,USD,907.0,2lbs,526.96,https://hydrangea.coffee/products/sudan-rume-natural-xo-las-margaritas-cafe-granja-la-esperanza
+U026,Hydrangea,US,"Gesha - Natural -  Mikava Estates, Marsella",4oz (114g),42.95,USD,113.0,4oz,380.09,https://hydrangea.coffee/products/gesha-natural-mikava-estates-marsella
+U026,Hydrangea,US,"Gesha - Natural -  Mikava Estates, Marsella",8oz (227g),72.95,USD,227.0,8oz,321.37,https://hydrangea.coffee/products/gesha-natural-mikava-estates-marsella
+U026,Hydrangea,US,"Gesha - Hybrid Washed -  Mikava Estates, Marsella",4oz (114g),42.95,USD,113.0,4oz,380.09,https://hydrangea.coffee/products/gesha-hybrid-washed-mikava-estates
+U026,Hydrangea,US,"Gesha - Hybrid Washed -  Mikava Estates, Marsella",8oz (227g),72.95,USD,227.0,8oz,321.37,https://hydrangea.coffee/products/gesha-hybrid-washed-mikava-estates
+U026,Hydrangea,US,Gesha - Wave Washed CF - Finca Soledad (Ultralight),4oz (114g),35.95,USD,113.0,4oz,318.14,https://hydrangea.coffee/products/gesha-wave-washed-cf-finca-soledad-carl-b-special
+U026,Hydrangea,US,"Gesha - Natural - Condor Ridge Ranch, FRINJ Coffee",60g,54.95,USD,60.0,60g,915.83,https://hydrangea.coffee/products/gesha-natural-condor-ridge-ranch-frinj-coffee-copy
+U026,Hydrangea,US,"Gesha - Natural - Condor Ridge Ranch, FRINJ Coffee",120g,92.95,USD,120.0,120g,774.58,https://hydrangea.coffee/products/gesha-natural-condor-ridge-ranch-frinj-coffee-copy
+U026,Hydrangea,US,"Laurina - Yeast Inoculated Washed - Slient Springs Farm, FRINJ Coffee",60g,48.95,USD,60.0,60g,815.83,https://hydrangea.coffee/products/laurina-yeast-inoculated-washed-slient-spring-farm-frinj-coffee
+U026,Hydrangea,US,"Laurina - Yeast Inoculated Washed - Slient Springs Farm, FRINJ Coffee",120g,78.95,USD,120.0,120g,657.92,https://hydrangea.coffee/products/laurina-yeast-inoculated-washed-slient-spring-farm-frinj-coffee
+U026,Hydrangea,US,"Gesha - Washed - Condor Ridge Ranch, FRINJ Coffee",60g,66.95,USD,60.0,60g,1115.83,https://hydrangea.coffee/products/gesha-washed-condor-ridge-ranch-frinj-coffee
+U026,Hydrangea,US,"Gesha - Washed - Condor Ridge Ranch, FRINJ Coffee",120g,113.95,USD,120.0,120g,949.58,https://hydrangea.coffee/products/gesha-washed-condor-ridge-ranch-frinj-coffee
+U026,Hydrangea,US,"Gesha - Washed - Finca 1890, FRINJ Coffee",60g,48.95,USD,60.0,60g,815.83,https://hydrangea.coffee/products/gesha-washed-finca-1890-frinj-coffee
+U026,Hydrangea,US,"Gesha - Washed - Finca 1890, FRINJ Coffee",120g,81.95,USD,120.0,120g,682.92,https://hydrangea.coffee/products/gesha-washed-finca-1890-frinj-coffee
+U026,Hydrangea,US,"Gesha - Natural - Hacienda La Esmeralda, Valle 3NC",60g,137.95,USD,60.0,60g,2299.17,https://hydrangea.coffee/products/gesha-natural-hacienda-la-esmeralda-valle-3nc
+U026,Hydrangea,US,Gesha - Natural 893 NNF - Finca Nuguo,60g,137.95,USD,60.0,60g,2299.17,https://hydrangea.coffee/products/gesha-natural-893-nnf-finca-nuguo
+U026,Hydrangea,US,Typica Mejorada - Tyoxidator Washed - Finca Soledad (Ultralight),4oz (114g),35.95,USD,113.0,4oz,318.14,https://hydrangea.coffee/products/typica-mejorada-tyoxidator-washed-finca-soledad-ultralight
+U026,Hydrangea,US,"Gesha - Natural - Finca Mi Finquita, Los Pozos Arriba",4oz (114g),47.95,USD,113.0,4oz,424.34,https://hydrangea.coffee/products/gesha-natural-finca-mi-finquita-los-pozos-arriba
+U026,Hydrangea,US,"Gesha - Natural - Finca Mi Finquita, Los Pozos Arriba",8oz (227g),80.95,USD,227.0,8oz,356.61,https://hydrangea.coffee/products/gesha-natural-finca-mi-finquita-los-pozos-arriba
+U026,Hydrangea,US,"Gesha - Washed - Finca Mi Finquita, Lot E",4oz (114g),47.95,USD,113.0,4oz,424.34,https://hydrangea.coffee/products/gesha-washed-finca-mi-finquita-lot-e
+U026,Hydrangea,US,"Gesha - Washed - Finca Mi Finquita, Lot E",8oz (227g),80.95,USD,227.0,8oz,356.61,https://hydrangea.coffee/products/gesha-washed-finca-mi-finquita-lot-e
+U026,Hydrangea,US,Gesha - Horizon - Don Eduardo,4oz (114g),54.95,USD,113.0,4oz,486.28,https://hydrangea.coffee/products/gesha-horizon-don-edwardo
+U026,Hydrangea,US,Gesha - Horizon - Don Eduardo,8oz (227g),95.95,USD,227.0,8oz,422.69,https://hydrangea.coffee/products/gesha-horizon-don-edwardo
+U026,Hydrangea,US,Gesha - Washed DRD - El Burro Lot 16 (Ultralight),4oz (114g),40.95,USD,113.0,4oz,362.39,https://hydrangea.coffee/products/gesha-washed-drd-el-burro-lot-16-ultralight
+U026,Hydrangea,US,"Gesha 1931 - Natural - Oma, Gesha Village (Carl Special)",60g,23.95,USD,60.0,60g,399.17,https://hydrangea.coffee/products/gesha-1931-natural-oma-gesha-village-carl-special
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Nido 9 FB",60g,142.95,USD,60.0,60g,2382.5,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-nido-9-fb
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Nido 9 FB",120g,272.95,USD,120.0,120g,2274.58,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-nido-9-fb
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Nido 9 FB (Ultralight)",60g,142.95,USD,60.0,60g,2382.5,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-nido-9-fb-ultralight
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Nido 9 FB (Ultralight)",120g,272.95,USD,120.0,120g,2274.58,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-nido-9-fb-ultralight
+U026,Hydrangea,US,Coffee #3 - Honey Gesha - Nuguo 627NHS (Roasted 11/22/2025),120g,108.95,USD,120.0,120g,907.92,https://hydrangea.coffee/products/gesha-natural-627nhs-finca-nuguo
+U026,Hydrangea,US,Coffee #2 - Depulped Yeast Gesha - Lost Origin x Las Margaritas (Roasted 11/15/2025),120g,55.95,USD,120.0,120g,466.25,https://hydrangea.coffee/products/gesha-depulped-yeast-lost-origin-x-las-magaritas
+U026,Hydrangea,US,Coffee #1 - Elipse Gesha - Iris Estate (Roasted 11/8/2025),120g,54.95,USD,120.0,120g,457.92,https://hydrangea.coffee/products/coffee-1-gesha-elipse-iris
+U026,Hydrangea,US,"Gesha - Natural - Hacienda La Esmeralda, Montaña 5BANC & Manantial 5NC",60g Green Bag,96.95,USD,60.0,60g,1615.83,https://hydrangea.coffee/products/gesha-natural-manantial-montana
+U026,Hydrangea,US,"Gesha - Natural - Hacienda La Esmeralda, Montaña 5BANC & Manantial 5NC",120g Blue Bag,178.95,USD,120.0,120g,1491.25,https://hydrangea.coffee/products/gesha-natural-manantial-montana
+U026,Hydrangea,US,"Gesha - Natural - Hacienda La Esmeralda, Montaña 5BANC & Manantial 5NC",240g Pink Bag,351.95,USD,240.0,240g,1466.46,https://hydrangea.coffee/products/gesha-natural-manantial-montana
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Cabaña Abajo 5FB",4oz (114g),56.95,USD,113.0,4oz,503.98,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-cabana-abajo-5fb
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Cabaña Abajo 5FB",8oz (227g),100.95,USD,227.0,8oz,444.71,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-cabana-abajo-5fb
+U026,Hydrangea,US,"Sidra - Washed ""Ritacuba Blanco Peak"" - Potosi, Cafe Granja La Esperanza",4oz (114g),35.95,USD,113.0,4oz,318.14,https://hydrangea.coffee/products/sidra-washed-ritacuba-blanco-peak-potosi
+U026,Hydrangea,US,Gesha - Washed 910 NWS - Finca Nuguo,60g,82.95,USD,60.0,60g,1382.5,https://hydrangea.coffee/products/gesha-washed-910-nws-finca-nuguo
+U026,Hydrangea,US,Gesha - Washed 910 NWS - Finca Nuguo,120g,152.95,USD,120.0,120g,1274.58,https://hydrangea.coffee/products/gesha-washed-910-nws-finca-nuguo
+U026,Hydrangea,US,Gesha - Washed 910 NWS - Finca Nuguo,240g,295.95,USD,240.0,240g,1233.12,https://hydrangea.coffee/products/gesha-washed-910-nws-finca-nuguo
+U026,Hydrangea,US,Gesha - Honey 843 NHF - Finca Nuguo,60g,60.95,USD,60.0,60g,1015.83,https://hydrangea.coffee/products/gesha-honey-843-nhf-finca-nuguo
+U026,Hydrangea,US,Gesha - Honey 843 NHF - Finca Nuguo,120g,108.95,USD,120.0,120g,907.92,https://hydrangea.coffee/products/gesha-honey-843-nhf-finca-nuguo
+U026,Hydrangea,US,Gesha - Honey 843 NHF - Finca Nuguo,240g,208.95,USD,240.0,240g,870.62,https://hydrangea.coffee/products/gesha-honey-843-nhf-finca-nuguo
+U026,Hydrangea,US,"Gesha - Natural - Abu Coffee, GN‑3170",4oz (114g),49.95,USD,113.0,4oz,442.04,https://hydrangea.coffee/products/gesha-natural-abu-coffee-gn-3170
+U026,Hydrangea,US,"Gesha - Natural - Abu Coffee, GN‑3170",8oz (227g),87.95,USD,227.0,8oz,387.44,https://hydrangea.coffee/products/gesha-natural-abu-coffee-gn-3170
+U026,Hydrangea,US,Gesha - Washed - Carmen Lot 8 (Ultralight),4oz (114g),42.95,USD,113.0,4oz,380.09,https://hydrangea.coffee/products/gesha-washed-carmen-lot-8-ultralight
+U026,Hydrangea,US,Gesha - Washed - Carmen Lot 8 (Ultralight),8oz (227g),72.95,USD,227.0,8oz,321.37,https://hydrangea.coffee/products/gesha-washed-carmen-lot-8-ultralight
+U026,Hydrangea,US,Gesha - Washed - Carmen Lot 8,4oz (114g),42.95,USD,113.0,4oz,380.09,https://hydrangea.coffee/products/gesha-washed-carmen
+U026,Hydrangea,US,Gesha - Washed - Carmen Lot 8,8oz (227g),72.95,USD,227.0,8oz,321.37,https://hydrangea.coffee/products/gesha-washed-carmen
+U026,Hydrangea,US,Gesha - Nirvana - Finca Deborah,4oz (114g),60.95,USD,113.0,4oz,539.38,https://hydrangea.coffee/products/gesha-nirvana-finca-deborah
+U026,Hydrangea,US,Gesha - Nirvana - Finca Deborah,8oz (227g),107.95,USD,227.0,8oz,475.55,https://hydrangea.coffee/products/gesha-nirvana-finca-deborah
+U026,Hydrangea,US,Gesha - Echo - Finca Deborah,4oz (114g),56.95,USD,113.0,4oz,503.98,https://hydrangea.coffee/products/gesha-echo-finca-deborah
+U026,Hydrangea,US,Gesha - Echo - Finca Deborah,8oz (227g),101.95,USD,227.0,8oz,449.12,https://hydrangea.coffee/products/gesha-echo-finca-deborah
+U026,Hydrangea,US,"Gesha - Washed - Elida Estate, Falda 1800 PA1504",60g Green Bag,47.95,USD,60.0,60g,799.17,https://hydrangea.coffee/products/gesha-washed-elida-estate-falda-1800-pa1504
+U026,Hydrangea,US,"Gesha - Washed - Elida Estate, Falda 1800 PA1504",120g Blue Bag,65.95,USD,120.0,120g,549.58,https://hydrangea.coffee/products/gesha-washed-elida-estate-falda-1800-pa1504
+U026,Hydrangea,US,"Gesha - Washed - Elida Estate, Falda 1800 PA1504",240g Pink Bag,122.95,USD,240.0,240g,512.29,https://hydrangea.coffee/products/gesha-washed-elida-estate-falda-1800-pa1504
+U026,Hydrangea,US,"Gesha - Natural DRD - Elida Estate, Aguacatillo 2050 PA1905",60g Green Bag,182.95,USD,60.0,60g,3049.17,https://hydrangea.coffee/products/gesha-natural-drd-elida-estate-aguacatillo-2050-pa1905
+U026,Hydrangea,US,"Gesha - Natural DRD - Elida Estate, Aguacatillo 2050 PA1905",120g Blue Bag,331.95,USD,120.0,120g,2766.25,https://hydrangea.coffee/products/gesha-natural-drd-elida-estate-aguacatillo-2050-pa1905
+U026,Hydrangea,US,"Gesha - ""Last Samurai"" Koji Natural - TNT Lab, Finca Santamaria",4oz (114g),56.95,USD,113.0,4oz,503.98,https://hydrangea.coffee/products/gesha-samurai-koji-tnt-lab-finca-santamaria
+U026,Hydrangea,US,"Gesha - ""Last Samurai"" Koji Natural - TNT Lab, Finca Santamaria",8oz (227g),99.95,USD,227.0,8oz,440.31,https://hydrangea.coffee/products/gesha-samurai-koji-tnt-lab-finca-santamaria
+U026,Hydrangea,US,"Gesha - ""Last Samurai"" Koji Natural - TNT Lab, Finca Santamaria",2lbs (907g),369.95,USD,907.0,2lbs,407.88,https://hydrangea.coffee/products/gesha-samurai-koji-tnt-lab-finca-santamaria
+U026,Hydrangea,US,"Gesha - Washed - Finca Nuguo, Best of Panama GW03",60g Green Bag,625.95,USD,60.0,60g,10432.5,https://hydrangea.coffee/products/gesha-washed-finca-nuguo-gw03
+U026,Hydrangea,US,"Gesha - Washed - Finca Nuguo, Best of Panama GW03",120g Blue Bag,1217.95,USD,120.0,120g,10149.58,https://hydrangea.coffee/products/gesha-washed-finca-nuguo-gw03
+U026,Hydrangea,US,"Gesha - Washed - Finca Nuguo, Best of Panama GW03",240g Pink Bag,2431.95,USD,240.0,240g,10133.12,https://hydrangea.coffee/products/gesha-washed-finca-nuguo-gw03
+U026,Hydrangea,US,"Gesha - Washed - Finca Nuguo, Best of Panama GW03 (L1.5 Roast)",60g Green Bag,593.95,USD,60.0,60g,9899.17,https://hydrangea.coffee/products/gesha-washed-finca-nuguo-gw03-l1-5-roast
+U026,Hydrangea,US,"Gesha - Washed - Finca Nuguo, Best of Panama GW03 (L1.5 Roast)",120g Blue Bag,1155.95,USD,120.0,120g,9632.92,https://hydrangea.coffee/products/gesha-washed-finca-nuguo-gw03-l1-5-roast
+U026,Hydrangea,US,"Sudan Rume - Natural - Finca Las Margaritas, Cafe Granja La Esperanza",4oz (114g),37.95,USD,113.0,4oz,335.84,https://hydrangea.coffee/products/sudan-rume-natural-cafe-granja-la-esperanza
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Leon 5FB",4oz (114g),56.95,USD,113.0,4oz,503.98,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-lot-leon-5fb
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Leon 5FB",8oz (227g),100.95,USD,227.0,8oz,444.71,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-lot-leon-5fb
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Guabo 3FC",4oz (114g),56.95,USD,113.0,4oz,503.98,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-guabo-3fc
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Guabo 3FC",8oz (227g),100.95,USD,227.0,8oz,444.71,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-guabo-3fc
+U026,Hydrangea,US,Gesha - Washed DRD - El Burro Lot 16,4oz (114g),40.95,USD,113.0,4oz,362.39,https://hydrangea.coffee/products/gesha-washed-drd-el-burro-lot-16
+U026,Hydrangea,US,"Gesha - Natural ASD T2D - Elida Estate, Lot Plano",4oz (114g),48.95,USD,113.0,4oz,433.19,https://hydrangea.coffee/products/gesha-natural-asd-t2d-elida-estate-lot-plano
+U026,Hydrangea,US,"Gesha - Natural ASD T2D - Elida Estate, Lot Plano",8oz (227g),83.95,USD,227.0,8oz,369.82,https://hydrangea.coffee/products/gesha-natural-asd-t2d-elida-estate-lot-plano
+U026,Hydrangea,US,"Gesha - Natural ASD T2D - Elida Estate, Lot Plano",2lbs (907g),304.95,USD,907.0,2lbs,336.22,https://hydrangea.coffee/products/gesha-natural-asd-t2d-elida-estate-lot-plano
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Lot Trapiche 4WB",4oz (114g),56.95,USD,113.0,4oz,503.98,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-lot-trapiche
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Lot Trapiche 4WB",8oz (227g),100.95,USD,227.0,8oz,444.71,https://hydrangea.coffee/products/gesha-washed-hacienda-la-esmeralda-lot-trapiche
+U026,Hydrangea,US,Maragogype - Nuruk Anaerobic Natural - Finca La Negrita,4oz (114g),34.95,USD,113.0,4oz,309.29,https://hydrangea.coffee/products/maragogype-nuruk-anaerobic-natural-finca-la-negrita
+U026,Hydrangea,US,Gesha - Washed Mosto - Mt. Totumas,4oz (114g),96.95,USD,113.0,4oz,857.96,https://hydrangea.coffee/products/gesha-washed-mosto-mt-totumas
+U026,Hydrangea,US,Gesha - Washed Mosto - Mt. Totumas,8oz (227g),180.95,USD,227.0,8oz,797.14,https://hydrangea.coffee/products/gesha-washed-mosto-mt-totumas
+U026,Hydrangea,US,Gesha - Natural - Finca Inmaculada,4oz (114g),35.95,USD,113.0,4oz,318.14,https://hydrangea.coffee/products/varietal-process-producer-farm-washing-station-template-copy
+U026,Hydrangea,US,Gesha - Washed Lot 17 - El Burro (Ultralight),4oz (114g) Roasted 8.9,40.95,USD,113.0,4oz,362.39,https://hydrangea.coffee/products/gesha-washed-lot-17-el-burro-ultralight
+U026,Hydrangea,US,Gesha - Natural - Auromar,4oz (114g),33.95,USD,113.0,4oz,300.44,https://hydrangea.coffee/products/gesha-catalina-natural-auromar
+U026,Hydrangea,US,"Gesha - Dark Room Dried Natural - Elida Estate, Aguacate Lot",4oz (114g),52.95,USD,113.0,4oz,468.58,https://hydrangea.coffee/products/gesha-drd-natural-elida-estate-aguacate-lot
+U026,Hydrangea,US,"Gesha - Dark Room Dried Natural - Elida Estate, Aguacate Lot",8oz (227g),92.95,USD,227.0,8oz,409.47,https://hydrangea.coffee/products/gesha-drd-natural-elida-estate-aguacate-lot
+U026,Hydrangea,US,"Gesha - Dark Room Dried Natural - Elida Estate, Aguacate Lot",2lbs (907g),340.95,USD,907.0,2lbs,375.91,https://hydrangea.coffee/products/gesha-drd-natural-elida-estate-aguacate-lot
+U026,Hydrangea,US,"Gesha - RF1D ASD Washed - Elida Estate, Centro Loma Lot",4oz (114g),48.95,USD,113.0,4oz,433.19,https://hydrangea.coffee/products/gesha-rf1d-asd-washed-elida-estate-centro-loma-lot
+U026,Hydrangea,US,"Gesha - RF1D ASD Washed - Elida Estate, Centro Loma Lot",8oz (227g),83.95,USD,227.0,8oz,369.82,https://hydrangea.coffee/products/gesha-rf1d-asd-washed-elida-estate-centro-loma-lot
+U026,Hydrangea,US,"Gesha - RF1D ASD Washed - Elida Estate, Centro Loma Lot",2lbs (907g),303.95,USD,907.0,2lbs,335.12,https://hydrangea.coffee/products/gesha-rf1d-asd-washed-elida-estate-centro-loma-lot
+U026,Hydrangea,US,"Gesha - Yeast Washed - Finca 1890, FRINJ Coffee",4oz (114g),89.95,USD,113.0,4oz,796.02,https://hydrangea.coffee/products/gesha-washed-finca-1890-frinj-california
+U026,Hydrangea,US,"Gesha - Yeast Washed - Finca 1890, FRINJ Coffee",8oz (227g),166.95,USD,227.0,8oz,735.46,https://hydrangea.coffee/products/gesha-washed-finca-1890-frinj-california
+U026,Hydrangea,US,"Gesha - Advanced Fermentation ""Noa (乃愛)"" - Hachi Project",4oz (114g),55.95,USD,113.0,4oz,495.13,https://hydrangea.coffee/products/hachi-advance-fermentation-hachi-project
+U026,Hydrangea,US,"Gesha - Advanced Fermentation ""Noa (乃愛)"" - Hachi Project",8oz (227g),98.95,USD,227.0,8oz,435.9,https://hydrangea.coffee/products/hachi-advance-fermentation-hachi-project
+U026,Hydrangea,US,Gesha - Sous‑vide Sutera EXT (ステラ) - Hachi Project,4oz (114g),70.95,USD,113.0,4oz,627.88,https://hydrangea.coffee/products/hachi-sous-vide-sutera-ext-ステラ-hachi-project
+U026,Hydrangea,US,Gesha - Sous‑vide Sutera EXT (ステラ) - Hachi Project,8oz (227g),128.95,USD,227.0,8oz,568.06,https://hydrangea.coffee/products/hachi-sous-vide-sutera-ext-ステラ-hachi-project
+U026,Hydrangea,US,SL28 - Nitrogen Flushed Anaerobic Natural - Finca La Negrita,4oz (114g),41.95,USD,113.0,4oz,371.24,https://hydrangea.coffee/products/sl28-nitrogen-flushed-anaerobic-natural-finca-la-negrita
+U026,Hydrangea,US,SL28 - Nitrogen Flushed Anaerobic Natural - Finca La Negrita,8oz (227g),70.95,USD,227.0,8oz,312.56,https://hydrangea.coffee/products/sl28-nitrogen-flushed-anaerobic-natural-finca-la-negrita
+U026,Hydrangea,US,Gesha - Washed 515NWS - Finca Nuguo,4oz (114g),56.95,USD,113.0,4oz,503.98,https://hydrangea.coffee/products/gesha-washed-515nws-finca-nuguo
+U026,Hydrangea,US,Gesha - Washed 515NWS - Finca Nuguo,8oz (227g),103.95,USD,227.0,8oz,457.93,https://hydrangea.coffee/products/gesha-washed-515nws-finca-nuguo
+U026,Hydrangea,US,Gesha - Wave Washed CF - Finca Soledad,4oz (114g),35.95,USD,113.0,4oz,318.14,https://hydrangea.coffee/products/gesha-cold-ferment-wave-washed-finca-soledad
+U026,Hydrangea,US,"Gesha - Natural ""Napoleon"" - Las Margaritas, Cafe Granja La Esperanza",4oz (114g) Roasted 3.30,69.95,USD,113.0,4oz,619.03,https://hydrangea.coffee/products/gesha-natural-napolean-cerro-azul
+U026,Hydrangea,US,"Gesha - Natural ""Napoleon"" - Las Margaritas, Cafe Granja La Esperanza",8oz (227g) Roasted 3.30,127.95,USD,227.0,8oz,563.66,https://hydrangea.coffee/products/gesha-natural-napolean-cerro-azul
+U026,Hydrangea,US,Gesha - pH Clarity Washed - La Palma y El Tucan,4oz (114g),34.95,USD,113.0,4oz,309.29,https://hydrangea.coffee/products/gesha-ph-clarity-washed-la-palma-y-el-tucan
+U026,Hydrangea,US,Gesha - Washed - Finca Hartmann,4oz (114g),56.95,USD,113.0,4oz,503.98,https://hydrangea.coffee/products/gesha-washed-finca-hartmann
+U026,Hydrangea,US,Gesha - Washed - Finca Hartmann,8oz (227g),98.95,USD,227.0,8oz,435.9,https://hydrangea.coffee/products/gesha-washed-finca-hartmann
+U026,Hydrangea,US,Laurina- Zeo - Finca El Paraiso,4oz (114g),49.95,USD,113.0,4oz,442.04,https://hydrangea.coffee/products/laurina-zeolite-natural-finca-el-paraiso
+U026,Hydrangea,US,Laurina- Zeo - Finca El Paraiso,8oz (227g),89.95,USD,227.0,8oz,396.26,https://hydrangea.coffee/products/laurina-zeolite-natural-finca-el-paraiso
+U026,Hydrangea,US,Eugenioides - Anaerobic Natural - Finca Immaculada,4oz (114g),94218.95,USD,113.0,4oz,833796.02,https://hydrangea.coffee/products/eugenioides-anaerobic-natural-finca-immaculada
+U026,Hydrangea,US,Gesha - Firestone Washed - Auromar,4oz (114g),33.95,USD,113.0,4oz,300.44,https://hydrangea.coffee/products/gesha-firestone-washed-auromar
+U026,Hydrangea,US,Gesha - Natural El Velo - Hacienda La Esmeralda,4oz (114g),34.95,USD,113.0,4oz,309.29,https://hydrangea.coffee/products/gesha-natural-el-velo-hacienda-la-esmeralda
+U026,Hydrangea,US,Gesha - Natural Lot 15 - El Burro,4oz (114g),40.95,USD,113.0,4oz,362.39,https://hydrangea.coffee/products/gesha-natural-lot-15-el-burro
+U026,Hydrangea,US,Gesha - Washed Lot 17 - El Burro,4oz (114g),57.95,USD,113.0,4oz,512.83,https://hydrangea.coffee/products/gesha-washed-lot-17-el-burro
+U026,Hydrangea,US,Gesha - Washed Lot 17 - El Burro,8oz (227g),101.95,USD,227.0,8oz,449.12,https://hydrangea.coffee/products/gesha-washed-lot-17-el-burro
+U026,Hydrangea,US,Gesha - Washed Lot 17 - El Burro,2lbs (907g),376.95,USD,907.0,2lbs,415.6,https://hydrangea.coffee/products/gesha-washed-lot-17-el-burro
+U026,Hydrangea,US,"Gesha - Natural - Carmen, Lot Palomar",4oz (114g),35.95,USD,113.0,4oz,318.14,https://hydrangea.coffee/products/gesha-palomar-natural-carmen
+U026,Hydrangea,US,Gesha - Natural - Hacienda La Esmeralda,4oz (114g),51.95,USD,113.0,4oz,459.73,https://hydrangea.coffee/products/gesha-natural-lot-guabo-hacienda-la-esmeralda
+U026,Hydrangea,US,Gesha - Natural - Hacienda La Esmeralda,8oz (227g),103.95,USD,227.0,8oz,457.93,https://hydrangea.coffee/products/gesha-natural-lot-guabo-hacienda-la-esmeralda
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Lot Noria 3FB",4oz (114g),51.95,USD,113.0,4oz,459.73,https://hydrangea.coffee/products/gesha-washed-lot-noria-hacienda-la-esmeralda
+U026,Hydrangea,US,"Gesha - Washed - Hacienda La Esmeralda, Lot Noria 3FB",8oz (227g),94.95,USD,227.0,8oz,418.28,https://hydrangea.coffee/products/gesha-washed-lot-noria-hacienda-la-esmeralda
+U026,Hydrangea,US,Gesha - Illumination - Finca Deborah,4oz (114g) Roasted on 6/3,37.95,USD,113.0,4oz,335.84,https://hydrangea.coffee/products/gesha-illumination-finca-deborah
+U026,Hydrangea,US,Sudan Rume - Anaerobic Natural - Finca Inmaculada,4oz (114g),35.95,USD,113.0,4oz,318.14,https://hydrangea.coffee/products/sudan-rume-anaerobic-natural-finca-immaculada
+U026,Hydrangea,US,Gesha - Zeolite Natural - Finca El Paraiso,100g,44.95,USD,100.0,100g,449.5,https://hydrangea.coffee/products/gesha-zeolite-natural-finca-el-paraiso
+U026,Hydrangea,US,Gesha - Hero series Bio‑innovation Washed - La Palma y El Tucan,4oz (114g),37.95,USD,113.0,4oz,335.84,https://hydrangea.coffee/products/hero-series-bio-innovation-gesha
+U026,Hydrangea,US,"Sudan Rume - Hybrid Washed - Finca Las Margaritas, Cafe Granja La Esperanza",4oz (114g),33.95,USD,113.0,4oz,300.44,https://hydrangea.coffee/products/cgle-sudan-rume-hw
+U026,Hydrangea,US,Typica Mejorada - Tyoxidator Washed - Finca Soledad (2nd Harvest),4oz (114g),35.95,USD,113.0,4oz,318.14,https://hydrangea.coffee/products/finca-soledad-typica-mejorada-tyoxidator-washed
+U026,Hydrangea,US,Landrace - Anaerobic Natural - Gedeb Shabella,10oz (283g),192.95,USD,283.0,10oz,681.8,https://hydrangea.coffee/products/gedeb-shabella-special-prep
+U027,Ilse,US,Honduras | Fabio Caballero Jr. | La Salvaje,125g,44.95,USD,125.0,125g,359.6,https://ilsecoffee.com/products/honduras-fabio-caballero-jr-la-salvaje
+U027,Ilse,US,Honduras | Fabio Caballero Jr. | La Salvaje,250g,84.95,USD,250.0,250g,339.8,https://ilsecoffee.com/products/honduras-fabio-caballero-jr-la-salvaje
+U027,Ilse,US,Panama | Hacienda La Esmeralda Trapiche 3FB,125g,61.95,USD,125.0,125g,495.6,https://ilsecoffee.com/products/panama-hacienda-la-esmeralda
+U029,Klatch,US,Panama Flying Pumas Hummingbird Geisha Honey,170 g bag / Whole Bean / Monday December 14th,69.95,USD,170.0,170 g,411.47,https://www.klatchcoffee.com/products/panama-flying-pumas-hummingbird-geisha-honey
+U029,Klatch,US,Panama Altieri Dilgo Natural Geisha,170 g bag / Whole Bean / Monday January 11th,69.95,USD,170.0,170 g,411.47,https://www.klatchcoffee.com/products/panama-altieri-geisha-natural-dilgo
+U029,Klatch,US,Panama Elida Aguacate Geisha Natural,170 g bag / Whole Bean / Thursday December 17th,89.95,USD,170.0,170 g,529.12,https://www.klatchcoffee.com/products/panama-elida-aguacate-geisha-natural
+U029,Klatch,US,Home Espresso Class,8767 Onyx Ave Rancho Cucamonga CA 91730 / December 19th - 9:00 AM - 12:00 PM - Saturday,150.0,USD,310.0,310g,483.87,https://www.klatchcoffee.com/products/home-espresso-class
+U029,Klatch,US,Home Brewing Class,8767 Onyx Ave Rancho Cucamonga CA 91730 / TBA,150.0,USD,310.0,310g,483.87,https://www.klatchcoffee.com/products/home-brewing-class
+U031,Little Waves,US,Hacienda La Esmeralda - Washed Gesha Especial Lino 3 FB - Panama - Bulk,50 grams Whole Bean,24.95,USD,50.0,50 grams,499.0,https://littlewaves.coffee/products/hacienda-la-esmeralda-washed-gesha-especial-lino-3-fb-panama-bulk
+U031,Little Waves,US,Hacienda La Esmeralda - Washed Gesha Especial Lino 3 FB - Panama - Bulk,100 grams Whole Bean,43.95,USD,100.0,100 grams,439.5,https://littlewaves.coffee/products/hacienda-la-esmeralda-washed-gesha-especial-lino-3-fb-panama-bulk
+U031,Little Waves,US,Hacienda La Esmeralda - Washed Gesha Especial Lino 3 FB - Panama - Bulk,10 oz Whole Bean,127.95,USD,283.0,10 oz,452.12,https://littlewaves.coffee/products/hacienda-la-esmeralda-washed-gesha-especial-lino-3-fb-panama-bulk
+U031,Little Waves,US,Mauricio Shattah - Maragogype Nuruk Fermentation - Colombia,50 grams Whole Bean,16.95,USD,50.0,50 grams,339.0,https://littlewaves.coffee/products/mauricio-shattah-maragogype-nuruk-fermentation-colombia
+U031,Little Waves,US,Mauricio Shattah - Maragogype Nuruk Fermentation - Colombia,100 grams Whole Bean,33.95,USD,100.0,100 grams,339.5,https://littlewaves.coffee/products/mauricio-shattah-maragogype-nuruk-fermentation-colombia
+U031,Little Waves,US,Hacienda La Esmeralda - Washed Gesha Especial Lino 3 FB - Panama,50 grams Whole Bean,32.95,USD,50.0,50 grams,659.0,https://littlewaves.coffee/products/hacienda-la-esmeralda-washed-gesha-especial-lino-3-fb-panama
+U031,Little Waves,US,Hacienda La Esmeralda - Washed Gesha Especial Lino 3 FB - Panama,100 grams Whole Bean,59.95,USD,100.0,100 grams,599.5,https://littlewaves.coffee/products/hacienda-la-esmeralda-washed-gesha-especial-lino-3-fb-panama
+U031,Little Waves,US,Coffee racemosa Natural - Colette Tracy - South Africa,50 grams Whole Bean,60.95,USD,50.0,50 grams,1219.0,https://littlewaves.coffee/products/coffee-racemosa-natural-colette-tracy-south-africa
+U031,Little Waves,US,Coffee racemosa Natural - Colette Tracy - South Africa,100 grams Whole Bean,109.95,USD,100.0,100 grams,1099.5,https://littlewaves.coffee/products/coffee-racemosa-natural-colette-tracy-south-africa
+U031,Little Waves,US,Rio Dulce Gesha - Jose Giraldo of Cafe 1959 - Colombia - Bulk,5#,298.95,USD,62.0,62 grams,4821.77,https://littlewaves.coffee/products/rio-dulce-gesha-jose-giraldo-of-cafe-1959-colombia-bulk
+U031,Little Waves,US,Rio Dulce Gesha - Jose Giraldo of Cafe 1959 - Colombia - Bulk,Case of 6 10oz Retail,228.95,USD,283.0,10oz,809.01,https://littlewaves.coffee/products/rio-dulce-gesha-jose-giraldo-of-cafe-1959-colombia-bulk
+U035,Moonwake,US,Alo Coffee Auction 2026 - Natural 74158 (EPN03) - Tamiru Tadesse and Tariku Kawato - Ethiopia,50g / 1.7oz,73.95,USD,50.0,50g,1479.0,https://moonwakecoffeeroasters.com/products/alo-coffee-auction-2026-natural-74158-epn03-tamiru-tadesse-and-tariku-kawato-ethiopia
+U035,Moonwake,US,Alo Coffee Auction 2026 - Natural 74158 (EPN03) - Tamiru Tadesse and Tariku Kawato - Ethiopia,100g / 3.53oz,134.95,USD,100.0,100g,1349.5,https://moonwakecoffeeroasters.com/products/alo-coffee-auction-2026-natural-74158-epn03-tamiru-tadesse-and-tariku-kawato-ethiopia
+U035,Moonwake,US,Zarza Coffee - Jhonatan Gasca - Mosto Anaerobic Natural Papayo - Colombia,100g / 3.53oz,58.95,USD,100.0,100g,589.5,https://moonwakecoffeeroasters.com/products/zarza-coffee-jhonatan-gasca-mosto-anaerobic-natural-papayo-colombia
+U035,Moonwake,US,Lost Origin x Gran Del Val - Yeast Washed Gesha - Panama,100g / 3.53oz,48.95,USD,100.0,100g,489.5,https://moonwakecoffeeroasters.com/products/gran-del-val-lost-origin-and-gran-del-val-yeast-washed-gesha-panama
+U035,Moonwake,US,Finca Soledad - Pepe Jijon - Wave Natural Sidra - Ecuador,100g / 3.53oz,30.95,USD,100.0,100g,309.5,https://moonwakecoffeeroasters.com/products/finca-soledad-pepe-jijon-wave-natural-sidra-ecuador
+U035,Moonwake,US,Alo Coffee Murago Advanced Facility - Tamiru Tadesse and Gabite Gaba - DRD White Honey 74158 - Ethiopia,100g / 3.53oz,42.95,USD,100.0,100g,429.5,https://moonwakecoffeeroasters.com/products/alo-coffee-murago-advanced-facility-tamiru-tadesse-and-gabite-gaba-drd-white-honey-74158-ethiopia
+U035,Moonwake,US,Elida Estate - Wilford Lamastus - Aguacate Lot DRD Washed Gesha - Panama,100g / 3.5oz,48.95,USD,100.0,100g,489.5,https://moonwakecoffeeroasters.com/products/elida-estate-wilford-lamastus-aguacate-lot-drd-washed-gesha-panama
+U035,Moonwake,US,Hacienda La Esmeralda - The Peterson Family - Bosque 3 BANC Natural Gesha - Panama,100g / 3.5oz,66.95,USD,100.0,100g,669.5,https://moonwakecoffeeroasters.com/products/hacienda-la-esmeralda-the-peterson-family-bosque-3-banc-natural-gesha-panama
+U035,Moonwake,US,Bambito Estate Coffee - Priscilla and Ivan Gonzalez - Washed Gesha - Panama,100g / 3.5oz,50.95,USD,100.0,100g,509.5,https://moonwakecoffeeroasters.com/products/bambito-estate-priscilla-and-ivan-gonzalez-washed-gesha-panama
+U035,Moonwake,US,Hacienda El Obraje - Pablo Andrés Guerrero - Anaerobic Natural Moka - Colombia,125g / 4.4oz,42.95,USD,125.0,125g,343.6,https://moonwakecoffeeroasters.com/products/hacienda-el-obraje-pablo-andres-guerrero-anaerobic-natural-moka-colombia
+U035,Moonwake,US,Elida Estate Plano Lot - Wilford Lamastus - ASD RF3D Natural Gesha - Panama,125g / 4.4oz,50.95,USD,125.0,125g,407.6,https://moonwakecoffeeroasters.com/products/elida-estate-plano-lot-wilford-lamastus-asd-rf3d-natural-gesha-panama
+U035,Moonwake,US,Zarza Coffee - Jhonatan Gasca - Anaerobic Natural Pacamara - Colombia,125g / 4.4oz,42.95,USD,125.0,125g,343.6,https://moonwakecoffeeroasters.com/products/zarza-coffee-jhonatan-gasca-anaerobic-natural-pacamara-colombia
+U035,Moonwake,US,Mikava Coffee - Paul and Kevin Doyle - Hybrid Washed Gesha - Colombia,125g / 4.4oz,49.95,USD,125.0,125g,399.6,https://moonwakecoffeeroasters.com/products/mikava-paul-and-kevin-doyle-hybrid-washed-gesha-colombia
+U035,Moonwake,US,Tamiru Tadesse Alo Coffee - DRD Natural 74158 - Ethiopia,100g / 3.5oz,46.95,USD,100.0,100g,469.5,https://moonwakecoffeeroasters.com/products/tamiru-tadesse-alo-coffee-drd-natural-74158-ethiopia
+U035,Moonwake,US,Pepe Jijon Finca Soledad - Wave Natural CF Sidra - Ecuador,125g / 4.4oz,37.95,USD,125.0,125g,303.6,https://moonwakecoffeeroasters.com/products/pepe-jijon-finca-soledad-wave-natural-cf-sidra-ecuador
+U035,Moonwake,US,Hacienda La Esmeralda Peterson Family - Guabo 3 FC Washed Gesha - Panama,100g / 3.5oz,55.95,USD,100.0,100g,559.5,https://moonwakecoffeeroasters.com/products/hacienda-la-esmeralda-peterson-family-guabo-3-fc-washed-gesha-panama
+U035,Moonwake,US,Lamastus Family El Burro Lot #16- ASD Natural Gesha - Panama,100g / 3.5oz,40.95,USD,100.0,100g,409.5,https://moonwakecoffeeroasters.com/products/lamastus-family-el-burro-lot-16-asd-natural-gesha-panama
+U035,Moonwake,US,Alo Coffee Auction 2025 - Moon Shadow Natural #3 (MSN3) - Ethiopia,50g / 1.7oz (Feb 17 2026 Roast),67.95,USD,50.0,50g,1359.0,https://moonwakecoffeeroasters.com/products/alo-coffee-auction-2025-moon-shadow-natural-3-ethiopia
+U035,Moonwake,US,Alo Coffee Auction 2025 - Moon Shadow Natural #3 (MSN3) - Ethiopia,100g / 3.5oz (Feb 17 2026 Roast),120.95,USD,100.0,100g,1209.5,https://moonwakecoffeeroasters.com/products/alo-coffee-auction-2025-moon-shadow-natural-3-ethiopia
+U035,Moonwake,US,Chevas Coffee Estate - Washed DRD Gesha 9501H - Panama,125g / 4.4oz,49.95,USD,125.0,125g,399.6,https://moonwakecoffeeroasters.com/products/chevas-coffee-estate-washed-drd-gesha-9501h-panama
+U035,Moonwake,US,Finca Soledad - TyOxidator Typica Mejorado - Ecuador,125g / 4.4oz,37.95,USD,125.0,125g,303.6,https://moonwakecoffeeroasters.com/products/finca-soledad-tyoxidator-typica-mejorado-ecuador
+U035,Moonwake,US,Altieri Ale Lot - River Flow Natural Gesha - Panama,100g / 3.5oz,49.95,USD,100.0,100g,499.5,https://moonwakecoffeeroasters.com/products/altieri-ale-lot-river-flow-natural-gesha-panama
+U035,Moonwake,US,Chevas Coffee Estate - Washed Gesha 6161C - Panama,125g / 4.4oz,46.95,USD,125.0,125g,375.6,https://moonwakecoffeeroasters.com/products/chevas-coffee-estate-washed-gesha-6161c-panama
+U035,Moonwake,US,Hacienda La Esmeralda - Guabo 4 Natural Gesha - Panama,100g / 3.5oz,67.95,USD,100.0,100g,679.5,https://moonwakecoffeeroasters.com/products/hacienda-la-esmeralda-guabo-4-natural-gesha-panama
+U035,Moonwake,US,Hartmann Mi Finquita Gesha Washed - Finca Mi Finquita - Panama,100g / 3.5oz,41.95,USD,100.0,100g,419.5,https://moonwakecoffeeroasters.com/products/hartmann-mi-finquita-gesha-washed
+U035,Moonwake,US,Cerro Azul Hybrid Washed Gesha - Colombia,125g / 4.4oz,37.95,USD,125.0,125g,303.6,https://moonwakecoffeeroasters.com/products/cerro-azul-hybrid-washed-gesha-colombia
+U037,Nguyen Coffee Supply,US,The Full Lineup: All 6 Coffees,Default Title,126.0,USD,340.0,12 oz,370.59,https://nguyencoffeesupply.com/products/the-full-lineup-all-6-coffees-free-glass-server
+U038,Onyx Coffee Lab,US,Ecuador Finca Soledad Sidra Natural,2oz,22.0,USD,57.0,2oz,385.96,https://onyxcoffeelab.com/products/ecuador-finca-soledad-sidra-natural
+U038,Onyx Coffee Lab,US,Ecuador Finca Soledad Sidra Natural,10oz,90.0,USD,283.0,10oz,318.02,https://onyxcoffeelab.com/products/ecuador-finca-soledad-sidra-natural
+U038,Onyx Coffee Lab,US,Panama Hacienda Esmeralda Leon Gesha,2oz,39.0,USD,57.0,2oz,684.21,https://onyxcoffeelab.com/products/panama-hacienda-esmeralda-leon-gesha
+U038,Onyx Coffee Lab,US,Panama Hacienda Esmeralda Leon Gesha,10oz,179.0,USD,283.0,10oz,632.51,https://onyxcoffeelab.com/products/panama-hacienda-esmeralda-leon-gesha
+U038,Onyx Coffee Lab,US,Panama Hacienda Esmeralda Leon Gesha,2lbs,529.0,USD,907.0,2lbs,583.24,https://onyxcoffeelab.com/products/panama-hacienda-esmeralda-leon-gesha
+U038,Onyx Coffee Lab,US,Colombia Jhoan Vergara Gesha,10oz,200.0,USD,283.0,10oz,706.71,https://onyxcoffeelab.com/products/colombia-jhoan-vergara-gesha
+U038,Onyx Coffee Lab,US,Guatemala Finca Libano Gesha,2oz,18.0,USD,57.0,2oz,315.79,https://onyxcoffeelab.com/products/guatemala-finca-libana-gesha
+U038,Onyx Coffee Lab,US,Guatemala El Injerto Gesha,2oz,31.0,USD,57.0,2oz,543.86,https://onyxcoffeelab.com/products/guatemala-el-injerto-gesha26
+U038,Onyx Coffee Lab,US,Guatemala El Injerto Gesha,10oz,119.0,USD,283.0,10oz,420.49,https://onyxcoffeelab.com/products/guatemala-el-injerto-gesha26
+U038,Onyx Coffee Lab,US,Guatemala El Injerto Gesha,2lbs,342.0,USD,907.0,2lbs,377.07,https://onyxcoffeelab.com/products/guatemala-el-injerto-gesha26
+U038,Onyx Coffee Lab,US,Mexico Finca Santa Cruz Gesha,2oz,18.0,USD,57.0,2oz,315.79,https://onyxcoffeelab.com/products/mexico-finca-santa-cruz-gesha
+U038,Onyx Coffee Lab,US,Smiley Coffee Ludlow Blend - 10oz Case Pack,10oz Case Pack (6),93.0,USD,283.0,10oz,328.62,https://onyxcoffeelab.com/products/smiley-coffee-ludlow-blend-10oz-case
+U038,Onyx Coffee Lab,US,Smiley Coffee 1972 Blend - 10oz Case Pack,10oz Case Pack (6),94.0,USD,283.0,10oz,332.16,https://onyxcoffeelab.com/products/smiley-1972-blend-10oz-case-wholesale
+U038,Onyx Coffee Lab,US,Panama Esmeralda Lino Gesha Anaerobic,10oz,100.0,USD,283.0,10oz,353.36,https://onyxcoffeelab.com/products/panama-esmeralda-lino-gesha-anaerobic
+U038,Onyx Coffee Lab,US,Kenya Kamavindi Gesha,2oz,55.0,USD,57.0,2oz,964.91,https://onyxcoffeelab.com/products/kenya-kamavindi-gesha
+U038,Onyx Coffee Lab,US,Kenya Kamavindi Gesha,10oz,250.0,USD,283.0,10oz,883.39,https://onyxcoffeelab.com/products/kenya-kamavindi-gesha
+U038,Onyx Coffee Lab,US,Kenya Kagunyu AA,10oz,100.0,USD,283.0,10oz,353.36,https://onyxcoffeelab.com/products/kenya-kagunyu-aa
+U038,Onyx Coffee Lab,US,Panama Iris Estate Ascension Series Gesha,10oz,100.0,USD,283.0,10oz,353.36,https://onyxcoffeelab.com/products/panama-iris-estate-ascension-series-gesha
+U038,Onyx Coffee Lab,US,Kenya Kiamwangi Natural,10oz,100.0,USD,283.0,10oz,353.36,https://onyxcoffeelab.com/products/kenya-kiamwangi-natural
+U038,Onyx Coffee Lab,US,Colombia Adrian Lasso Typica Mejorado,2oz,30.0,USD,57.0,2oz,526.32,https://onyxcoffeelab.com/products/colombia-adrian-lasso-typica-mejorado
+U038,Onyx Coffee Lab,US,Colombia Adrian Lasso Typica Mejorado,10oz,120.0,USD,283.0,10oz,424.03,https://onyxcoffeelab.com/products/colombia-adrian-lasso-typica-mejorado
+U038,Onyx Coffee Lab,US,Panama Savage Coffees Gesha,2oz,22.0,USD,57.0,2oz,385.96,https://onyxcoffeelab.com/products/panama-savage-coffees-gesha-26
+U038,Onyx Coffee Lab,US,Panama Savage Coffees Gesha,10oz,90.0,USD,283.0,10oz,318.02,https://onyxcoffeelab.com/products/panama-savage-coffees-gesha-26
+U038,Onyx Coffee Lab,US,Pamana Elida Estate Falda Gesha,10oz,100.0,USD,283.0,10oz,353.36,https://onyxcoffeelab.com/products/pamana-elida-estate-falda-gesha
+U038,Onyx Coffee Lab,US,Colombia El Vergel Yirgacheffe Natural,2oz,18.0,USD,57.0,2oz,315.79,https://onyxcoffeelab.com/products/colombia-el-vergel-yirgacheffe-natural
+U038,Onyx Coffee Lab,US,Colombia El Vergel Java Natural,2oz,18.0,USD,57.0,2oz,315.79,https://onyxcoffeelab.com/products/colombia-el-vergel-java-natural-26
+U038,Onyx Coffee Lab,US,Ecuador Jose Jijon,2oz,18.0,USD,57.0,2oz,315.79,https://onyxcoffeelab.com/products/ecuador-jose-jijon-26
+U038,Onyx Coffee Lab,US,Ecuador Jose Jijon,10oz,90.0,USD,283.0,10oz,318.02,https://onyxcoffeelab.com/products/ecuador-jose-jijon-26
+U038,Onyx Coffee Lab,US,Colombia El Paraiso Letty Gesha,2oz,22.0,USD,57.0,2oz,385.96,https://onyxcoffeelab.com/products/colombia-el-paraiso-letty-gesha
+U038,Onyx Coffee Lab,US,Colombia El Paraiso Letty Gesha,10oz,90.0,USD,283.0,10oz,318.02,https://onyxcoffeelab.com/products/colombia-el-paraiso-letty-gesha
+U038,Onyx Coffee Lab,US,Panama Chevas Coffee Estate Gesha,10oz,200.0,USD,283.0,10oz,706.71,https://onyxcoffeelab.com/products/panama-chevas-coffee-estate-gesha
+U038,Onyx Coffee Lab,US,Ecuador El Dorado Gesha,2oz,18.0,USD,57.0,2oz,315.79,https://onyxcoffeelab.com/products/ecuador-el-dorado-gesha
+U038,Onyx Coffee Lab,US,Colombia Doña Martha Gesha,10oz,150.0,USD,283.0,10oz,530.04,https://onyxcoffeelab.com/products/colombia-dona-martha-gesha
+U038,Onyx Coffee Lab,US,Panama Iris Estate Gesha,2oz,100.0,USD,57.0,2oz,1754.39,https://onyxcoffeelab.com/products/panama-iris-estate-gesha
+U038,Onyx Coffee Lab,US,Panama Finca Deborah Gesha Washed,2oz,100.0,USD,57.0,2oz,1754.39,https://onyxcoffeelab.com/products/panama-finca-deborah-gesha-washed
+U038,Onyx Coffee Lab,US,Panama Finca Deborah Gesha Anaerobic,2oz,100.0,USD,57.0,2oz,1754.39,https://onyxcoffeelab.com/products/panama-finca-deborah-gesha-anaerobic-26
+U038,Onyx Coffee Lab,US,Colombia Nestor Lasso Ombligon - Cafes Only,10oz,90.0,USD,283.0,10oz,318.02,https://onyxcoffeelab.com/products/colombia-nestor-lasso-ombligon-cafes-only
+U038,Onyx Coffee Lab,US,Smiley Coffee Decaf - 5lb Case,5lbs Case Pack (8),735.3,USD,2268.0,5lbs,324.21,https://onyxcoffeelab.com/products/smiley-coffee-decaf-5lb-case
+U038,Onyx Coffee Lab,US,Peru La Margarita Gesha,2oz,18.0,USD,57.0,2oz,315.79,https://onyxcoffeelab.com/products/peru-la-margarita-gesha-26
+U038,Onyx Coffee Lab,US,Panama Finca Deborah Nirvana Gesha,2oz,33.0,USD,57.0,2oz,578.95,https://onyxcoffeelab.com/products/panama-finca-deborah-nirvana-gesha
+U038,Onyx Coffee Lab,US,Panama Finca Deborah Nirvana Gesha,10oz,144.0,USD,283.0,10oz,508.83,https://onyxcoffeelab.com/products/panama-finca-deborah-nirvana-gesha
+U038,Onyx Coffee Lab,US,Colombia Nestor Lasso Ombligon,2oz,18.0,USD,57.0,2oz,315.79,https://onyxcoffeelab.com/products/colombia-nestor-lasso-ombligon-26
+U038,Onyx Coffee Lab,US,Colombia Nestor Lasso Ombligon,10oz,90.0,USD,283.0,10oz,318.02,https://onyxcoffeelab.com/products/colombia-nestor-lasso-ombligon-26
+U038,Onyx Coffee Lab,US,California Condor Ridge Caturra,2oz,44.0,USD,57.0,2oz,771.93,https://onyxcoffeelab.com/products/california-condor-ridge-caturra
+U038,Onyx Coffee Lab,US,California Condor Ridge Caturra,10oz,220.0,USD,283.0,10oz,777.39,https://onyxcoffeelab.com/products/california-condor-ridge-caturra
+U038,Onyx Coffee Lab,US,Peru El Mirante Gesha,2oz,18.0,USD,57.0,2oz,315.79,https://onyxcoffeelab.com/products/peru-el-mirante-gesha
+U038,Onyx Coffee Lab,US,Colombia Jonathan Gasca Pacamara,10oz,100.0,USD,283.0,10oz,353.36,https://onyxcoffeelab.com/products/colombia-jhonathan-gasca-pacamara
+U038,Onyx Coffee Lab,US,California Finca 1890 Gesha,10oz,144.0,USD,283.0,10oz,508.83,https://onyxcoffeelab.com/products/california-frinj-finca-1890-gesha
+U038,Onyx Coffee Lab,US,Panama Finca Deborah Gesha Anaerobic,2oz,30.0,USD,57.0,2oz,526.32,https://onyxcoffeelab.com/products/panama-finca-deborah-gesha-anaerobic
+U038,Onyx Coffee Lab,US,Panama Finca Deborah Gesha Anaerobic,10oz,150.0,USD,283.0,10oz,530.04,https://onyxcoffeelab.com/products/panama-finca-deborah-gesha-anaerobic
+U038,Onyx Coffee Lab,US,Panama Esmeralda Porton Gesha,10oz,150.0,USD,283.0,10oz,530.04,https://onyxcoffeelab.com/products/panama-esmeralda-porton-gesha
+U038,Onyx Coffee Lab,US,Panama Mount Totumas Gesha,10oz,92.0,USD,283.0,10oz,325.09,https://onyxcoffeelab.com/products/panama-mount-totumas-gesha
+U038,Onyx Coffee Lab,US,Uganda Kamogo Station,10oz,100.0,USD,283.0,10oz,353.36,https://onyxcoffeelab.com/products/uganda-kamogo-station
+U038,Onyx Coffee Lab,US,Uganda Kamogo Station,2lbs,500.0,USD,907.0,2lbs,551.27,https://onyxcoffeelab.com/products/uganda-kamogo-station
+U038,Onyx Coffee Lab,US,Colombia Cafe Granja Sudan Rume,10oz,100.0,USD,283.0,10oz,353.36,https://onyxcoffeelab.com/products/colombia-cafe-granja-sudan-rume
+U038,Onyx Coffee Lab,US,Panama Elida Estate Vuelta Gesha,4oz,65.0,USD,113.0,4oz,575.22,https://onyxcoffeelab.com/products/panama-elida-estate-vuelta-gesha
+U038,Onyx Coffee Lab,US,Panama Elida Estate Vuelta Gesha,10oz,150.0,USD,283.0,10oz,530.04,https://onyxcoffeelab.com/products/panama-elida-estate-vuelta-gesha
+U038,Onyx Coffee Lab,US,Panama Elida Estate Vuelta Gesha Natural,4oz,65.0,USD,113.0,4oz,575.22,https://onyxcoffeelab.com/products/panama-elida-estate-vuelta-gesha-natural-25
+U038,Onyx Coffee Lab,US,Panama Elida Estate Vuelta Gesha Natural,10oz,150.0,USD,283.0,10oz,530.04,https://onyxcoffeelab.com/products/panama-elida-estate-vuelta-gesha-natural-25
+U038,Onyx Coffee Lab,US,Colombia Jhoan Vergara Java,2oz,33.0,USD,57.0,2oz,578.95,https://onyxcoffeelab.com/products/colombia-jhoan-vergara-java-25
+U038,Onyx Coffee Lab,US,Colombia Jhoan Vergara Java,10oz,125.0,USD,283.0,10oz,441.7,https://onyxcoffeelab.com/products/colombia-jhoan-vergara-java-25
+U038,Onyx Coffee Lab,US,Colombia Mauricio Shattah Pink Bourbon,2oz,23.0,USD,57.0,2oz,403.51,https://onyxcoffeelab.com/products/colombia-mauricio-shattah-pink-bourbon
+U038,Onyx Coffee Lab,US,Colombia Mauricio Shattah Pink Bourbon,10oz,95.0,USD,283.0,10oz,335.69,https://onyxcoffeelab.com/products/colombia-mauricio-shattah-pink-bourbon
+U038,Onyx Coffee Lab,US,Ethiopia Gesha Village Natural,4oz,54.0,USD,113.0,4oz,477.88,https://onyxcoffeelab.com/products/ethiopia-gesha-village-natural
+U038,Onyx Coffee Lab,US,Ethiopia Gesha Village Natural,10oz,114.0,USD,283.0,10oz,402.83,https://onyxcoffeelab.com/products/ethiopia-gesha-village-natural
+U038,Onyx Coffee Lab,US,Panama El Burro Gesha,4oz,65.0,USD,113.0,4oz,575.22,https://onyxcoffeelab.com/products/panama-el-burro-gesha-25
+U038,Onyx Coffee Lab,US,Panama El Burro Gesha,10oz,125.0,USD,283.0,10oz,441.7,https://onyxcoffeelab.com/products/panama-el-burro-gesha-25
+U038,Onyx Coffee Lab,US,Panama Janson Family Gesha Natural,4oz,50.0,USD,113.0,4oz,442.48,https://onyxcoffeelab.com/products/panama-janson-family-gesha-natural-25
+U038,Onyx Coffee Lab,US,Panama Janson Family Gesha Natural,10oz,100.0,USD,283.0,10oz,353.36,https://onyxcoffeelab.com/products/panama-janson-family-gesha-natural-25
+U038,Onyx Coffee Lab,US,Panama Morgan Estate Gesha Symbiosis,10oz,150.0,USD,283.0,10oz,530.04,https://onyxcoffeelab.com/products/panama-morgan-estate-anaerobic
+U038,Onyx Coffee Lab,US,Panama Morgan Estate Gesha Symbiosis,4oz,85.0,USD,113.0,4oz,752.21,https://onyxcoffeelab.com/products/panama-morgan-estate-anaerobic
+U038,Onyx Coffee Lab,US,Panama El Burro Gesha Anaerobic,4oz,65.0,USD,113.0,4oz,575.22,https://onyxcoffeelab.com/products/panama-el-burro-gesha-anaerobic
+U038,Onyx Coffee Lab,US,Panama El Burro Gesha Anaerobic,10oz,125.0,USD,283.0,10oz,441.7,https://onyxcoffeelab.com/products/panama-el-burro-gesha-anaerobic
+U038,Onyx Coffee Lab,US,Panama Esmeralda Noria Gesha Natural,4oz,85.0,USD,113.0,4oz,752.21,https://onyxcoffeelab.com/products/panama-esmeralda-noria-natural
+U038,Onyx Coffee Lab,US,Panama Esmeralda Noria Gesha Natural,10oz,150.0,USD,283.0,10oz,530.04,https://onyxcoffeelab.com/products/panama-esmeralda-noria-natural
+U038,Onyx Coffee Lab,US,Panama Finca Deborah Gesha Natural,4oz,85.0,USD,113.0,4oz,752.21,https://onyxcoffeelab.com/products/panama-finca-deborah-gesha-natural
+U038,Onyx Coffee Lab,US,Panama Finca Deborah Gesha Natural,10oz,150.0,USD,283.0,10oz,530.04,https://onyxcoffeelab.com/products/panama-finca-deborah-gesha-natural
+U038,Onyx Coffee Lab,US,Ecuador La Soledad Gesha,4oz,50.0,USD,113.0,4oz,442.48,https://onyxcoffeelab.com/products/ecuador-la-soledad-gesha
+U038,Onyx Coffee Lab,US,Ecuador La Soledad Gesha,10oz,100.0,USD,283.0,10oz,353.36,https://onyxcoffeelab.com/products/ecuador-la-soledad-gesha
+U038,Onyx Coffee Lab,US,Colombia Inmaculada Eugenioides,4oz,80.0,USD,113.0,4oz,707.96,https://onyxcoffeelab.com/products/colombia-inmaculada-eugenioides-2
+U038,Onyx Coffee Lab,US,Colombia Inmaculada Eugenioides,10oz,150.0,USD,283.0,10oz,530.04,https://onyxcoffeelab.com/products/colombia-inmaculada-eugenioides-2
+U043,Prodigal,US,Las Virginias — 2026 Cup of Excellence Honduras #4,100 grams,50.0,USD,100.0,100 grams,500.0,https://getprodigal.com/products/las-virginias-2026-cup-of-excellence-honduras-4
+U044,Proud Mary,US,LIMITED | PROJECT III | PANAMA | RATIBOR HARTMANN,240gms (3x80gms),117.95,USD,240.0,240gms,491.46,https://proudmarycoffee.com/products/limited-project-iii-panama-ratibor-hartmann
+U044,Proud Mary,US,LIMITED | PANAMA | Lost Origin x Finca La Estrella | Pacamara | Depulped,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-panama-lost-origin-x-finca-la-estrella-pacamara-depulped-2026
+U044,Proud Mary,US,LIMITED | PANAMA | Mi Finquita - Chibor | Geisha | Washed | 2026,100gms,52.95,USD,100.0,100gms,529.5,https://proudmarycoffee.com/products/limited-panama-mi-finquita-chibor-geisha-washed-2026
+U044,Proud Mary,US,LIMITED | PANAMA | Altieri Coffee - Dilgo | Geisha | Natural | 2026,100gms,50.95,USD,100.0,100gms,509.5,https://proudmarycoffee.com/products/limited-panama-altieri-coffee-dilgo-geisha-natural-2026
+U044,Proud Mary,US,LIMITED | PANAMA | Bambito Estate | Geisha | Washed,100gms,57.95,USD,100.0,100gms,579.5,https://proudmarycoffee.com/products/limited-panama-bambito-estate-geisha-washed-2026
+U044,Proud Mary,US,LIMITED | GEISHA SALAD | PANAMA & HONDURAS | GEISHA BLEND,120gms,37.95,USD,120.0,120gms,316.25,https://proudmarycoffee.com/products/limited-geisha-salad-panama-honduras-geisha-blend
+U044,Proud Mary,US,LIMITED | GUATEMALA | Rosma | Geisha | Washed,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-guatemala-rosma-geisha-washed-2026
+U044,Proud Mary,US,LIMITED | GUATEMALA | Santa Felisa | Geisha | Dbl Soak Washed | 2026,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-guatemala-santa-felisa-geisha-dbl-soak-washed-2026
+U044,Proud Mary,US,LIMITED | NICARAGUA | Los Alpes | Geisha | Natural | 2026,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-nicaragua-los-alpes-geisha-natural-2026
+U044,Proud Mary,US,LIMITED | NICARAGUA | Los Alpes | Geisha | Washed | 2026,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-nicaragua-los-alpes-geisha-washed-2026
+U044,Proud Mary,US,LIMITED | EL SALVADOR | La Siberia | Java | Natural,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-el-salvador-la-siberia-java-natural-2026
+U044,Proud Mary,US,LIMITED | EL SALVADOR | Los Bellotos | Bernardina | Anaerobic Honey Sunset,100gms,39.95,USD,100.0,100gms,399.5,https://proudmarycoffee.com/products/limited-el-salvador-los-bellotos-bernardina-anaerobic-honey-sunset-2026
+U044,Proud Mary,US,LIMITED | BRAZIL | Santuario Sul | Pacamara | Anaerobic Natural,100gms,36.95,USD,100.0,100gms,369.5,https://proudmarycoffee.com/products/limited-brazil-santuario-sul-pacamara-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Hacienda La Esmeralda - Jaramillo| Geisha | Natural,100gms,84.95,USD,100.0,100gms,849.5,https://proudmarycoffee.com/products/limited-panama-hacienda-la-esmeralda-jaramillo-geisha-natural-cafe
+U044,Proud Mary,US,LIMITED | MEXICO | Santa Cruz | Moka Cuatro | Natural,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-mexico-santa-cruz-moka-cuatro-natural
+U044,Proud Mary,US,LIMITED | MEXICO | Santa Cruz | Geisha | Honey,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-mexico-santa-cruz-geisha-honey
+U044,Proud Mary,US,LIMITED | MEXICO | Santa Cruz | Geisha | Washed,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-mexico-santa-cruz-geisha-washed
+U044,Proud Mary,US,LIMITED | HONDURAS | La Salvaje | 1st Place Cup of Excellence | Geisha | Washed,100gms,75.95,USD,100.0,100gms,759.5,https://proudmarycoffee.com/products/limited-honduras-la-salvaje-1st-place-cup-of-excellence-geisha-washed
+U044,Proud Mary,US,LIMITED | HONDURAS | Benjamin Paz | Geisha | DRD Natural,100gms,41.95,USD,100.0,100gms,419.5,https://proudmarycoffee.com/products/limited-honduras-benjamin-paz-geisha-drd-natural
+U044,Proud Mary,US,LIMITED | HONDURAS | Benjamin Paz | Geisha | Anaerobic Washed,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-honduras-benjamin-paz-geisha-anaerobic-washed
+U044,Proud Mary,US,LIMITED | HONDURAS | Ovidio Gomez | Geisha | Honey,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-honduras-ovidio-gomez-geisha-honey
+U044,Proud Mary,US,LIMITED | PANAMA | Lost Origin x Finca La Estrella | Pacamara | Natural,100gms,43.95,USD,100.0,100gms,439.5,https://proudmarycoffee.com/products/limited-panama-lost-origin-x-finca-la-estrella-pacamara-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Los Lajones - Bambu | Geisha | Natural,100gms,66.95,USD,100.0,100gms,669.5,https://proudmarycoffee.com/products/limited-panama-los-lajones-bambu-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Altieri Coffee | Geisha | Washed,100gms,50.95,USD,100.0,100gms,509.5,https://proudmarycoffee.com/products/limited-panama-altieri-coffee-geisha-washed
+U044,Proud Mary,US,LIMITED | PANAMA | Mama Cata | Pacamara | ASD Natural,100gms,36.95,USD,100.0,100gms,369.5,https://proudmarycoffee.com/products/limited-panama-mama-cata-pacamara-asd-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Mama Cata | Geisha | Natural,100gms,75.95,USD,100.0,100gms,759.5,https://proudmarycoffee.com/products/limited-panama-mama-cata-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Finca Auromar | Geisha | Washed,100gms,47.95,USD,100.0,100gms,479.5,https://proudmarycoffee.com/products/limited-panama-finca-auromar-geisha-washed-1
+U044,Proud Mary,US,LIMITED | PANAMA | Bambito Estate | Geisha | Washed,100gms,65.95,USD,100.0,100gms,659.5,https://proudmarycoffee.com/products/limited-panama-bambito-estate-geisha-washed-3
+U044,Proud Mary,US,LIMITED | PANAMA | Finca Momoto - Camino | Geisha | Natural,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-panama-finca-momoto-camino-geisha-natural-1
+U044,Proud Mary,US,LIMITED | PANAMA | Finca Hartmann | Geisha | Washed,100gms,39.95,USD,100.0,100gms,399.5,https://proudmarycoffee.com/products/limited-panama-finca-hartmann-geisha-washed-2
+U044,Proud Mary,US,LIMITED | PANAMA | Elida Estate - Falda | Geisha | Natural,100gms,56.95,USD,100.0,100gms,569.5,https://proudmarycoffee.com/products/limited-panama-elida-estate-falda-geisha-natural
+U044,Proud Mary,US,LIMITED | GUATEMALA | La Bolsa | Pacamara | Natural,100gms,36.95,USD,100.0,100gms,369.5,https://proudmarycoffee.com/products/limited-guatemala-la-bolsa-pacamara-natural-1
+U044,Proud Mary,US,LIMITED | EL SALVADOR | El Angel | Pacamara | Natural,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-el-salvador-el-angel-pacamara-natural
+U044,Proud Mary,US,LIMITED | EL SALVADOR | El Angel | SL28 | Natural,100gms,36.95,USD,100.0,100gms,369.5,https://proudmarycoffee.com/products/limited-el-salvador-el-angel-sl28-natural
+U044,Proud Mary,US,LIMITED | EL SALVADOR | Los Bellotos | Bernardina | Anaerobic Honey Sunset,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-el-salvador-los-bellotos-bernardina-anaerobic-honey-sunset-3
+U044,Proud Mary,US,LIMITED | BRAZIL | Fazenda Rio Verde | 3rd Place Cup of Excellence | Geisha | Natural,100gms,33.95,USD,100.0,100gms,339.5,https://proudmarycoffee.com/products/limited-brazil-fazenda-rio-verde-3rd-place-cup-of-excellence-geisha-natural
+U044,Proud Mary,US,LIMITED | BRAZIL | Fazenda Rainha | 2nd Place Cup of Excellence | Geisha | Natural,100gms,35.95,USD,100.0,100gms,359.5,https://proudmarycoffee.com/products/limited-brazil-fazenda-rainha-2nd-place-cup-of-excellence-geisha-natural
+U044,Proud Mary,US,PREWORKOUT | R.A.D.® x PMC Collaborative Blend,100g / Whole Bean,31.95,USD,100.0,100g,319.5,https://proudmarycoffee.com/products/preworkout-r-a-d-x-pmc-collaborative-blend
+U044,Proud Mary,US,LIMITED | BRAZIL | Sitio da Pedra | Cocarive Auction #1 | Arara | Natural,100gms,31.95,USD,100.0,100gms,319.5,https://proudmarycoffee.com/products/limited-brazil-sitio-da-pedra-cocarive-auction-1-arara-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Finca Momoto | Maragogipe | Natural,100gms,31.95,USD,100.0,100gms,319.5,https://proudmarycoffee.com/products/limited-panama-finca-momoto-maragogipe-natural
+U044,Proud Mary,US,LIMITED | ECUADOR | Finca Soledad | Typica Mejorado | Washed,100gms,31.95,USD,100.0,100gms,319.5,https://proudmarycoffee.com/products/limited-ecuador-finca-soledad-typica-washed
+U044,Proud Mary,US,LIMITED | BRAZIL | Serra Das Tres Barras | 6th Place Cup of Excellence | Catucai | Natural,100gms,31.95,USD,100.0,100gms,319.5,https://proudmarycoffee.com/products/limited-brazil-serra-das-tres-barras-6th-place-cup-of-excellence-catucai-natural
+U044,Proud Mary,US,LIMITED | BRAZIL | Sitio Santa Luzia | 1st Place Cup of Excellence | Yellow Catucai | Natural,100gms,48.95,USD,100.0,100gms,489.5,https://proudmarycoffee.com/products/limited-brazil-sitio-santa-luzia-1st-place-cup-of-excellence-yellow-catucai-natural
+U044,Proud Mary,US,LIMITED | COLOMBIA | Jardines del Eden | Papayo | Washed,100gms,31.95,USD,100.0,100gms,319.5,https://proudmarycoffee.com/products/limited-colombia-jardines-del-eden-papayo-washed
+U044,Proud Mary,US,LIMITED | HONDURAS | Benjamin Paz | COE #1 | Geisha | Washed,56g (2oz),47.95,USD,56.0,56g,856.25,https://proudmarycoffee.com/products/limited-honduras-benjamin-paz-la-salsa-1st-place-cup-of-excellence-geisha-washed
+U044,Proud Mary,US,LIMITED | GUATEMALA | Ponderosa | 4th Place Cup Of Excellence | Pacamara | Natural,100gms,31.95,USD,100.0,100gms,319.5,https://proudmarycoffee.com/products/limited-guatemala-ponderosa-4th-place-cup-of-excellence-pacamara-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Hacienda La Esmeralda | Nano Lot | Valle 2NC | Geisha | Natural,100gms,131.95,USD,100.0,100gms,1319.5,https://proudmarycoffee.com/products/limited-panama-hacienda-la-esmeralda-nana-lot-valle-2nc-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Lost Origin - Don Benjie | Geisha | Depulped,100gms,52.95,USD,100.0,100gms,529.5,https://proudmarycoffee.com/products/limited-panama-lost-origin-don-benjie-geisha-depulped
+U044,Proud Mary,US,LIMITED | PANAMA | Longboard - Misty Mountain | Geisha | Natural,100gms,178.95,USD,100.0,100gms,1789.5,https://proudmarycoffee.com/products/limited-panama-longboard-misty-mountain-geisha-natural-1
+U044,Proud Mary,US,LIMITED | PANAMA | Longboard - Windy Ridge | Typica | Natural,100gms,84.95,USD,100.0,100gms,849.5,https://proudmarycoffee.com/products/limited-panama-longboard-windy-ridge-typica-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Janson Farms - Los Alpes #608 | Geisha | Natural,100gms,47.95,USD,100.0,100gms,479.5,https://proudmarycoffee.com/products/limited-panama-janson-farms-los-alpes-608-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Janson Farms - Los Alpes #597 | Geisha | Natural,100gms,75.95,USD,100.0,100gms,759.5,https://proudmarycoffee.com/products/limited-panama-janson-farms-los-alpes-597-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Mi Finquita | Geisha | Washed,100gms,58.95,USD,100.0,100gms,589.5,https://proudmarycoffee.com/products/limited-panama-mi-finquita-geisha-washed
+U044,Proud Mary,US,LIMITED | PANAMA | Finca Auromar | Geisha | Washed,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-panama-finca-auromar-geisha-washed
+U044,Proud Mary,US,LIMITED | PANAMA | Altieri Estate - Chombi | Geisha | Washed,100gms,54.95,USD,100.0,100gms,549.5,https://proudmarycoffee.com/products/limited-panama-altieri-estate-chombi-geisha-washed
+U044,Proud Mary,US,LIMITED | PANAMA | Hacienda La Esmeralda - El Velo | Geisha | Natural,100gms,76.95,USD,100.0,100gms,769.5,https://proudmarycoffee.com/products/limited-panama-hacienda-la-esmeralda-el-velo-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Mama Cata | Mokkita | Natural,100gms,80.95,USD,100.0,100gms,809.5,https://proudmarycoffee.com/products/limited-panama-mama-cata-mokkita-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Mama Cata - Toña | Geisha | AE Natural,100gms,75.95,USD,100.0,100gms,759.5,https://proudmarycoffee.com/products/limited-panama-mama-cata-tona-geisha-ae-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Mama Cata | Pacamara | Natural,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-panama-mama-cata-pacamara-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Elida Estate - Torre | Geisha | ASD DRD Natural,100gms,63.95,USD,100.0,100gms,639.5,https://proudmarycoffee.com/products/limited-panama-elida-estate-torre-geisha-asd-drd-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Los Lajones | Geisha | Washed,100gms,63.95,USD,100.0,100gms,639.5,https://proudmarycoffee.com/products/limited-panama-los-lajones-geisha-washed
+U044,Proud Mary,US,LIMITED | GUATEMALA | La Bolsa | Pacamara | Natural,100gms,31.95,USD,100.0,100gms,319.5,https://proudmarycoffee.com/products/limited-guatemala-la-bolsa-pacamara-natural
+U044,Proud Mary,US,LIMITED | HONDURAS | Benjamin Paz - La Salsa | Geisha | Anaerobic Washed,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-honduras-benjamin-paz-la-salsa-geisha-anaerobic-washed
+U044,Proud Mary,US,LIMITED | MEXICO | Bruju Finca | Geisha | Lactic Black Honey,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-mexico-bruju-finca-geisha-lactic-honey
+U044,Proud Mary,US,LIMITED | NICARAGUA | Los Alpes | Geisha | Washed,100gms,31.95,USD,100.0,100gms,319.5,https://proudmarycoffee.com/products/limited-nicaragua-los-alpes-geisha-washed
+U044,Proud Mary,US,LIMITED | NICARAGUA | Los Alpes | Geisha | Natural,100gms,31.95,USD,100.0,100gms,319.5,https://proudmarycoffee.com/products/limited-nicaragua-los-alpes-geisha-natural
+U044,Proud Mary,US,LIMITED | EL SALVADOR | Los Bellotos | Bernardina | Anaerobic Honey Sunset,100gms,33.95,USD,100.0,100gms,339.5,https://proudmarycoffee.com/products/limited-el-salvador-los-bellotos-bernardina-anaerobic-honey-sunset-2
+U044,Proud Mary,US,LIMITED | ECUADOR | Finca Eliza | 10th Place Cup of Excellence | Geisha | Anaerobic Washed,100gms,33.95,USD,100.0,100gms,339.5,https://proudmarycoffee.com/products/limited-ecuador-finca-eliza-10th-place-cup-of-excellence-geisha-anaerobic-washed
+U044,Proud Mary,US,LIMITED | BRAZIL | Sitio Santa Luzia | 3rd Place Cup of Excellence | Catucai | Natural,100gms,35.95,USD,100.0,100gms,359.5,https://proudmarycoffee.com/products/limited-brazil-sitio-santa-luzia-3rd-place-cup-of-excellence-catucai-natural
+U044,Proud Mary,US,LIMITED | BRAZIL | Santuario Sul | 6th Place Cup of Excellence | Geisha | Natural,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-brazil-santuario-sul-6th-place-cup-of-excellence-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Finca Sophia | La Roca | Best of Panama #2 | Geisha | Natural,100gms,310.95,USD,100.0,100gms,3109.5,https://proudmarycoffee.com/products/limited-panama-finca-sophia-la-roca-best-of-panama-2-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Finca Guarumo | Geisha | Mandarin Fermentation Washed,100gms,77.95,USD,100.0,100gms,779.5,https://proudmarycoffee.com/products/limited-panama-finca-guarumo-geisha-mandarin-fermentation-washed
+U044,Proud Mary,US,LIMITED | PANAMA | Hacienda La Esmeralda | Jaramillo | Geisha | Natural,100gms,77.95,USD,100.0,100gms,779.5,https://proudmarycoffee.com/products/limited-panama-hacienda-la-esmeralda-jaramillo-geisha-natural-1
+U044,Proud Mary,US,LIMITED | PANAMA | Mi Finquita | Geisha | Natural,100gms,64.95,USD,100.0,100gms,649.5,https://proudmarycoffee.com/products/limited-panama-mi-finquita-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Mi Finquita | Geisha | Honey Fermentation Natural,100gms,77.95,USD,100.0,100gms,779.5,https://proudmarycoffee.com/products/limited-panama-mi-finquita-geisha-honey-fermentation-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Mi Finquita | Geisha | Natural | Secret of the Night,100gms,77.95,USD,100.0,100gms,779.5,https://proudmarycoffee.com/products/limited-panama-mi-finquita-geisha-natural-secret-of-the-night
+U044,Proud Mary,US,LIMITED | PANAMA | Don Benjie Estate | Maragogipe | Philly Sour Natural,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-panama-don-benjie-estate-maragogipe-philly-sour-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Don Benjie Estate | Geisha | SD Natural,100gms,55.95,USD,100.0,100gms,559.5,https://proudmarycoffee.com/products/limited-panama-don-benjie-estate-geisha-sd-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Hacienda La Esmeralda | Cañas Verdes | Geisha | Washed,100gms,64.95,USD,100.0,100gms,649.5,https://proudmarycoffee.com/products/limited-panama-hacienda-la-esmeralda-canas-verde-geisha-washed
+U044,Proud Mary,US,LIMITED | PANAMA | Bambito Estate | Geisha | Washed,100gms,58.95,USD,100.0,100gms,589.5,https://proudmarycoffee.com/products/limited-panama-bambito-estate-geisha-washed-1
+U044,Proud Mary,US,LIMITED | PANAMA | Janson Farms | Las Lagunas #162 | Geisha | Natural,100gms,38.95,USD,100.0,100gms,389.5,https://proudmarycoffee.com/products/limited-panama-janson-farms-las-lagunas-162-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Mama Cata | Geisha | ASD Natural,100gms,43.95,USD,100.0,100gms,439.5,https://proudmarycoffee.com/products/limited-panama-mama-cata-geisha-asd-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Mama Cata | Toña | Geisha | ASD Natural,100gms,43.95,USD,100.0,100gms,439.5,https://proudmarycoffee.com/products/limited-panama-mama-cata-tona-geisha-asd-natural
+U044,Proud Mary,US,LIMITED | HONDURAS | Pino de Oro | Cup of Excellence #1 | Pacamara | Natural,100gms,48.95,USD,100.0,100gms,489.5,https://proudmarycoffee.com/products/limited-honduras-pino-de-oro-cup-of-excellence-1-pacamara-natural
+U044,Proud Mary,US,LIMITED | MEXICO | Finca Las Nieves | Cup of Excellence #1 | Geisha | Natural,100gms,48.95,USD,100.0,100gms,489.5,https://proudmarycoffee.com/products/limited-mexico-finca-las-nieves-cup-of-excellence-1-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Janson Farms | Los Alpes #176 | Geisha | Washed,100gms,40.95,USD,100.0,100gms,409.5,https://proudmarycoffee.com/products/limited-panama-janson-farms-los-alpes-176-geisha-washed
+U044,Proud Mary,US,LIMITED | PANAMA | Janson Farms | Los Alpes #59 | Geisha | Washed,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-panama-janson-farms-los-alpes-59-geisha-washed
+U044,Proud Mary,US,LIMITED | PANAMA | Longboard | Misty Mountain | Geisha | Natural,100gms,131.95,USD,100.0,100gms,1319.5,https://proudmarycoffee.com/products/limited-panama-longboard-misty-mountain-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Mama Cata | Toña | Geisha | Natural,100gms,43.95,USD,100.0,100gms,439.5,https://proudmarycoffee.com/products/limited-panama-mama-cata-tona-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Janson Farms | Geisha | Washed,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-panama-janson-farms-geisha-washed
+U044,Proud Mary,US,LIMITED | COLOMBIA | La Pelota | COE#6 | Pink Bourbon | Anaerobic Washed,100gms,31.95,USD,100.0,100gms,319.5,https://proudmarycoffee.com/products/limited-colombia-la-pelota-coe-6-pink-bourbon-anaerobic-washed
+U044,Proud Mary,US,LIMITED | COLOMBIA | La Foresta | Geisha | Anaerobic Washed,100gms,31.95,USD,100.0,100gms,319.5,https://proudmarycoffee.com/products/limited-colombia-la-foresta-geisha-anaerobic-washed
+U044,Proud Mary,US,LIMITED | INDONESIA | Ibun Ita | COE#2 | Sigararutang | Natural,100gms,48.95,USD,100.0,100gms,489.5,https://proudmarycoffee.com/products/limited-indonesia-ibun-ita-coe-2-sigararutang-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Hacienda La Esmeralda | Jaramillo | Geisha | Natural,100gms,41.95,USD,100.0,100gms,419.5,https://proudmarycoffee.com/products/limited-panama-hacienda-la-esmeralda-jaramillo-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Guarumo Coffee Farm | Black Jaguar | Best of Panama #1 | Geisha | Natural,100gms,536.95,USD,100.0,100gms,5369.5,https://proudmarycoffee.com/products/limited-panama-guarumo-coffee-farm-black-jaguar-best-of-panama-1-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Hacienda Esmeralda | Jaramillo | Geisha | Washed,100gms,48.95,USD,100.0,100gms,489.5,https://proudmarycoffee.com/products/limited-panama-hacienda-esmeralda-noria-geisha-washed
+U044,Proud Mary,US,LIMITED | PANAMA | Finca Momoto | Geisha | Natural,100gms,36.95,USD,100.0,100gms,369.5,https://proudmarycoffee.com/products/limited-panama-finca-momoto-geisha-natural-1
+U044,Proud Mary,US,LIMITED | PANAMA | Finca Hartmann | Geisha | Washed,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-panama-finca-hartmann-geisha-washed-1
+U044,Proud Mary,US,LIMITED | PANAMA | Finca Hartmann | Lot 117 | Geisha | Natural,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-panama-finca-hartmann-geisha-natural-117
+U044,Proud Mary,US,LIMITED | PANAMA | Finca Auromar - Catalina | Geisha | Natural,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-panama-finca-auromar-catalina-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Finca Auromar - Ironman | Geisha | Washed,100gms,35.95,USD,100.0,100gms,359.5,https://proudmarycoffee.com/products/limited-panama-finca-auromar-ironman-geisha-washed
+U044,Proud Mary,US,LIMITED | PANAMA | Emporio Estate | Geisha | ASD Natural,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-panama-emporio-estate-geisha-asd-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Elida Estate | Plano | Geisha | Natural,100gms,34.95,USD,100.0,100gms,349.5,https://proudmarycoffee.com/products/limited-panama-elida-estate-geisha-natural
+U044,Proud Mary,US,LIMITED | HONDURAS | Nahun Fernandez | El Ocotillo | Geisha | Washed,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-honduras-nahun-fernandez-ocotillo-geisha-washed
+U044,Proud Mary,US,LIMITED | HONDURAS | Benjamin Paz | La Salsa | Geisha | Washed,100gms,30.95,USD,100.0,100gms,309.5,https://proudmarycoffee.com/products/limited-honduras-benjamin-paz-la-salsa-geisha-washed
+U044,Proud Mary,US,LIMITED | HONDURAS | Benjamin Paz | La Salsa | Geisha | Natural,100gms,30.95,USD,100.0,100gms,309.5,https://proudmarycoffee.com/products/limited-honduras-benjamin-paz-la-salsa-geisha-natural
+U044,Proud Mary,US,LIMITED | HONDURAS | Benjamin Paz | La Salsa | Geisha | Triple Anaerobic Washed,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-honduras-benjamin-paz-la-salsa-geisha-triple-anaerobic-washed
+U044,Proud Mary,US,LIMITED | HONDURAS | Benjamin Paz | La Salsa | Geisha | Honey,100gms,30.95,USD,100.0,100gms,309.5,https://proudmarycoffee.com/products/limited-honduras-benjamin-paz-la-salsa-geisha-honey
+U044,Proud Mary,US,LIMITED | EL SALVADOR | Los Bellotos | Bernardina | Anaerobic Honey Sunset,100gms,31.95,USD,100.0,100gms,319.5,https://proudmarycoffee.com/products/limited-el-salvador-los-bellotos-bernardina-anaerobic-honey-sunset-1
+U044,Proud Mary,US,LIMITED | PANAMA | Altieri Coffee | Chombi | Geisha | ASD Natural,100gms,43.95,USD,100.0,100gms,439.5,https://proudmarycoffee.com/products/limited-panama-altieri-coffee-chombi-geisha-asd-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Elida Estate | Loma Centro | Geisha | Washed,100gms,34.95,USD,100.0,100gms,349.5,https://proudmarycoffee.com/products/limited-panama-elida-estate-geisha-washed
+U044,Proud Mary,US,LIMITED | INDONESIA | Ijen Lestari | COE#4 | USDA | Natural,100gms,34.95,USD,100.0,100gms,349.5,https://proudmarycoffee.com/products/limited-indonesia-ijen-lestari-coe-4-usda-natural
+U044,Proud Mary,US,LIMITED | HONDURAS | Nahun Fernandez | Geisha | Washed,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-honduras-nahun-fernandez-geisha-washed
+U044,Proud Mary,US,LIMITED | PANAMA | Hacienda Esmeralda | Cañas Verdes | Geisha | Natural,100gms,58.95,USD,100.0,100gms,589.5,https://proudmarycoffee.com/products/limited-panama-hacienda-esmeralda-nido-geisha-natural
+U044,Proud Mary,US,LIMITED | PANAMA | Auromar | Geisha | Natural,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-panama-auromar-geisha-natural
+U044,Proud Mary,US,SPECIAL RELEASE | ETHIOPIA | Tade GG COE #3 | Typica | Natural,100gms,69.95,USD,100.0,100gms,699.5,https://proudmarycoffee.com/products/limited-ethiopia-tade-gg-coe-3a-typica-natural
+U044,Proud Mary,US,LIMITED | EL SALVADOR | LOS BELLOTOS | BERNARDINA | ANAEROBIC HONEY SUNSET,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-el-salvador-los-bellotos-bernardina-anaerobic-honey-sunset
+U044,Proud Mary,US,LIMITED | COLOMBIA | Guayacanes - El Tejar | COE#4 | Geisha | Washed,100gms,37.95,USD,100.0,100gms,379.5,https://proudmarycoffee.com/products/limited-colombia-guayacanes-el-tejar-geisha-washed
+U044,Proud Mary,US,PANAMA | BAMBITO ESTATE | GEISHA | WASHED | FILTER | 100G,100gms,38.95,USD,100.0,100gms,389.5,https://proudmarycoffee.com/products/limited-panama-bambito-estate-geisha-washed
+U044,Proud Mary,US,LIMITED | COLOMBIA | La Cereza | Wush Wush | Champagne Natural,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-colombia-la-cereza-wush-wush-champagne-natural
+U044,Proud Mary,US,LIMITED | COLOMBIA | Los Tres Mosqueteros COE#1B | Chiroso | Washed,100gms,51.95,USD,100.0,100gms,519.5,https://proudmarycoffee.com/products/limited-colombia-los-tres-mosqueteros-coe-1b-chiroso-washed
+U044,Proud Mary,US,LIMITED | COLOMBIA | La Nature | Wush Wush | Dynamic Washed,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-colombia-la-nature-wush-wush-dynamic-washed
+U044,Proud Mary,US,LIMITED | COLOMBIA | La Foresta | Wush Wush | Dynamic Natural,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-colombia-la-foresta-wush-wush-dynamic-natural
+U044,Proud Mary,US,LIMITED | COLOMBIA | El Zafiro | Wush Wush | Anaerobic Natural,100gms,32.95,USD,100.0,100gms,329.5,https://proudmarycoffee.com/products/limited-colombia-el-zafiro-wush-wush-anaerobic-natural
+U044,Proud Mary,US,PANAMA Green-Tip Geisha | Elida Estate | Washed | 100gm LIMITED EDITION,Default Title,32.95,USD,100.0,100gm,329.5,https://proudmarycoffee.com/products/panama-green-tip-elida-estate-geisha-natural-100gm-limited-edition
+U044,Proud Mary,US,PANAMA Luito | Geisha | Natural | 100gm LIMITED EDITION,Default Title,30.95,USD,100.0,100gm,309.5,https://proudmarycoffee.com/products/panama-luito-geisha-natural-100gm-limited-edition
+U044,Proud Mary,US,LIMITED | PANAMA | Lamastus Family Estates Elida | Green Tip Geisha | ASD Natural | 100gm tin,Default Title,32.95,USD,100.0,100gm,329.5,https://proudmarycoffee.com/products/limited-panama-lamastus-family-estates-elida-green-tip-geisha-asd-natural-100gm-tin
+U044,Proud Mary,US,LIMITED | PANAMA | Elida Estate | Green Tip Geisha | Washed | 100gm tin,Default Title,32.95,USD,100.0,100gm,329.5,https://proudmarycoffee.com/products/limited-panama-elida-estate-green-tip-geisha-washed-100gm-tin
+U048,Sey,US,2026 Carlos Solórzano; La Margarita  - Peru,125g,51.95,USD,125.0,125g,415.6,https://www.seycoffee.com/products/2026-carlos-solorzano-la-margarita-peru
+U048,Sey,US,2026 Stephan Muller x Lost Origin; Dobe Mara - Panama,125g,47.95,USD,125.0,125g,383.6,https://www.seycoffee.com/products/2026-stephan-muller-x-lost-origin-dobe-mara-panama
+U048,Sey,US,"2026 Juan Pablo Luque; Whua Whua Yoc, Competition Lot - Peru",125g,51.95,USD,125.0,125g,415.6,https://www.seycoffee.com/products/2026-juan-pablo-luque-whua-whua-yoc-competition-lot-peru
+U048,Sey,US,"2026 Pepe Jijon; Finca Soledad, TyOxy - Ecuador",125g,65.95,USD,125.0,125g,527.6,https://www.seycoffee.com/products/2026-pepe-jijon-finca-soledad-tyoxy-ecuador
+U048,Sey,US,"2026 Pepe & Family; Finca Soledad Sidra Wave Natural, New Season - Ecuador",125g,37.95,USD,125.0,125g,303.6,https://www.seycoffee.com/products/2026-pepe-family-finca-soledad-sidra-wave-natural-new-season-ecuador
+U048,Sey,US,2026 Morgan Family x Lost Origin; Gales - Panama,125g,94.95,USD,125.0,125g,759.6,https://www.seycoffee.com/products/2026-morgan-family-x-lost-origin-gales-panama
+U048,Sey,US,"2026 Jose Jijon; Finca Soledad Zero, New Season - Ecuador",125g,47.95,USD,125.0,125g,383.6,https://www.seycoffee.com/products/2026-jose-jijon-finca-soledad-zero-new-season-ecuador
+U048,Sey,US,2026 Digna Nuñez x Lost Origin - Panama,125g,84.95,USD,125.0,125g,679.6,https://www.seycoffee.com/products/2026-digna-nunez-x-lost-origin-panama
+U048,Sey,US,"2026 Mbature Family; Kamavindi Estate, Gesha - Kenya",250g,87.95,USD,250.0,250g,351.8,https://www.seycoffee.com/products/2026-mbature-family-kamavindi-estate-gesha-kenya
+U048,Sey,US,"2026 Pepe & Family; Finca Soledad, Sidra - Ecuador",125g,37.95,USD,125.0,125g,303.6,https://www.seycoffee.com/products/2026-pepe-family-finca-soledad-sidra-ecuador
+U048,Sey,US,"2026 Pepe & Family; Finca Soledad, Mejorado - Ecuador",125g,37.95,USD,125.0,125g,303.6,https://www.seycoffee.com/products/2026-pepe-family-finca-soledad-mejorado-ecuador
+U048,Sey,US,2026 Gerald Njagi; Kambarare Special Preparation - Kenya,125g,37.95,USD,125.0,125g,303.6,https://www.seycoffee.com/products/2026-gerald-njagi-kambarare-special-preparation-kenya
+U048,Sey,US,2025 Crispilliano Contreras x Lost Origin - Panama,125g,84.95,USD,125.0,125g,679.6,https://www.seycoffee.com/products/2025-crispilliano-contreras-x-lost-origin-panama
+U048,Sey,US,2025 Finca Sophia; Lots FS9025 & FS9325 - Panama,50g,75.95,USD,50.0,50g,1519.0,https://www.seycoffee.com/products/2025-finca-sophia-lots-fs9025-fs9325-panama
+U048,Sey,US,2025 Finca Sophia; Lots FS9025 & FS9325 - Panama,125g,150.95,USD,125.0,125g,1207.6,https://www.seycoffee.com/products/2025-finca-sophia-lots-fs9025-fs9325-panama
+U048,Sey,US,"2025 José Gallardo; Nuguo, Lot #850NWS - Panama",125g,235.95,USD,125.0,125g,1887.6,https://www.seycoffee.com/products/2025-jose-gallardo-nuguo-lot-850nws-panama
+U048,Sey,US,2025 Digna Nuñez x Lost Origin - Panama,125g,47.95,USD,125.0,125g,383.6,https://www.seycoffee.com/products/2025-digna-nunez-x-lost-origin-panama
+U048,Sey,US,2025 Estela Pitti; Los Cenizos - Panama,125g,94.95,USD,125.0,125g,759.6,https://www.seycoffee.com/products/2025-estela-pitti-los-cenizos-panama
+U048,Sey,US,"2025 Pepe Jijón; Finca Soledad, TyOxy, 2nd Harvest - Ecuador",125g,56.95,USD,125.0,125g,455.6,https://www.seycoffee.com/products/2025-pepe-jijon-finca-soledad-tyoxy-2nd-harvest-ecuador
+U048,Sey,US,"2025 Mbature Family; Kamavindi Estate, Gesha - Kenya",125g,75.95,USD,125.0,125g,607.6,https://www.seycoffee.com/products/2025-mbature-family-kamavindi-estate-gesha-kenya
+U048,Sey,US,"2025 Pepe Jijon; Finca Soledad, TyOxy - Ecuador",125g,42.95,USD,125.0,125g,343.6,https://www.seycoffee.com/products/2025-pepe-jijon-finca-soledad-tyoxy-ecuador
+U048,Sey,US,2024 Estela Pitti; Los Cenizos - Panama,125g,75.95,USD,125.0,125g,607.6,https://www.seycoffee.com/products/2024-estela-pitti-los-cenizos-panama
+U048,Sey,US,2024 Finca Sophia; Lot #47 - Panama,125g,75.95,USD,125.0,125g,607.6,https://www.seycoffee.com/products/2024-finca-sophia-lot-47-panama
+U048,Sey,US,2024 Mbature Family; Kamavindi - Kenya,125g,75.95,USD,125.0,125g,607.6,https://www.seycoffee.com/products/2024-mbature-family-kamavindi-kenya
+U048,Sey,US,"2024 José Gallardo; Nuguo, Plano Plot - Panama",125g,75.95,USD,125.0,125g,607.6,https://www.seycoffee.com/products/2024-jose-gallardo-nuguo-plano-plot-panama
+U048,Sey,US,2024 Hacienda La Esmeralda; Mario Arriba - Panama,125g,65.95,USD,125.0,125g,527.6,https://www.seycoffee.com/products/2024-hacienda-la-esmeralda-mario-arriba-panama
+U048,Sey,US,2024 Nadeia Guerra x Lost Origin; Jaramillo - Panama,125g,61.95,USD,125.0,125g,495.6,https://www.seycoffee.com/products/2024-nadeia-guerra-x-lost-origin-jaramillo-panama
+U048,Sey,US,"2023 Pepe Jijon; Finca Soledad, Sidra - Ecuador",125g,42.95,USD,125.0,125g,343.6,https://www.seycoffee.com/products/2023-pepe-jijon-finca-soledad-sidra-ecuador
+U048,Sey,US,"2023 Pepe Jijon; Finca Soledad, Mejorado - Ecuador",125g,42.95,USD,125.0,125g,343.6,https://www.seycoffee.com/products/2023-pepe-jijon-finca-soledad-mejorado-ecuador
+U048,Sey,US,"2023 Pepe Jijon; Finca Soledad, Gesha - Ecuador",125g,56.95,USD,125.0,125g,455.6,https://www.seycoffee.com/products/2023-pepe-jijon-finca-soledad-gesha-ecuador
+U048,Sey,US,"2023 Hacienda La Esmeralda; Reina 41S, Gesha - Panama",125g,65.95,USD,125.0,125g,527.6,https://www.seycoffee.com/products/hacienda-la-esmeralda
+U048,Sey,US,"2023 The Lamastus Family; Elida Estate, Mina, Gesha, Natural - Panama",125g,61.95,USD,125.0,125g,495.6,https://www.seycoffee.com/products/the-lamastus-family-natural-gesha-2023
+U048,Sey,US,"2023 The Lamastus Family; Elida Estate, Plano, Gesha, Washed - Panama",125g,61.95,USD,125.0,125g,495.6,https://www.seycoffee.com/products/the-lamastus-family-washed-gesha-2023
+U048,Sey,US,Roasted Coffee - Recurring - 12 Installments,250g Box / 1,321.95,USD,250.0,250g,1287.8,https://www.seycoffee.com/products/roasted-coffee-recurring-12-installments
+U048,Sey,US,Roasted Coffee - Recurring - 12 Installments,2lb Bag / 1,790.95,USD,907.0,2lb,872.05,https://www.seycoffee.com/products/roasted-coffee-recurring-12-installments
+U048,Sey,US,Roasted Coffee - Recurring - 6 Installments,250g Box / 1,160.95,USD,250.0,250g,643.8,https://www.seycoffee.com/products/roasted-coffee-recurring-6-installments
+U048,Sey,US,Roasted Coffee - Recurring - 6 Installments,2lb Bag / 1,395.95,USD,907.0,2lb,436.55,https://www.seycoffee.com/products/roasted-coffee-recurring-6-installments
+U048,Sey,US,"2023 La Familia Morales Rivera; Cruz Loma, Cup of Excellence - Ecuador",125g,61.95,USD,125.0,125g,495.6,https://www.seycoffee.com/products/cruz-loma
+U048,Sey,US,"2023 La Familia Morales Rivera; Cruz Loma, Cup of Excellence - Ecuador",2lb,291.95,USD,907.0,2lb,321.89,https://www.seycoffee.com/products/cruz-loma
+U048,Sey,US,2022 La Palma Y El Tucan; Lot #029 - Colombia,125g,80.95,USD,125.0,125g,647.6,https://www.seycoffee.com/products/la-palma-y-el-tucan
+U048,Sey,US,"2022 Hacienda La Esmeralda; Lote Lino, Gesha, Washed - Panama",125g,61.95,USD,125.0,125g,495.6,https://www.seycoffee.com/products/lote-lino
+U048,Sey,US,"2022 Hacienda La Esmeralda; Lote Lino, Gesha, Washed - Panama",2lb,418.95,USD,907.0,2lb,461.91,https://www.seycoffee.com/products/lote-lino
+U048,Sey,US,"2022 Hacienda La Esmeralda; Lote Mario, Gesha, Natural - Panama",125g,65.95,USD,125.0,125g,527.6,https://www.seycoffee.com/products/lote-mario
+U048,Sey,US,"2022 Hacienda La Esmeralda; Lote Mario, Gesha, Natural - Panama",2lb,463.95,USD,907.0,2lb,511.52,https://www.seycoffee.com/products/lote-mario
+U048,Sey,US,"2022 The Lamastus Family; Elida Estate, EGN 207, Gesha, Natural - Panama",125g,56.95,USD,125.0,125g,455.6,https://www.seycoffee.com/products/the-lamastus-family-natural-gesha-2022
+U048,Sey,US,"2022 The Lamastus Family; Elida Estate, EGW 22-0359, Gesha, Washed - Panama",125g,56.95,USD,125.0,125g,455.6,https://www.seycoffee.com/products/the-lamastus-family-washed-gesha-2022
+U049,Shoebox,US,Honduras Fabio Caballero Jr. La Salvaje Gesha Washed,Drum - 125g,40.0,USD,125.0,125g,320.0,https://shoebox.coffee/products/honduras-fabio-caballero-jr-la-salvaje-gesha-washed
+U049,Shoebox,US,Seasoning Beans - 5lbs,Default Title,5.0,USD,2268.0,5lbs,2.2,https://shoebox.coffee/products/seasoning-beans-5lbs
+U060,Wonderstate,US,Kenya Kamavindi Gesha,100g,50.0,USD,100.0,100g,500.0,https://wonderstate.com/products/kenya-kamavindi-gesha-1
+U060,Wonderstate,US,Kenya Kamavindi Gesha,250g,91.0,USD,250.0,250g,364.0,https://wonderstate.com/products/kenya-kamavindi-gesha-1
+U064,Madcap Coffee,US,Winter Solstice (WS),8pk 8oz,188.95,USD,227.0,8oz,832.38,https://www.madcapcoffee.com/products/winter-solstice-wsx
+U064,Madcap Coffee,US,Hunapu (WS),8pk 8oz,203.95,USD,227.0,8oz,898.46,https://www.madcapcoffee.com/products/hunapu-ws
+U064,Madcap Coffee,US,Everyday Espresso,Default Title,517.95,USD,907.0,2 lb,571.06,https://www.madcapcoffee.com/products/everyday-espresso-setup
+U064,Madcap Coffee,US,All-in-One Espresso,Default Title,941.95,USD,2268.0,5 lb,415.32,https://www.madcapcoffee.com/products/all-in-one-espresso-setup
+U064,Madcap Coffee,US,Best of 2026,Default Title,117.95,USD,113.0,4 oz,1043.81,https://www.madcapcoffee.com/products/best-of-2026
+U064,Madcap Coffee,US,Pacamara La Gloria (WS),8pk - 8oz,210.95,USD,227.0,8oz,929.3,https://www.madcapcoffee.com/products/pacamaralg-ws
+U064,Madcap Coffee,US,Elefante (WS),8pk - 8oz,240.95,USD,227.0,8oz,1061.45,https://www.madcapcoffee.com/products/el-fante-ws
+U064,Madcap Coffee,US,Karinga (WS),8pk - 8oz,210.95,USD,227.0,8oz,929.3,https://www.madcapcoffee.com/products/karinga26-ws
+U064,Madcap Coffee,US,Rianjagi (WS),8pk - 8oz,203.95,USD,227.0,8oz,898.46,https://www.madcapcoffee.com/products/rianjagi26-ws
+U064,Madcap Coffee,US,Irvin Izaguirre (WS),8pk - 8oz,218.95,USD,227.0,8oz,964.54,https://www.madcapcoffee.com/products/irvinizaguirre-ws
+U064,Madcap Coffee,US,Mauricio Bravo (WS),8pk - 8oz,195.95,USD,227.0,8oz,863.22,https://www.madcapcoffee.com/products/mauriciobravo-ws
+U064,Madcap Coffee,US,Fraction (Half-Caff - WS),8pk - 8oz,161.95,USD,227.0,8oz,713.44,https://www.madcapcoffee.com/products/fraction-half-caff-ws
+U064,Madcap Coffee,US,Bolt (WS),8pk - 8oz,135.95,USD,227.0,8oz,598.9,https://www.madcapcoffee.com/products/bolt-ws
+U064,Madcap Coffee,US,Day Dream (WS),8pk - 8oz,161.95,USD,227.0,8oz,713.44,https://www.madcapcoffee.com/products/day-dream-ws
+U064,Madcap Coffee,US,Placebo (Decaf - WS),8pk - 8oz,158.95,USD,227.0,8oz,700.22,https://www.madcapcoffee.com/products/placebo-decaf-ws
+U065,Olympia Coffee Roasting,US,Panama Bambito Gesha,6 oz,65.0,USD,170.0,6 oz,382.35,https://www.olympiacoffee.com/products/bambito-gesha
+U072,Vibrant Coffee Roasters,US,Black Label Series Holiday Pack,,145.0,USD,113.0,4 oz,1283.19,https://www.vibrantcoffeeroasters.com/shop/p/holidaypack
+U073,Dayglow Coffee,US,Chevas Washed,Default Title,37.95,USD,100.0,shopify grams field: 100,379.5,https://dayglow.coffee/products/chevas-washed
+U073,Dayglow Coffee,US,R15,Default Title,32.95,USD,100.0,shopify grams field: 100,329.5,https://dayglow.coffee/products/r15
+U073,Dayglow Coffee,US,Four Bags,Default Title,86.95,USD,250.0,250g,347.8,https://dayglow.coffee/products/espresso-package
+U074,Ceremony Coffee Roasters,US,Decaf EA Ethiopia,Frac - 4oz/40cs,115.0,USD,113.0,4oz,1017.7,https://ceremonycoffee.com/products/decaf-colombia
+U074,Ceremony Coffee Roasters,US,Thesis,Frac - 4oz/40cs,120.0,USD,113.0,4oz,1061.95,https://ceremonycoffee.com/products/thesis
+U074,Ceremony Coffee Roasters,US,Antithesis,Frac - 4oz/40cs,120.0,USD,113.0,4oz,1061.95,https://ceremonycoffee.com/products/antithesis
+U074,Ceremony Coffee Roasters,US,Mass Appeal,Frac - 4oz/40cs,125.0,USD,113.0,4oz,1106.19,https://ceremonycoffee.com/products/mass-appeal
+U074,Ceremony Coffee Roasters,US,Destroyer,Frac - 4oz/40cs,120.0,USD,113.0,4oz,1061.95,https://ceremonycoffee.com/products/destroyer

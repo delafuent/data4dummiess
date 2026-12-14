@@ -1,0 +1,69 @@
+seller_id,name,type,city,canton,url,roasts_own,specialty_flag,exclusion_reason,found_via,market_country
+M001,Almanegra Café,tostador,Ciudad de México,CDMX,https://almanegra.cafe,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial); queromaiscafe.com.br/mx (tiendas monitoreadas),MX
+M002,Buna Café Rico,tostador,Ciudad de México,CDMX,https://buna.mx,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M003,Cucurucho Café,tostador,Ciudad de México,CDMX,https://cucuruchocafe.com,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M004,Dharma Café,tostador,Ciudad de México,CDMX,https://dharmacafe.com.mx,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M005,Blend Station,cafetería-tostador,Ciudad de México,CDMX,https://blendstation.com.mx,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M006,Café Negro Coyoacán,cafetería-tostador,Ciudad de México,CDMX,https://cafenegrocoyoacan.com,yes,yes,,queromaiscafe.com.br/mx (tiendas monitoreadas),MX
+M007,Exploradores de Café,tostador,,,https://exploradores.cafe,yes,yes,,queromaiscafe.com.br/mx (tiendas monitoreadas),MX
+M008,Gramo Café,tostador,,,https://gramocafe.com,yes,yes,,queromaiscafe.com.br/mx (tiendas monitoreadas),MX
+M009,Café Tal,cafetería-tostador,Guanajuato,GTO,https://www.cafe-tal.com.mx,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M010,Café Brújula,tostador,Oaxaca,OAX,https://cafebrujula.com,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M011,Cafeología,tostador,,,https://tienda.cafeologia.cafe,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M012,Volador Café,tostador,,,https://volador.mx,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M013,Porte Alto,finca-tostador,,VER,https://portealto.com,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M014,Finca Hamburgo,finca-tostador,Tapachula,CHIS,https://fincahamburgo.com,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M015,Finca Nuevo México,finca-tostador,,CHIS,https://fincanuevomexico.com,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M016,Capeltic,cooperativa-tostador,,CHIS,https://cafecapeltic.agrojusto.com,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M017,Café Chazaro,tostador,,VER,https://cafechazaro.com,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M018,Café Gila,tostador,,,https://cafegila.com,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M019,Café Tacaná,tostador,,CHIS,https://cafetacana.mx,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M020,Café Wadi,tostador,,,https://cafewadi.mx,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M021,Pólvora Café,tostador,,,https://www.polvoracafe.com,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M022,Tetecoloh,tostador,,,https://www.tetecoloh.com,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M023,Cardommo,tostador,,,https://www.cardommo.com,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M024,Café de Chiapas,tostador,,CHIS,https://cafedechiapas.mx,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M025,Café Aromas del Paraíso,tostador,,,https://cafearomasdelparaiso.com.mx,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M026,Café Flor de mi Corazón,tostador,,,https://cafeflordemicorazon.com.mx,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M027,Café Solo Dios,tostador,,,https://cafesolodios.com.mx,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M028,Café Don Justo,tostador,,VER,https://cafedonjusto.com.mx,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M029,Aroma HG,tostador,,,https://www.aromahg.com,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M030,Café Cumbre,tostador,,,https://www.cafecumbre.com,yes,yes,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M031,Café Andrade,tostador,,VER,https://cafeandrade.com,yes,partial,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M032,Cafés Basa de Córdoba,tostador,Córdoba,VER,https://www.cafecordoba.com.mx,yes,partial,,coffee.artfood.tv/mx (47 marcas con canal oficial); queromaiscafe.com.br/mx (tiendas monitoreadas),MX
+M033,Café La Flor de Córdoba,tostador,Córdoba,VER,https://www.cafelaflordecordoba.com,yes,partial,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M034,Gran Café de la Parroquia,cadena-tostador,Veracruz,VER,https://grancafedelaparroquia.com,yes,partial,,queromaiscafe.com.br/mx (tiendas monitoreadas),MX
+M035,La Parroquia de Veracruz,cadena-tostador,Veracruz,VER,https://laparroquiadeveracruz.com,yes,partial,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M036,Cafiver,tostador,,VER,https://tienda.cafiver.com,yes,partial,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M037,La Selva Café,cadena-tostador,,,https://laselvacafe.com,yes,partial,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M038,Café Boato,tostador,,,https://www.cafeboato.com,yes,partial,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M039,Café Blasón,tostador,,,https://www.cafeblason.com,yes,no,commercial / supermarket brand,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M040,Café San Felipe,tostador,,,https://www.cafesanfelipe.com,yes,no,commercial / foodservice brand,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M041,Café Combate,tostador,,,https://www.cafecombate.com,yes,no,commercial / supermarket brand,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M042,Caffenio,cadena-tostador,Hermosillo,SON,https://tienda.caffenio.com,yes,no,commercial chain (not specialty),coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M043,Café Punta del Cielo,cadena-tostador,,,https://puntadelcielo.com.mx,yes,no,commercial chain (not specialty),coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M044,Café Bola de Oro,tostador,Coatepec,VER,https://boladeoro.com.mx,yes,partial,,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M045,Café El Grande,tostador,,,https://cafeelgrande.com,yes,no,commercial brand,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M046,Café Marino,tostador,,,https://www.cafemarino.com.mx,yes,no,commercial brand,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M047,Café Royal,tostador,,,https://www.caferoyal.mx,yes,no,commercial brand,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M048,Café Capuchino Tampico,cafetería,Tampico,TAMPS,https://www.cafecapuchinotampico.com.mx,yes,no,commercial brand,coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M049,Sabormex,industrial,,,https://www.sabormex.com.mx,yes,no,industrial food company (not specialty),coffee.artfood.tv/mx (47 marcas con canal oficial),MX
+M050,Huupa Coffee,tostador,,,https://huupa.coffee,yes,yes,,web search (Finca Chelín retailer),MX
+M051,Camino a Comala,cafetería-tostador,Ciudad de México,CDMX,https://caminoacomala.com,yes,yes,,candidate list (project brief / researcher; press guides Time Out / Chilango / Food&Pleasure),MX
+M052,Café Curado,tostador,Ciudad de México,CDMX,https://cafecurado.com,yes,yes,,candidate list (project brief / researcher; press guides Time Out / Chilango / Food&Pleasure),MX
+M053,Chiquitito Café,cafetería-tostador,Ciudad de México,CDMX,https://chiquititocafe.com,yes,yes,,candidate list (project brief / researcher; press guides Time Out / Chilango / Food&Pleasure),MX
+M054,Quentin Café,cafetería,Ciudad de México,CDMX,https://quentin.mx,yes,yes,,candidate list (project brief / researcher; press guides Time Out / Chilango / Food&Pleasure),MX
+M055,Café Avellaneda,cafetería-tostador,Ciudad de México,CDMX,https://cafeavellaneda.com,yes,yes,,candidate list (project brief / researcher; press guides Time Out / Chilango / Food&Pleasure),MX
+M056,Tierra Garat,cadena-tostador,Ciudad de México,CDMX,https://tierragarat.com,yes,partial,chain,candidate list (project brief / researcher; press guides Time Out / Chilango / Food&Pleasure),MX
+M057,Ensueño Mixteco,tostador,,OAX,https://ensuenomixteco.com,yes,yes,,candidate list (project brief / researcher; press guides Time Out / Chilango / Food&Pleasure),MX
+M058,Cafe Estelar,tostador,Ciudad de México,CDMX,https://cafeestelar.com,yes,yes,,dailycoffeenews.com (Quentin's suppliers),MX
+M059,Mandrake Café,cafetería-tostador,Ciudad de México,CDMX,https://mandrakecafe.com,yes,yes,,candidate list (project brief / researcher; press guides Time Out / Chilango / Food&Pleasure),MX
+M060,Jaguar Coffee,tostador,NA,NA,https://www.jaguarcoffee.com.mx,yes,yes,,web search (MX specialty roasters online),MX
+M061,Momoto Café,tostador,Mérida,YUC,https://www.momotocafe.com,yes,yes,,web search (MX specialty roasters online),MX
+M062,Terra Mano,tostador,Querétaro,QRO,https://terra-mano.com,yes,yes,,web search (MX specialty roasters online),MX
+M063,Café Balam,cafetería-tostador,Aguascalientes,AGS,https://cafebalam.com,yes,yes,,web search (MX specialty roasters online),MX
+M064,Ámbar Café Especial,tostador,NA,NA,https://ambarcafeespecial.com,yes,yes,,web search (MX specialty roasters online),MX
+M065,Don Rogelio Café,tostador,Guadalajara,JAL,https://donrogeliocafe.com,yes,yes,,web search (MX specialty roasters online),MX
+M066,Trino Coffee Roasters,tostador,NA,NA,https://www.trinocoffeeroasters.com,yes,yes,,web search (MX specialty roasters online),MX
+M067,Rutas de Café,tostador,NA,NA,https://www.rutasdecafe.mx,yes,yes,,web search (MX specialty roasters online),MX
+M068,Manifesto,tostador,Mérida,YUC,https://manifesto.mx,yes,yes,,web search (MX specialty roasters online),MX

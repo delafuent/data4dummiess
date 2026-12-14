@@ -1,0 +1,91 @@
+round,qc_id,seller_id,product_name,in_scope,price,weight,origin,is_blend,variety,process,altitude,tasting_notes,roast_level,intended_use,species,decaf,organic,cupping_score,comment,fixed_in_final_data
+1,1,105,Coffee blend “Wiener”,yes,ok,ok,ok,ok,ok,wrong,ok,ok,missed,missed,ok,ok,ok,n.v.,'honey' taken from free text; 'Roasting degree: medium' and 'ideal for filter / French press / automatic' missed,yes
+1,2,88,Bustine monodose caffè liofilizzato,no (instant sticks),-,-,-,-,-,-,-,-,-,-,-,-,-,-,instant coffee kept as coffee,yes
+1,3,54,Tipico,yes,ok,ok,partial,wrong,ok,ok,ok,wrong,ok,ok,ok,ok,ok,n.v.,"'Brésil – Amérique Centrale – Afrique', 80/20 Arabica/Robusta read as single origin Brazil; phrase kept as note",yes
+1,4,49,Amore Kaffee,yes,ok,ok,ok,ok,ok,wrong,ok,missed,ok,ok,ok,ok,ok,n.v.,'honey' was a tasting note; notes only in running text,process yes; notes no
+1,5,75,Royal Arabica,yes,ok,ok,ok,ok,ok,wrong,ok,missed,missed,ok,ok,ok,ok,n.v.,"'Tannenhonig' -> honey process; 'mittlere Röstung', 'Gaumen:' not parsed",yes
+1,6,80,Costa Rica La Loma,yes,ok,ok,ok,ok,ok,ok,ok,ok,missed,ok,ok,ok,ok,n.v.,'mittlere bis helle Röstung' missed,yes
+1,7,105,Curry Annapurna 50g,no (spice),-,-,-,-,-,-,-,-,-,-,-,-,-,-,spice blend kept (category 'Spice blends' matched 'blend'),yes
+1,8,66,Sidamo (Single Origin),yes,ok,ok,ok,ok,missed,ok,ok,ok,missed,missed,ok,ok,ok,n.v.,"'Arabica (Heirloom)', 'Cinnamon' roast, 'Filterkaffee | French Press' missed",yes
+1,9,111,Keza,yes,ok,ok,ok,ok,missed,ok,ok,missed,ok,ok,ok,ok,ok,n.v.,'Red Bourbon' in running text; 'purple fruit and raisin notes',variety yes; notes no
+1,10,54,Bio Monsoon Malabar,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,n.v.,,
+1,11,105,Bockshornklee bio 80g,no (spice),-,-,-,-,-,-,-,-,-,-,-,-,-,-,,yes
+1,12,27,Mischung No. 3 Directtrade im Mehrweggebinde,yes,ok,n.v.,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,n.v.,bulk bucket with deposit; net weight not in stored text,
+1,13,57,Pastilles de nettoyage 2 phases,no (cleaning tablets),-,-,-,-,-,-,-,-,-,-,-,-,-,-,,yes
+1,14,44,Honduras Capucas entkoffeiniert (Decaf) - Abo,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,n.v.,subscription version of a one-off product: now merged into subscription_price_chf,yes
+1,15,105,Kuna Rio Verde Esmeraldas organic 100%,no (chocolate),-,-,-,-,-,-,-,-,-,-,-,-,-,-,,yes
+1,16,96,Office Coffee,"no (choice of 3 coffees, unidentified)",-,-,-,-,-,-,-,-,-,-,-,-,-,-,,yes
+1,17,105,Chimichurri Mix organic 40g,no (spice),-,-,-,-,-,-,-,-,-,-,-,-,-,-,,yes
+1,18,94,Koffein Probepaket,no (sample set of 5 coffees),-,-,-,-,-,-,-,-,-,-,-,-,-,-,,yes
+1,19,105,Vanille Madagaskar bio,no (spice),-,-,-,-,-,-,-,-,-,-,-,-,-,-,,yes
+1,20,140,Leodan Bautista – El Caliche – Honduras Espresso,yes,ok,ok,ok,ok,ok,ok,ok,wrong,missed,ok,ok,ok,ok,n.v.,heading 'So schmeckt El Caliche' kept as note; 'mittlere bis dunklere Röstung',yes
+1,21,55,Pérou - Finca La Chirimoya,yes,ok,ok,ok,ok,missed,ok,ok,ok,missed,ok,ok,ok,ok,n.v.,"'Gesha (Geisha) lavé', 'Torréfaction légère'",yes
+1,22,105,Mokkabohnen 90g,no (chocolate beans),-,-,-,-,-,-,-,-,-,-,-,-,-,-,,yes
+1,23,98,Blue Skies,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,n.v.,,
+1,24,105,Piquillo peppers smoked 255g,no (vegetables),-,-,-,-,-,-,-,-,-,-,-,-,-,-,,yes
+1,25,135,Miscela Suiso,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,n.v.,,
+1,26,19,Robusta Rocket Kaffee Bohnen,yes,ok,ok,ok,ok,wrong,ok,ok,ok,ok,ok,ok,ok,ok,n.v.,species Robusta stored as a variety,yes
+1,27,66,Morgenrot (Premium Blend),yes,ok,ok,ok,ok,ok,ok,ok,ok,missed,ok,ok,ok,ok,n.v.,'Full city',yes
+1,28,133,Brazil Pedra Azul Bio Medium roast,yes,ok,n.v.,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,n.v.,Squarespace variants give no weight; page text has none,
+1,29,36,Guatemala La Senda Pache Champagne,yes,ok,ok,ok,ok,missed,ok,ok,ok,ok,ok,ok,ok,ok,n.v.,'CULTIVAR Pache' not in vocabulary,yes
+1,30,15,Helvetas Classico,yes,ok,ok,missed,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,n.v.,'Herkunft: Mittel- und Südamerika',yes
+2,1,88,Exclusiv,yes,ok,wrong,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,"560 g = Shopify shipping weight, not stated on page",yes (now NA)
+2,2,7,Base Camp Espresso,yes,ok,ok,ok,ok,ok,ok,ok,missed,ok,ok,ok,ok,ok,ok,"description is only 'dark chocolate, prune jam, full body'",yes
+2,3,45,Hermano’s Strong Brew 250g,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,missed,wrong,ok,ok,ok,'ganz ohne Robusta' read as robusta; use only in running text,species yes; use no
+2,4,69,Mokka Orient,yes,ok,ok,ok,ok,wrong,partial,ok,ok,ok,missed,ok,ok,ok,ok,'Mokka' trade name as variety; 'Trockene Aufbereitung' missed; 'Geröstet für: Siebträger',yes
+2,5,106,Espresso Bio im Grossbrief,yes,ok,ok,partial,ok,wrong,ok,ok,ok,ok,ok,ok,ok,ok,ok,"soft hyphens ('Indi­en', 'Bra­si­li­en') hid countries; 'Sorte: 25% Robusta' as variety",yes
+2,6,2,POTTKORN Hüftgold,no (popcorn),-,-,-,-,-,-,-,-,-,-,-,-,-,-,,yes
+2,7,36,Decaf Espresso,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+2,8,154,Colombia Zarza Decaf,yes,ok,missed,ok,ok,ok,ok,ok,partial,ok,ok,ok,ok,ok,ok,weight only in the page's embedded JSON; 'a creamy body' kept as note,yes
+2,9,126,Los Pirineos Konka,yes,ok,ok,ok,ok,missed,ok,wrong,missed,ok,missed,ok,ok,ok,ok,'1 500 mètres' read as 500 m,"altitude, variety yes; notes, use no"
+2,10,45,Äthiopien Yirgacheffe Light Roast,yes,partial,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,1000 g variation price not returned by the Store API,
+2,11,68,Uganda 100g,yes,ok,ok,partial,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,blend 'Robusta aus Uganda und Arabica aus Brasilien',yes
+2,12,99,Cafiosa Amore Bohnen,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+2,13,154,Apas FT Blend,yes,ok,missed,ok,ok,ok,ok,ok,missed,ok,ok,ok,ok,ok,ok,,weight yes; notes no
+2,14,154,Monte Albán Decaf,yes,ok,missed,ok,ok,ok,ok,ok,missed,ok,ok,ok,ok,ok,ok,,yes
+2,15,88,Caffè monorigine – Honduras,no (Caffitaly capsules),-,-,-,-,-,-,-,-,-,-,-,-,-,-,,yes
+2,16,114,BATAK LINTONG,yes,ok,ok,ok,ok,ok,ok,ok,ok,missed,ok,ok,ok,ok,ok,'mittleren bis dunklen ... geröstet',yes
+2,17,96,Anokha - Indien,yes,ok,n.v.,ok,ok,ok,ok,missed,ok,ok,ok,ok,ok,ok,ok,'Höhe m.ü.M.: 1'050 - 1'200',yes
+2,18,14,Mexico (BIO),yes,ok,ok,ok,ok,ok,ok,ok,missed,ok,ok,ok,ok,ok,ok,'Haselnussnote im Abgang',
+2,19,15,Euro Bio Bravo Espresso Kaffee,yes,ok,ok,ok,ok,ok,ok,ok,wrong,ok,ok,ok,ok,ok,ok,origin words kept as notes,yes
+2,20,77,Vulcano,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+2,21,7,Colombia Decaf - espresso roast,yes,ok,ok,ok,ok,ok,ok,ok,missed,ok,ok,ok,ok,ok,ok,,yes
+2,22,68,Mexiko 500g,yes,ok,ok,ok,ok,ok,ok,ok,wrong,ok,ok,ok,ok,ok,ok,'zurückhaltender Säure' kept as note,yes
+2,23,2,BULLS Blue Edition Bio,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+2,24,106,Espresso (Café Noir),yes,ok,ok,missed,ok,wrong,ok,ok,ok,missed,ok,ok,ok,ok,ok,soft hyphens; '10% Robusta' as variety; 'Mitteldunkel',yes
+2,25,42,AROMAWERK #001 im KAFFEE-ZYLINDER / M,yes,ok,n.v.,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,catalogue tile only ('ab CHF 34'),
+2,26,65,Brazil - Fairtrade,yes,ok,n.v.,ok,ok,ok,wrong,ok,missed,ok,ok,ok,ok,ok,ok,'au naturel' (style) read as natural process; 'notes d’amande douce et de nougat',yes
+2,27,110,Janson Washed Geisha #232,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+2,28,56,Blend 1 / Espresso / Bio,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+2,29,49,Sunny Espresso,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+2,30,75,Viva,yes,ok,ok,missed,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,'Rohkaffees aus Zentral- und Südamerika',yes
+3,1,42,AROMAWERK #003 im KAFFEE-ZYLINDER / M,yes,ok,n.v.,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,catalogue tile only ('ab CHF 40'),
+3,2,126,Hambela,yes,ok,ok,ok,ok,ok,ok,wrong,partial,missed,missed,ok,ok,ok,ok,'entre 1 800 et 2 200 m' read as 2200; 'de nectarine'; 'Torréfié légèrement'; 'aussi bien en filtre qu’en espresso',"altitude, notes yes; roast, use no"
+3,3,106,Crema Bio Fair im Grossbrief,yes,ok,ok,missed,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,"origins only as adjectives ('Aromen Brasiliens, ... Indonesiens')",
+3,4,45,Äthiopien Dimtu (B2BGK),yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+3,5,54,333,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+3,6,102,Ethiopia Miju Farm Filter Profile,yes,ok,ok,ok,ok,ok,missed,ok,ok,ok,ok,ok,ok,ok,ok,'dry-processed',yes
+3,7,45,Crema Blend (B2BCaffetta),yes,ok,ok,partial,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,"'Mittel- & Südamerika, Afrika': Central America missed",yes
+3,8,10,El Botón - Kaffee für den Vollautomaten,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+3,9,103,Ethiopia Lalessa,yes,ok,ok,ok,ok,ok,ok,ok,missed,ok,ok,ok,ok,ok,ok,"'Ananas, Brombeere und Datteln' in prose",
+3,10,2,BULLS Red Bio Edition - Cafe Creme,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+3,11,106,DECOFF Bio Fair im Grossbrief,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+3,12,45,Brasil Matas De Minas (B2BGK),yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,15 varieties listed; the 8 in the vocabulary are extracted,
+3,13,2,BULLS Black Edition - Espresso,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+3,14,97,Finca Milan | Colombia,yes,ok,ok,ok,ok,ok,ok,ok,missed,ok,ok,ok,ok,ok,ok,'Geschmacksnoten |' (pipe separator),yes
+3,15,102,Honduras Aprolma Organic,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+3,16,143,Banko Gotiti Lot #1,yes,ok,ok,ok,ok,ok,ok,missed,ok,ok,ok,ok,ok,ok,ok,'1950-2100 metres',yes
+3,17,76,Aromatico Vollautomat,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+3,18,155,ESPRESSO HAUSMISCHUNG (Stadtrösterei),yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+3,19,133,Le Navigateur Bio,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,page text has no product information,
+3,20,99,Amaretti Morbidi Classici,no (biscuits),-,-,-,-,-,-,-,-,-,-,-,-,-,-,,yes
+3,21,75,Napoli,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+3,22,61,Espresso (Bivio),yes,ok,ok,ok,ok,ok,partial,wrong,ok,ok,ok,ok,ok,ok,ok,'unwashed' components missed; 1'769 m is the roastery altitude,yes
+3,23,101,Samba,yes,ok,n.v.,ok,ok,ok,missed,ok,missed,ok,ok,ok,ok,ok,ok,'natürlich verarbeiteten Bohnen'; notes in prose,
+3,24,121,NATURAL clean 500g,no (machine cleaner),-,-,-,-,-,-,-,-,-,-,-,-,-,-,,yes
+3,25,37,India Kerehaklu,yes,ok,ok,ok,ok,ok,ok,ok,missed,ok,ok,ok,ok,ok,ok,'red fruit notes' in prose,
+3,26,143,Burtukaana Danche Lot #9,yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,,
+3,27,55,Mexique - Décaféiné,yes,ok,ok,ok,ok,ok,ok,ok,missed,ok,ok,ok,ok,ok,ok,"'Rond, chocolaté'",
+3,28,48,Typica Libre Microlot,yes,ok,ok,ok,ok,ok,ok,ok,ok,wrong,ok,ok,ok,ok,ok,'Medium-Hell' read as light,yes
+3,29,93,Ticino (Radical Beans),yes,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,intended_use 'filter' comes from a grind variant (see limitations),
+3,30,2,Mocambo Suprema - Lungo,yes,ok,ok,partial,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,"'Herkunft:' block lists Brazil, Costa Rica, India on separate lines",

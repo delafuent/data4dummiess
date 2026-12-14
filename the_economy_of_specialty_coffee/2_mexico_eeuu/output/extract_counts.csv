@@ -1,0 +1,155 @@
+seller_id,n_products_found,n_coffee_products,n_excluded,excluded_by_reason
+M001,338,151,187,accessories / non-coffee: 152; capsules: 2; cold brew / RTD: 6; gift box / mixed set: 2; instant / soluble: 1; not coffee (other product): 24
+M002,74,15,59,accessories / non-coffee: 2; capsules: 3; cold brew / RTD: 1; gift box / mixed set: 9; not coffee (other product): 44
+M003,23,10,13,accessories / non-coffee: 7; not coffee (other product): 4; subscription without identified coffee: 2
+M004,0,0,0,
+M005,13,10,3,accessories / non-coffee: 3
+M006,109,4,105,accessories / non-coffee: 16; capsules: 1; cold brew / RTD: 11; duplicate listing (translation): 1; not coffee (other product): 76
+M007,123,25,98,accessories / non-coffee: 20; capsules: 1; gift box / mixed set: 10; not coffee (other product): 65; subscription without identified coffee: 2
+M008,32,10,22,accessories / non-coffee: 16; cold brew / RTD: 1; gift box / mixed set: 1; subscription without identified coffee: 4
+M009,13,8,5,accessories / non-coffee: 2; not coffee (other product): 3
+M010,18,11,7,accessories / non-coffee: 1; not coffee (other product): 6
+M011,23,17,6,accessories / non-coffee: 4; gift box / mixed set: 2
+M012,17,16,1,capsules: 1
+M013,6,6,0,
+M014,0,0,0,
+M015,5,4,1,gift box / mixed set: 1
+M016,21,4,17,cold brew / RTD: 2; duplicate listing (translation): 4; gift box / mixed set: 2; not coffee (other product): 9
+M017,0,0,0,
+M018,47,15,32,accessories / non-coffee: 3; capsules: 9; cold brew / RTD: 9; duplicate listing (translation): 3; not coffee (other product): 8
+M019,9,8,1,gift box / mixed set: 1
+M020,0,0,0,
+M021,28,18,10,accessories / non-coffee: 3; duplicate listing (translation): 2; not coffee (other product): 5
+M022,3,1,2,accessories / non-coffee: 2
+M023,10,10,0,
+M024,0,0,0,
+M025,13,11,2,gift box / mixed set: 2
+M026,0,0,0,
+M027,17,11,6,capsules: 1; duplicate listing (translation): 5
+M028,15,13,2,accessories / non-coffee: 1; gift box / mixed set: 1
+M029,0,0,0,
+M030,0,0,0,
+M031,2,1,1,not coffee (other product): 1
+M032,36,19,17,accessories / non-coffee: 8; duplicate listing (translation): 6; gift box / mixed set: 1; not coffee (other product): 2
+M033,25,11,14,accessories / non-coffee: 8; capsules: 2; gift box / mixed set: 2; instant / soluble: 1; not coffee (other product): 1
+M034,35,7,28,accessories / non-coffee: 4; instant / soluble: 1; not coffee (other product): 23
+M035,22,12,10,capsules: 1; duplicate listing (translation): 1; instant / soluble: 7; not coffee (other product): 1
+M036,120,40,80,capsules: 7; duplicate listing (translation): 3; gift box / mixed set: 12; green coffee: 13; instant / soluble: 17; not coffee (other product): 10; wholesale / bulk pack (> 10 kg): 18
+M037,12,12,0,
+M038,30,0,30,not coffee (other product): 30
+M039,0,0,0,
+M040,0,0,0,
+M041,0,0,0,
+M042,0,0,0,
+M043,0,0,0,
+M044,20,10,10,accessories / non-coffee: 7; cold brew / RTD: 1; not coffee (other product): 2
+M045,0,0,0,
+M046,0,0,0,
+M047,0,0,0,
+M048,0,0,0,
+M049,0,0,0,
+M050,32,14,18,accessories / non-coffee: 9; capsules: 1; gift box / mixed set: 5; not coffee (other product): 3
+M051,0,0,0,
+M052,0,0,0,
+M053,0,0,0,
+M054,9,8,1,gift box / mixed set: 1
+M055,0,0,0,
+M056,0,0,0,
+M057,0,0,0,
+M058,0,0,0,
+M059,0,0,0,
+M060,5,4,1,accessories / non-coffee: 1
+M061,5,5,0,
+M062,30,14,16,accessories / non-coffee: 11; duplicate listing (translation): 4; gift box / mixed set: 1
+M063,16,6,10,duplicate listing (translation): 9; not coffee (other product): 1
+M064,19,4,15,accessories / non-coffee: 11; gift box / mixed set: 2; not coffee (other product): 2
+M065,0,0,0,
+M066,5,3,2,cold brew / RTD: 1; duplicate listing (translation): 1
+M067,25,20,5,accessories / non-coffee: 1; duplicate listing (translation): 1; not coffee (other product): 3
+M068,51,18,33,accessories / non-coffee: 20; cold brew / RTD: 4; gift box / mixed set: 1; not coffee (other product): 8
+U001,155,75,80,accessories / non-coffee: 42; capsules: 2; cold brew / RTD: 1; drip bags: 1; gift box / mixed set: 19; not coffee (other product): 11; subscription without identified coffee: 4
+U002,117,60,57,accessories / non-coffee: 51; gift box / mixed set: 1; not coffee (other product): 5
+U003,228,177,51,accessories / non-coffee: 29; capsules: 1; duplicate listing (translation): 3; gift box / mixed set: 5; instant / soluble: 3; not coffee (other product): 8; subscription without identified coffee: 2
+U004,60,51,9,duplicate listing (translation): 1; gift box / mixed set: 4; not coffee (other product): 2; subscription without identified coffee: 2
+U005,77,29,48,accessories / non-coffee: 21; cold brew / RTD: 1; gift box / mixed set: 1; instant / soluble: 1; not coffee (other product): 21; subscription without identified coffee: 3
+U006,62,19,43,accessories / non-coffee: 19; capsules: 2; cold brew / RTD: 6; duplicate listing (translation): 1; gift box / mixed set: 9; not coffee (other product): 5; subscription without identified coffee: 1
+U007,170,55,115,accessories / non-coffee: 73; capsules: 8; gift box / mixed set: 29; not coffee (other product): 5
+U008,34,14,20,accessories / non-coffee: 15; instant / soluble: 1; not coffee (other product): 1; subscription without identified coffee: 3
+U009,181,131,50,accessories / non-coffee: 21; gift box / mixed set: 7; not coffee (other product): 12; subscription without identified coffee: 10
+U010,45,12,33,accessories / non-coffee: 30; not coffee (other product): 2; subscription without identified coffee: 1
+U011,48,17,31,accessories / non-coffee: 2; accessories / non-coffee (implausible price per kg): 1; cold brew / RTD: 1; instant / soluble: 2; not coffee (other product): 22; subscription version (price merged into subscription_price_chf): 2; subscription without identified coffee: 1
+U012,78,19,59,accessories / non-coffee: 10; instant / soluble: 4; not coffee (other product): 36; subscription version (price merged into subscription_price_chf): 4; subscription without identified coffee: 5
+U013,145,39,106,accessories / non-coffee: 68; cold brew / RTD: 12; duplicate listing (translation): 1; gift box / mixed set: 14; instant / soluble: 3; subscription without identified coffee: 8
+U014,121,111,10,accessories / non-coffee: 2; not coffee (other product): 4; subscription without identified coffee: 4
+U015,109,20,89,accessories / non-coffee: 31; capsules: 13; cold brew / RTD: 6; gift box / mixed set: 7; not coffee (other product): 20; subscription version (price merged into subscription_price_chf): 11; subscription without identified coffee: 1
+U016,34,24,10,accessories / non-coffee: 7; instant / soluble: 3
+U017,115,44,71,accessories / non-coffee: 59; cold brew / RTD: 1; gift box / mixed set: 3; not coffee (other product): 8
+U018,72,23,49,accessories / non-coffee: 6; cold brew / RTD: 1; gift box / mixed set: 1; not coffee (other product): 39; subscription without identified coffee: 2
+U019,35,33,2,accessories / non-coffee: 1; subscription without identified coffee: 1
+U020,36,20,16,accessories / non-coffee: 9; cold brew / RTD: 1; not coffee (other product): 2; subscription without identified coffee: 4
+U021,39,11,28,accessories / non-coffee: 25; gift box / mixed set: 2; subscription without identified coffee: 1
+U022,23,20,3,subscription without identified coffee: 3
+U023,60,17,43,accessories / non-coffee: 10; not coffee (other product): 31; subscription without identified coffee: 2
+U024,85,16,69,accessories / non-coffee: 40; gift box / mixed set: 3; instant / soluble: 10; not coffee (other product): 3; subscription without identified coffee: 13
+U025,48,13,35,accessories / non-coffee: 22; capsules: 1; cold brew / RTD: 1; gift box / mixed set: 2; not coffee (other product): 9
+U026,389,340,49,accessories / non-coffee: 30; capsules: 3; duplicate listing (translation): 6; gift box / mixed set: 6; not coffee (other product): 3; subscription without identified coffee: 1
+U027,58,51,7,accessories / non-coffee: 4; instant / soluble: 1; subscription without identified coffee: 2
+U028,226,144,82,accessories / non-coffee: 63; capsules: 2; drip bags: 2; gift box / mixed set: 11; instant / soluble: 2; not coffee (other product): 1; subscription without identified coffee: 1
+U029,99,47,52,accessories / non-coffee: 34; capsules: 2; gift box / mixed set: 4; green coffee: 3; not coffee (other product): 3; subscription without identified coffee: 6
+U030,52,14,38,accessories / non-coffee: 22; gift box / mixed set: 2; instant / soluble: 2; not coffee (other product): 1; subscription version (price merged into subscription_price_chf): 2; subscription without identified coffee: 9
+U031,157,47,110,accessories / non-coffee: 16; cold brew / RTD: 1; gift box / mixed set: 3; instant / soluble: 6; not coffee (other product): 84
+U032,37,9,28,accessories / non-coffee: 16; gift box / mixed set: 1; instant / soluble: 2; not coffee (other product): 3; subscription without identified coffee: 6
+U033,167,45,122,accessories / non-coffee: 5; gift box / mixed set: 3; not coffee (other product): 111; subscription without identified coffee: 3
+U034,61,15,46,accessories / non-coffee: 22; cold brew / RTD: 1; not coffee (other product): 23
+U035,228,187,41,accessories / non-coffee: 26; capsules: 2; cold brew / RTD: 1; gift box / mixed set: 1; not coffee (other product): 6; subscription without identified coffee: 5
+U036,75,48,27,accessories / non-coffee: 15; cold brew / RTD: 3; gift box / mixed set: 2; not coffee (other product): 5; subscription without identified coffee: 2
+U037,51,14,37,accessories / non-coffee: 13; capsules: 8; cold brew / RTD: 1; gift box / mixed set: 5; subscription without identified coffee: 10
+U038,750,346,404,accessories / non-coffee: 205; accessories / non-coffee (implausible price per kg): 1; capsules: 25; cold brew / RTD: 12; duplicate listing (translation): 3; gift box / mixed set: 12; instant / soluble: 7; not coffee (other product): 135; subscription without identified coffee: 4
+U039,85,51,34,accessories / non-coffee: 15; capsules: 1; cold brew / RTD: 1; gift box / mixed set: 4; instant / soluble: 10; not coffee (other product): 1; subscription without identified coffee: 2
+U040,145,32,113,accessories / non-coffee: 36; cold brew / RTD: 1; gift box / mixed set: 3; instant / soluble: 3; not coffee (other product): 66; subscription without identified coffee: 4
+U041,166,123,43,accessories / non-coffee: 27; cold brew / RTD: 1; duplicate listing (translation): 1; gift box / mixed set: 5; instant / soluble: 5; not coffee (other product): 4
+U042,25,14,11,accessories / non-coffee: 4; capsules: 1; instant / soluble: 3; subscription without identified coffee: 3
+U043,61,37,24,accessories / non-coffee: 10; capsules: 3; cold brew / RTD: 1; duplicate listing (translation): 2; gift box / mixed set: 2; not coffee (other product): 5; subscription without identified coffee: 1
+U044,750,657,93,accessories / non-coffee: 31; capsules: 2; duplicate listing (translation): 13; gift box / mixed set: 11; instant / soluble: 4; not coffee (other product): 2; subscription without identified coffee: 30
+U045,33,13,20,accessories / non-coffee: 14; instant / soluble: 1; not coffee (other product): 1; subscription without identified coffee: 4
+U046,104,93,11,accessories / non-coffee: 2; duplicate listing (translation): 3; gift box / mixed set: 2; not coffee (other product): 1; subscription version (price merged into subscription_price_chf): 2; subscription without identified coffee: 1
+U047,240,81,159,accessories / non-coffee: 115; capsules: 4; cold brew / RTD: 6; drip bags: 3; gift box / mixed set: 8; instant / soluble: 4; not coffee (other product): 14; subscription without identified coffee: 5
+U048,750,711,39,accessories / non-coffee: 5; capsules: 11; duplicate listing (translation): 16; gift box / mixed set: 2; not coffee (other product): 1; subscription without identified coffee: 4
+U049,153,147,6,accessories / non-coffee: 2; capsules: 2; duplicate listing (translation): 2
+U050,66,16,50,accessories / non-coffee: 9; gift box / mixed set: 3; instant / soluble: 2; not coffee (other product): 36
+U051,44,28,16,accessories / non-coffee: 12; not coffee (other product): 1; subscription without identified coffee: 3
+U052,128,34,94,accessories / non-coffee: 53; cold brew / RTD: 17; duplicate listing (translation): 1; gift box / mixed set: 18; not coffee (other product): 2; subscription without identified coffee: 3
+U053,109,70,39,accessories / non-coffee: 31; duplicate listing (translation): 2; not coffee (other product): 4; subscription without identified coffee: 2
+U054,178,9,169,accessories / non-coffee: 5; gift box / mixed set: 2; instant / soluble: 3; not coffee (other product): 158; subscription without identified coffee: 1
+U055,132,25,107,accessories / non-coffee: 6; capsules: 1; cold brew / RTD: 1; drip bags: 1; gift box / mixed set: 2; not coffee (other product): 93; subscription without identified coffee: 3
+U056,32,13,19,accessories / non-coffee: 9; gift box / mixed set: 1; instant / soluble: 1; subscription version (price merged into subscription_price_chf): 3; subscription without identified coffee: 5
+U057,185,112,73,accessories / non-coffee: 48; capsules: 2; instant / soluble: 14; not coffee (other product): 1; subscription without identified coffee: 8
+U058,94,19,75,accessories / non-coffee: 6; not coffee (other product): 60; subscription version (price merged into subscription_price_chf): 4; subscription without identified coffee: 5
+U059,92,30,62,accessories / non-coffee: 12; not coffee (other product): 50
+U060,110,26,84,accessories / non-coffee: 6; capsules: 1; gift box / mixed set: 5; not coffee (other product): 72
+U061,69,18,51,accessories / non-coffee: 32; cold brew / RTD: 2; gift box / mixed set: 2; instant / soluble: 4; not coffee (other product): 3; subscription version (price merged into subscription_price_chf): 7; subscription without identified coffee: 1
+U062,0,0,0,
+U063,282,185,97,accessories / non-coffee: 78; capsules: 4; cold brew / RTD: 1; not coffee (other product): 8; subscription without identified coffee: 6
+U064,124,37,87,accessories / non-coffee: 40; accessories / non-coffee (implausible price per kg): 2; cold brew / RTD: 4; duplicate listing (translation): 1; gift box / mixed set: 4; not coffee (other product): 31; subscription without identified coffee: 5
+U065,121,24,97,accessories / non-coffee: 23; capsules: 1; gift box / mixed set: 6; instant / soluble: 1; not coffee (other product): 65; subscription without identified coffee: 1
+U066,50,10,40,accessories / non-coffee: 27; cold brew / RTD: 1; gift box / mixed set: 1; not coffee (other product): 1; subscription without identified coffee: 10
+U067,47,16,31,accessories / non-coffee: 20; gift box / mixed set: 1; instant / soluble: 1; not coffee (other product): 1; subscription without identified coffee: 8
+U068,89,18,71,accessories / non-coffee: 45; capsules: 1; gift box / mixed set: 1; not coffee (other product): 7; subscription version (price merged into subscription_price_chf): 2; subscription without identified coffee: 15
+U069,41,8,33,accessories / non-coffee: 13; duplicate listing (catalogue tile of a product page): 6; gift box / mixed set: 6; not coffee (other product): 4; subscription without identified coffee: 4
+U070,71,13,58,accessories / non-coffee: 5; capsules: 1; cold brew / RTD: 1; instant / soluble: 2; not coffee (other product): 47; subscription without identified coffee: 2
+U071,24,13,11,accessories / non-coffee: 3; drip bags: 1; gift box / mixed set: 5; subscription without identified coffee: 2
+U072,45,22,23,accessories / non-coffee: 20; gift box / mixed set: 2; not coffee (other product): 1
+U073,111,62,49,accessories / non-coffee: 21; capsules: 1; gift box / mixed set: 2; not coffee (other product): 25
+U074,80,16,64,accessories / non-coffee: 8; instant / soluble: 4; not coffee (other product): 45; subscription without identified coffee: 7
+U075,0,0,0,
+U076,90,14,76,accessories / non-coffee: 42; capsules: 2; cold brew / RTD: 2; drip bags: 2; gift box / mixed set: 15; instant / soluble: 5; not coffee (other product): 8
+U077,29,17,12,accessories / non-coffee: 2; cold brew / RTD: 2; gift box / mixed set: 1; subscription without identified coffee: 7
+U078,0,0,0,
+U079,19,9,10,accessories / non-coffee: 9; subscription without identified coffee: 1
+U080,0,0,0,
+U081,47,14,33,accessories / non-coffee: 2; cold brew / RTD: 1; gift box / mixed set: 1; not coffee (other product): 29
+U082,45,26,19,accessories / non-coffee: 7; capsules: 1; cold brew / RTD: 2; duplicate listing (translation): 1; gift box / mixed set: 1; not coffee (other product): 6; subscription without identified coffee: 1
+U083,66,51,15,accessories / non-coffee: 10; cold brew / RTD: 1; not coffee (other product): 4
+U084,75,7,68,capsules: 2; drip bags: 3; not coffee (other product): 60; subscription without identified coffee: 3
+U085,0,0,0,
+U086,0,0,0,

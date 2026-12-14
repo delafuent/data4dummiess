@@ -1,0 +1,159 @@
+seller_id,name,type,city,canton,url,roasts_own,specialty_flag,exclusion_reason,found_via
+1,Beanatic Coffee Roasters,tostador,Hägglingen,AG,https://beanatic.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+2,Bulls Coffee,tostador,Brugg,AG,https://bulls-coffee.com/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+3,Hubertus Kaffee,tostador,Endingen,AG,https://www.hubertuskaffee.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+4,P. Graf Kaffeerösterei AG,tostador,Baden-Dättwil,AG,https://graf-kaffee.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+5,Don Camillo,tostador,Lenzburg,AG,https://don-camillo.coffee/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+6,BOHNUS Kaffeerösterei,tostador,Bünzen,AG,https://www.bohnus.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+7,Vertical Coffee Roasters,tostador,Unterlunkhofen,AG,https://www.vertical.coffee/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+8,PRINZBERG,tostador,Reinach,AG,https://prinzberg.com/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+9,Appenzeller Kaffee und Dessert,tostador,Herisau,AR,https://www.appenzellerkaffee.ch/kaffee,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+10,Kaffeemacher GmbH,tostador,Basel,BS,https://www.kaffeemacher.ch/kaffeeroesterei/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+11,La Columbiana,tostador,Basel,BS,https://www.lacolumbiana.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+12,Hænowitz & Page,tostador,Basel,BS,https://www.haenowitzpage.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+13,Moccaraba,tostador,Basel,BS,https://www.moccaraba.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+14,Kaffeerösterei Buser,tostador,Binningen,BL,https://buser-kaffee.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+15,Fritz Bertschi AG,tostador,Birsfelden,BL,https://www.bertschi-cafe.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+16,Delica AG,tostador,Birsfelden,BL,https://www.delica.com/de,yes,no,Migros industrial roaster (supermarket brand),kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+17,Caffè Barone,tostador,Gelterkinden,BL,https://www.caffe-barone.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+18,Kaffee Casablanca,tostador,Allschwil,BL,https://kaffeecasablanca.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+19,Adriano’s Bar & Café,tostador,Bern,BE,https://adrianos.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+20,Cafefaro SA,tostador,Biel-Bienne,BE,https://www.cafefaro.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+21,Cafethek,tostador,Wabern,BE,https://www.cafethek.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+22,Blaser Café AG,tostador,Bern,BE,https://www.blasercafe.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+23,H&R Gastro AG,tostador,Interlaken,BE,https://www.hr-kaffee.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+24,Die Showrösterei,tostador,Aarwangen,BE,https://www.showroesterei.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+25,Kafoj,tostador,Biel/Bienne,BE,https://kafoj.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+26,Kafischmitte,tostador,Langnau i.E,BE,https://www.kafischmitte.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+27,derkaffee GmbH,tostador,Rüedisbach,BE,https://www.derkaffee.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+28,Merkur Kaffee AG,tostador,Zollikofen,BE,NA,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+29,Giger Café AG,tostador,Zollikofen,BE,NA,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+30,ucc Coffee Switzerland AG,tostador,Zollikofen,BE,https://www.ucc-coffee.ch/,yes,no,industrial B2B roaster,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+31,G. Berger AG,tostador,Niederhünigen,BE,https://berger-kaffee.ch/?lang=de,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+32,Kolanda-Regina AG,tostador,Burgdorf,BE,https://www.kolanda-regina.ch/,yes,no,B2B gastronomy roaster,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+33,Cocuma caffè,tostador,Biel,BE,https://cocuma.ch/de/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+34,KAF ART Rösterei KLG,tostador,Langnau im Emmental,BE,https://www.kafart.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+35,Barista & more GmbH,tostador,Kappelen,BE,https://www.barista-and-more.ch/roasting,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+36,Ojo de Café,tostador,Bern,BE,https://www.ojodecafe.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+37,Drip Coffee GmbH,tostador,Bern,BE,https://driproasters.ch/?gad_source=1&gclid=Cj0KCQjwtsy1BhD7ARIsAHOi4xYeUXFKfXs0aLV5hOKDHearcTQXPymkJdyqOrpndoh0X4U0aVWWbFoaAs2mEALw_wcB,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+38,Rösterei Adelboden,tostador,Adelboden,BE,https://roestereiadelboden.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+39,Kaffee-Fabrik,tostador,Langenthal,BE,https://www.kaffee-fabrik.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+40,Burgdorfer Kaffee,tostador,Burgdorf,BE,https://b5togo.mycommerce.shop/Burgdorfer-Kaffee-&-Espresso-p202611155,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+41,Café Gold-Bach,tostador,Kaufdorf,BE,https://www.gold-bach-cafe.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+42,Aromawerk GmbH,tostador,Bern,BE,https://www.aromawerk.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+43,Kaffeerösterei Brosi,tostador,Worb,BE,NA,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+44,Simons Kaffee,tostador,Frutigen,BE,https://simons-kaffee.ch/pages/impressum-1,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+45,Rösterei & Café Heer,tostador,Thun,BE,https://roestereiheer.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+46,Bösigers Kafignuss KlG,tostador,Konolfingen,BE,https://www.kafignuss.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+47,Munzur Café Rösterei,tostador,Worb,BE,https://munzurcaferoesterei.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+48,Quimbaya,tostador,Bern,BE,https://www.quimbayacafe.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+49,Ferdinand Coffee,tostador,Bern,BE,https://ferdinand-coffee.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+50,Kaffeeplus,tostador,Bern,BE,https://www.kaffeeplus.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+51,swisscoffeehouse.ch gmbH,tostador,Bern,BE,NA,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+52,Belém Café Rösterei AG,tostador,Schüpfen,BE,https://belemcafe.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+53,MOA Caffè,tostador,Biel/Bienne,BE,https://moacaffe.com/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+54,Carasso,tostador,Genève,GE,https://www.carasso.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+55,Horace Café,tostador,Genève,GE,https://horacecafe.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+56,SOLO Kaffee GmbH,tostador,Flurlingen,ZH,https://solokaffee.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+57,Les Cafés Esperanza GmbH,tostador,La Verrerie,FR,https://esperanza.ch/de/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+58,Kaffeerösterei Linthof,tostador,Glarus,GL,https://www.linthof-kaffee.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+59,Les Cafés du Monde,tostador,Courchapoix,JU,https://www.cafedumonde.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+60,Kaffee Badilatti + Co. AG,tostador,Zizers,GR,https://cafe-badilatti.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+61,Bivio Rösterei GmbH,tostador,Chur,GR,https://bivio.coffee/de-de,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+62,Cafè Bernina,tostador,Zizers,GR,https://cafe-bernina.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+63,Rost AG,tostador,Kriens,LU,https://www.kaffee-knubel.ch/kontakt,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+64,La Semeuse SA,tostador,la Chaux-de-Fonds,NE,https://www.lasemeuse.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+65,Admir Cafés SA,tostador,Boudry,NE,https://admir-cafes.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+66,österei Maria-Rickenbach GmbH,tostador,Niederrickenbach,NW,http://roesterei-maria-rickenbach.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+67,Kaffeerösterei 13/15,tostador,Engelberg,OW,https://www.xn--kaffeersterei-1315-j3b.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+68,Kaffeemacherei Bohnenblühn,tostador,Schaffhausen,SH,http://bohnenbluehn.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+69,Kaffeerösterei Hosennen AG,tostador,Altendorf,SZ,https://hosennen-kaffee.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+70,Kaffee Rösterei Kessler,tostador,Siebnen,SZ,https://www.kafisack.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+71,Kaffeeroesterei-Senti,tostador,Solothurn,SO,https://www.kaffeeroesterei-senti.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+72,Bean Goose Coffee GmbH,tostador,Kestenholz,SO,https://www.beangoosecoffee.com/de/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+73,Turm Handels AG,tostador,St.Gallen,SG,https://www.turmkaffee.ch/de/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+74,A. Kuster Sirocco AG,tostador,Schmerikon,SG,https://www.sirocco.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+75,RickliS Kaffeerösterei,tostador,Uznach,SG,https://www.ricklis.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+76,Baumgartner & Co AG,tostador,St.Gallen,SG,https://baumgartnerkaffee.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+77,Cretti & Co.,tostador,Au,SG,https://www.cretti.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+78,G. Mannhart Gourmet-Kaffeerösterei,tostador,Flum,SG,https://gourmetkaffee.ch/gourmetkaffee-die-welt-des-kaffeegenusses/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+79,Kaffeehaus Zebraplatz GmbH,tostador,St. Gallen,SG,https://kaffeehaus.sg/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+80,Maillardos GmbH,tostador,Rheineck,SG,https://www.maillardos.ch/?_gl=1%2A1rpx1au%2A_up%2AMQ..&gclid=CjwKCAjw_4S3BhAAEiwA_64Yhtn0qod8_B3LPj-5nOT2TlFBF1kbZwK0GLFDeg8--rqbbQ19_HWhqxoCLvEQAvD_BwE,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+81,Kaffieggä,tostador,Bad Ragaz,SG,https://www.xn--kaffiegg-7za.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+82,Beyer Beans,tostador,St. Gallen,SG,https://www.beyerbeans.com/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+83,Sigma Coffee Roasters,tostador,Niederhelfenschwil,SG,https://sigmacoffee.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+84,ProTable,tostador,St. Gallen,SG,https://www.protable.ch/fine-food/kaffee-bei-pro-table,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+85,Jorges Rösterei,tostador,St. Gallen,SG,https://www.jorges-kafi.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+86,Gray Market,tostador,St. Gallen,SG,https://graymarket.ch/index-DE.html,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+87,Genuss-Schmiede,tostador,Rapperswil-Jona,SG,https://www.genuss-schmiede.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+88,Caffè Chicco d’Oro,tostador,Lugano-Barbengo,TI,https://chiccodoro.com/lang-de/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+89,Blum Kaffee,tostador,Frauenfeld,TG,https://www.blumkaffee.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+90,Cafés Cuendet Torréfaction SA,tostador,Gland,VD,https://cafesroger.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+91,Café Moccador SA,tostador,St-Pierre-de-Clages,VS,https://cafemoccador.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+92,Amici Caffè AG,tostador,Baar,ZG,https://www.amici.ch/de/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+93,Radical Beans,tostador,Zürich,ZH,https://www.hemmi.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+94,Röstlabor,tostador,Horgen,ZH,https://roestlabor.coffee/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+95,Beanwatch,tostador,Horgen,ZH,https://beanwatch.ch,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+96,Kaffeemanufaktur Zürich,tostador,Zürich,ZH,https://www.kaffeebrief.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+97,Jack Le Fleur,tostador,Zürich,ZH,https://jacklefleur.ch/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+98,Balloon Coffee Roasters,tostador,Forch,ZH,https://balloon.coffee/,yes,yes,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+99,Cafiosa AG,tostador,Pfäffikon ZH,ZH,https://cafiosa.ch/,yes,uncertain,,kaffeemacher.ch 'Alle Schweizer Kaffeeröstereien' list
+100,MAME Coffee,cafetería-tostador,Zürich,ZH,https://mame.coffee,yes,yes,,coffeefoundation.ch / trackoffee / barist.app guides
+101,miró manufactura de café,cafetería-tostador,Zürich,ZH,https://mirocoffee.co,yes,yes,,thewaytocoffee.com guide; zurichguru.com
+102,ViCAFE,cafetería-tostador,Zürich,ZH,https://vicafe.ch,yes,yes,,coffeefoundation.ch guide; zurichguru.com
+103,Stoll Kaffee,tostador,Zürich,ZH,https://stoll-kaffee.ch,yes,yes,,stilpunkte.de; thewaytocoffee.com; nume.ch
+104,Henauer Kaffee,tostador,Zürich,ZH,https://henauer.ch,yes,yes,,thewaytocoffee.com; zurichguru.com
+105,H. Schwarzenbach Kolonialwaren,tienda,Zürich,ZH,https://www.schwarzenbach.ch,yes,uncertain,,stilpunkte.de; zurichguru.com
+106,Café Noir,tostador,Zürich,ZH,https://www.cafe-noir.ch,yes,yes,,stilpunkte.de; zurichguru.com
+107,Desta's Coffee,tostador,Opfikon,ZH,https://destascoffee.ch,yes,yes,,stilpunkte.de
+108,Caffè Due Leoni,tostador,Adliswil,ZH,http://www.dueleoni.ch,yes,uncertain,,stilpunkte.de
+109,Hosoe Caffè,tostador,Zürich,ZH,http://hosoecaffe.ch,yes,yes,,stilpunkte.de
+110,Rose Coffee Roasters,tostador,Glattbrugg,ZH,https://rose-coffee.com,yes,yes,,trackoffee; thewaytocoffee.com roaster page
+111,Coffee Architects,tostador,Zürich,ZH,https://www.coffee-architects.com,yes,yes,,Swiss Roasting Championship results; thewaytocoffee.com
+112,Birchbach Coffee,tostador,Zürich,ZH,https://www.birchbach.coffee,yes,yes,,thewaytocoffee.com guide
+113,Dritta,tostador,Zürich,ZH,https://dritta.ch,yes,yes,,zurichguru.com
+114,Kaffeepur,tostador,Zürich,ZH,https://kaffeepur.ch,yes,yes,,zurichguru.com
+115,Bean Bank,tienda,Zürich,ZH,https://beanbank.ch,unknown,yes,,zurichguru.com
+116,Coffee Addict,tienda,Zürich,ZH,https://coffee-addict.ch,unknown,yes,,zurichguru.com
+117,Nappi Kaffi,tostador,NA,ZH,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+118,BONDADE Coffee,tostador,Zürich,ZH,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+119,PINKY Coffee,tostador,Herrliberg,ZH,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+120,Four Hundred (MG),tostador,Hitzkirch,LU,https://fourhundredcoffee.com,yes,yes,,trackoffee; thewaytocoffee.com roaster page
+121,El Imposible Roasters,tostador,Horw,LU,https://www.roasters.ch,yes,yes,,thewaytocoffee.com guide
+122,Der Kaffee-Sommelier (Willy Zemp),tostador,Doppleschwand,LU,http://www.willyzemp.ch,yes,yes,,stilpunkte.de; roestpost.ch
+123,Rast Kaffee,tostador,Ebikon,LU,https://www.rast.ch,yes,uncertain,,web search (Luzern roasters)
+124,Hochstrasser Kaffeerösterei,tostador,Luzern,LU,https://www.hochstrasser.ch,yes,uncertain,,luzern.com POI search
+125,Utopia Coffee,tostador,Gland,VD,https://utopiacoffee.ch,yes,yes,,barist.app guide; letemps.ch
+126,The Goodlife Coffee Company,cafetería-tostador,Lausanne,VD,https://thegoodlifecoffee.com,yes,yes,,coffeefoundation.ch / trackoffee guides
+127,Vaga Bon Café,cafetería-tostador,Lausanne,VD,https://www.vagaboncafe.ch,yes,yes,,bauernbetrieb.de guide; thewaytocoffee.com
+128,CaféOli,tostador,Villette (Lavaux),VD,https://cafeoli.ch,yes,yes,,web search FR 'torréfaction café de spécialité Suisse'
+129,Zahno Cafés de Spécialité,tostador,Lausanne,VD,NA,yes,yes,,letemps.ch article (no website found)
+130,Kooka Coffee,tostador,Denges,VD,NA,yes,yes,,bauernbetrieb.de guide (no website found)
+131,Chronic.,tostador,Chêne-Bourg,GE,https://chronic.ch,yes,yes,,bauernbetrieb.de; nume.ch guides
+132,Boréal Coffee,cafetería-tostador,Carouge,GE,https://borealcoffee.ch,yes,yes,,coffeefoundation.ch guide; immobilier.ch
+133,TORPEDO Coffee,tostador,La Verrerie,FR,https://www.torpedocoffee.org,yes,yes,,web search FR
+134,MUYU Coffee Roasters,cafetería-tostador,Locarno,TI,https://muyu.coffee,yes,yes,,barist.app; trackoffee; tio.ch
+135,Caffè Suiso,tostador,Curio,TI,https://www.caffesuiso.ch,yes,yes,,web search IT 'torrefazione caffè specialty Svizzera'
+136,Torrefazione Caffè Ferrini,tostador,Cadro,TI,https://caffeferrini.ch,yes,uncertain,,web search IT
+137,Caffè Carlito,tostador,Losone,TI,https://www.carlito.ch,yes,uncertain,,ascona-locarno.com; nume.ch
+138,Black & Blaze,tostador,Fürstenau,GR,https://blackandblaze.com,yes,yes,,galaxus.ch article; thewaytocoffee.com
+139,Quintacoira Kaffeerösterei,tostador,NA,GR,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+140,PATAP Kaffee,tostador,Riehen,BS,https://patap.ch,yes,yes,,roestpost.ch; thewaytocoffee.com
+141,somos café,tostador,Basel,BS,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+142,bullet&beans | kaffeerösterei riehen,tostador,Riehen,BS,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+143,Roasticious,tostador,NA,NA,https://roasticious.com,yes,yes,,barist.app guide
+144,Berghaus & Rösterei Schwefelberg,tostador,Schwefelbergbad,BE,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+145,Code Brew Beans,tostador,NA,NA,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+146,Kupferbohne,tostador,NA,NA,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+147,ISULE Coffee,tostador,NA,NA,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+148,LE PEDALEUR,tostador,NA,NA,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+149,Torracafé,tostador,NA,NA,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+150,Glarner Kaffeebar & Rösterei,cafetería-tostador,NA,GL,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+151,Café Tacuba,tostador,NA,NA,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+152,Caffè Uno Espressobars & Rösterei,cafetería-tostador,NA,NA,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+153,Suave Kaffee,tostador,NA,NA,NA,yes,yes,,roestpost.ch marketplace (no own site found)
+154,Röstpost,tienda,NA,NA,https://roestpost.ch,no,yes,,web search; marketplace of Swiss micro-roasters
+155,Stadtrösterei,tostador,NA,NA,https://stadtroesterei.ch,yes,yes,,web search DE 'Spezialitätenkaffee Rösterei Schweiz'
+156,Masaba Coffee,tostador,Savosa,TI,NA,yes,yes,,kaffeemacher list via web search (no website found)
+157,Caffè Créor,tostador,Lugano-Barbengo,TI,NA,yes,yes,,tio.ch (no website found)
+158,Ex Machina,cafetería-tostador,Nyon,VD,NA,yes,yes,,web search FR (no website found)

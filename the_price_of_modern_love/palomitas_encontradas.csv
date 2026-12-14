@@ -1,0 +1,5 @@
+city,item,price_local,currency,date,source,note
+mexico city,palomitas medianas (cinépolis),87,MXN,2026-01-16,https://www.tusbuenasnoticias.com/noticias/actualidad/2026/01/16/55766-cuanto-cuestan-los-combos-en-cinepolis-en-2026-y-que-incluyen,prensa
+são paulo,pipoca média (cinemark),25,BRL,2026-05-12,https://clubedapipoca.com/preco-da-pipoca-nos-cinemas-de-sao-paulo/,blog con encuesta propia
+lisbon,pipocas médias (cinemas nos),4.50,EUR,2026-10-29,https://4gnews.pt/se-vais-aos-cinemas-nos-lembra-te-desta-data-e-poupa-ate-110-ano-em-pipocas/,prensa citando web de NOS
+bogotá,crispeta grande 150 g (cine colombia domicilios),28900,COP,2026-12-14,https://domicilios.cinecolombia.com/productos/confiteria/crispeta-grande,tamaño grande y a domicilio: no comparable
