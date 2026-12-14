@@ -1,4 +1,4 @@
-# data4dummies
+# data4dummiess
 
 Open data and code behind the **Data for Dummies** posts: short, visual explainers of everyday economics,
 built from data we collect ourselves. Every publication has its own folder with the scripts, the final
