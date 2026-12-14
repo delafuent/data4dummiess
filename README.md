@@ -8,6 +8,7 @@ datasets, the analysis and the images that were posted, so anyone can check the 
 |---|---|---|
 | The economy of specialty coffee | [`the_economy_of_specialty_coffee/`](the_economy_of_specialty_coffee/) | Prices of 21 508 specialty-coffee offers (7 242 coffees, 209 sellers) scraped in Switzerland, Mexico and the United States in December 2026, plus hedonic price regressions: what makes a coffee expensive? |
 | The price of modern love | [`the_price_of_modern_love/`](the_price_of_modern_love/) | What the same date (cinema, dinner, drinks, taxi) costs in 15 cities, in US dollars and in hours of minimum wage. |
+| Why is every movie so long now? | [`why_is_every_movie_so_long_now/`](why_is_every_movie_so_long_now/) | Median length of 451 755 feature films on IMDb, 1930-2025: the typical film still runs about 90 minutes, but the films people watch and the year's hits got longer. |
 
 More publications will be added as new folders.
 
