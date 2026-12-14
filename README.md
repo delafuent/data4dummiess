@@ -10,6 +10,7 @@ datasets, the analysis and the images that were posted, so anyone can check the 
 | The price of modern love | [`the_price_of_modern_love/`](the_price_of_modern_love/) | What the same date (cinema, dinner, drinks, taxi) costs in 15 cities, in US dollars and in hours of minimum wage. |
 | Why is every movie so long now? | [`why_is_every_movie_so_long_now/`](why_is_every_movie_so_long_now/) | Median length of 451 755 feature films on IMDb, 1930-2025: the typical film still runs about 90 minutes, but the films people watch and the year's hits got longer. |
 | Are movie critics out of touch? | [`are_movie_critics_out_of_touch/`](are_movie_critics_out_of_touch/) | IMDb rating vs Metacritic metascore (from Wikidata, CC0) for 10 236 feature films, 1930-2025: the two scores move together, but audiences grade more gently, most of all for action films. |
+| How much is your master's degree worth? | [`how_much_is_your_masters_degree_worth/`](how_much_is_your_masters_degree_worth/) | Earnings of master's (or doctoral) graduates vs bachelor's in 39 countries (OECD Education at a Glance), by age and field of study, plus the tertiary premium by sector in the EU (Eurostat SES 2022). |
 
 More publications will be added as new folders.
 
