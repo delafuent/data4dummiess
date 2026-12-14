@@ -45,7 +45,7 @@ SOURCE = ("data: audience = imdb rating (imdb non-commercial datasets); critics 
           "as recorded on wikidata (cc0). both read 14 dec 2026. 10,236 feature films (1930-2025) with both scores "
           "and at least 1,000 imdb ratings.")
 
-def post(name, num, title, subtitle, draw, note, legend=None):
+def post(name, num, title, subtitle, draw, note, legend=None, source=None):
     title, subtitle, note = title.lower(), subtitle.lower(), note.lower()
     for f, (W, H) in FORMATS.items():
         s = 0.86 if f == "1x1" else 1
@@ -67,7 +67,7 @@ def post(name, num, title, subtitle, draw, note, legend=None):
             y -= 44 / H
         nt = wrap(note, int(84 / s))
         box_h = (21 * s * 1.38 * (nt.count("\n") + 2) + 56) / H
-        src = wrap(SOURCE, int(92 / s))
+        src = wrap(source or SOURCE, int(92 / s))
         src_h = (15 * s * 1.4 * (src.count("\n") + 1) + 40) / H
         bottom = src_h + box_h + 30 / H
         draw(fig, [M, bottom, 1 - 2 * M, y - bottom - 10 / H], s)
@@ -170,29 +170,60 @@ post("by_decade", 3, "critics love the classics more than we do",
      legend=[("critics higher", VIOLET), ("audiences higher", ORANGE)])
 
 # ---------------------------------------------------------------- 4. biggest disagreements
+POSTERS = HERE / "posters"   # not in the repo: posters belong to their studios (see README)
+def poster_file(title):
+    slug = "".join(ch if ch.isalnum() else "_" for ch in title.lower()).strip("_")
+    for ext in (".jpg", ".jpeg", ".png", ".webp"):
+        p = POSTERS / (slug + ext)
+        if p.exists(): return p
+    return None
+
+def show_poster(fig, title, x, y, w, h):
+    """draw the poster (fit to a 2:3 box, centre-cropped) with its top-left corner at figure coords (x, y)"""
+    ax = fig.add_axes([x, y - h, w, h]); ax.set_axis_off()
+    p = poster_file(title)
+    if p is None:
+        ax.add_patch(plt.Rectangle((0, 0), 1, 1, color=GRID, transform=ax.transAxes))
+        return
+    from PIL import Image
+    im = Image.open(p).convert("RGB")
+    W0, H0 = im.size; target = 2 / 3
+    if W0 / H0 > target:
+        nw = int(H0 * target); im = im.crop(((W0 - nw) // 2, 0, (W0 - nw) // 2 + nw, H0))
+    else:
+        nh = int(W0 / target); im = im.crop((0, (H0 - nh) // 2, W0, (H0 - nh) // 2 + nh))
+    ax.imshow(im, aspect="auto", interpolation="lanczos")
+
 def table(fig, rect, s):
     W, H = fig.get_size_inches() * DPI
     x0, y0, w, h = rect
     y = y0 + h
     blocks = [("audiences loved it, critics didn't", ORANGE, top[top.side == "audience"].head(5)),
               ("critics loved it, audiences didn't", VIOLET, top[(top.side == "critics") & (top.title != "Snow White")].head(5))]
+    row = min(72 * s, (h * H - 2 * 68 * s - 22 * s) / 10)   # row height in px, fits the space
+    ph = row - 8 * s      # poster height in px
+    pw = ph * 2 / 3
+    tx = x0 + (pw + 18 * s) / W
     for head, col, d in blocks:
         fig.text(x0, y, head, ha="left", va="top", fontfamily=SANS, fontweight="bold", fontsize=px(24 * s), color=col)
-        y -= 46 * s / H
-        fig.text(x0 + w * 0.70, y + 4 / H, "imdb", ha="right", va="top", fontfamily=MONO, fontsize=px(15 * s), color=INK2)
-        fig.text(x0 + w, y + 4 / H, "metascore", ha="right", va="top", fontfamily=MONO, fontsize=px(15 * s), color=INK2)
-        y -= 30 * s / H
+        y -= 42 * s / H
+        fig.text(x0 + w * 0.74, y, "imdb", ha="right", va="top", fontfamily=MONO, fontsize=px(15 * s), color=INK2)
+        fig.text(x0 + w, y, "metascore", ha="right", va="top", fontfamily=MONO, fontsize=px(15 * s), color=INK2)
+        y -= 26 * s / H
         for r in d.itertuples():
-            fig.text(x0, y, f"{r.title.lower()} ({r.year})", ha="left", va="top", fontfamily=SANS, fontsize=px(22 * s), color=INK)
-            fig.text(x0 + w * 0.70, y, f"{r.imdb_rating:.1f}", ha="right", va="top", fontfamily=SANS, fontweight="bold", fontsize=px(22 * s), color=INK)
-            fig.text(x0 + w, y, f"{r.metascore:.0f}", ha="right", va="top", fontfamily=SANS, fontweight="bold", fontsize=px(22 * s), color=INK)
-            y -= 40 * s / H
-        y -= 36 * s / H
+            show_poster(fig, r.title, x0, y, pw / W, ph / H)
+            mid = y - ph / 2 / H
+            fig.text(tx, mid, f"{r.title.lower()} ({r.year})", ha="left", va="center", fontfamily=SANS, fontsize=px(22 * s), color=INK)
+            fig.text(x0 + w * 0.74, mid, f"{r.imdb_rating:.1f}", ha="right", va="center", fontfamily=SANS, fontweight="bold", fontsize=px(22 * s), color=INK)
+            fig.text(x0 + w, mid, f"{r.metascore:.0f}", ha="right", va="center", fontfamily=SANS, fontweight="bold", fontsize=px(22 * s), color=INK)
+            y -= row / H
+        y -= 22 * s / H
 post("biggest_disagreements", 4, "the biggest disagreements",
      "among films with at least 100,000 imdb ratings.",
      table,
      "imdb is out of 10, metascore out of 100: multiply imdb by 10 to compare. we left out snow white (2025): "
-     "its 2.2 on imdb came with a wave of protest ratings, so it says more about that than about taste.")
+     "its 2.2 on imdb came with a wave of protest ratings, so it says more about that than about taste.",
+     source=SOURCE.replace("10,236 feature films (1930-2025) with both scores and at least 1,000 imdb ratings.", "posters: (c) their studios and distributors, shown small for commentary."))
 
 # ---------------------------------------------------------------- 5. method
 def method(fig, rect, s):

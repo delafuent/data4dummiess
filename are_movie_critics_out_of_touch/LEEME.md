@@ -25,3 +25,5 @@ Largometrajes 1930–2025, 40–300 min, no adultos, ≥1.000 valoraciones en IM
 - Cobertura de Wikidata incompleta: no todas las películas tienen metascore registrado.
 - Snow White (2025) se excluye de la lista de desacuerdos: su 2,2 en IMDb vino con una ola de valoraciones de protesta.
 - Licencias: IMDb uso no comercial; Wikidata CC0. Descarga: 14-12-2026.
+
+El post 04 muestra los pósters de las películas, que pertenecen a sus estudios y distribuidoras; los archivos de pósters no están en el repo. Para renderizarlo, ponlos en posters/ (ver 03_posts.py).
