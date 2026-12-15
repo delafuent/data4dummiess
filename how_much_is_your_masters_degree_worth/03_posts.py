@@ -114,7 +114,10 @@ def hbars(d, val, lab, fmt, xmax, ticks, tickfmt, colors, label_px=17, name_w=17
 
 # 1. by country
 c = cty[cty.REF_AREA != "BRA"].sort_values("premium_pct").assign(name=lambda x: x.REF_AREA.map(NAMES))
-cols = [INK if r in ("OECD", "EU25") else (ORANGE if r in ("CHE", "ESP", "MEX", "USA") else VIOLET) for r in c.REF_AREA]
+LATAM = {"ARG", "MEX", "CRI", "CHL", "BRA"}
+EUROPE = {"LUX", "POL", "GBR", "EST", "DEU", "IRL", "LVA", "CHE", "SVK", "NOR", "BEL", "SWE", "LTU", "CZE", "DNK", "ESP",
+          "SVN", "GRC", "BGR", "NLD", "FIN", "HUN", "ITA", "FRA", "AUT"}
+cols = [INK if r in ("OECD", "EU25") else (ORANGE if r in LATAM else (VIOLET if r in EUROPE else NEON)) for r in c.REF_AREA]
 o = cty.set_index("REF_AREA")
 post("by_country", 1, "how much is your master's degree worth?",
      f"in the oecd, full-time workers with a master's earn {o.loc['OECD','premium_pct']:.0f}% more than those with a "
@@ -123,7 +126,7 @@ post("by_country", 1, "how much is your master's degree worth?",
      "each bar compares the typical earnings of a worker with a master's (or doctorate) to one with a bachelor's, "
      "same country, ages 25-64, full-time. +22% = a master's earns 1.22 times a bachelor's. latest year available "
      "(2022-2025; greece 2018). brazil left out: its last data is from 2015.",
-     legend=[("averages", INK), ("ch, es, mx, us", ORANGE), ("other countries", VIOLET)])
+     legend=[("average", INK), ("latin america", ORANGE), ("europe", VIOLET), ("other", NEON)])
 
 # 2. by age
 ag = age.assign(name=lambda x: x.REF_AREA.map(NAMES)).iloc[::-1].reset_index(drop=True)
