@@ -1,0 +1,8 @@
+rows (product x size): 783, products: 570, brands: 32
+model sample: 732 rows, 540 products, 21 brands with 8+ products; r2 0.89
+median price per 30 ml: cleanser $6, toner $6, sunscreen $15, mask $15, exfoliant $18, moisturizer $21, serum $28, face oil $53, eye cream $98
+doubling the size changes the price per ml by -35%
+brand premium vs cosrx (same type, size, ingredients): lowest e.l.f. x0.6, highest tatcha x2.9
+brands: e.l.f. x0.6, skin1004 x0.8, medicube x0.9, pixi x0.9, beauty of joseon x0.9, naturium x1.0, cosrx x1.0, cocokind x1.1, timeless x1.2, first aid beauty x1.4, peach & lily x1.5, glow recipe x1.9, ole henriksen x2.0, farmacy x2.2, tula x2.3, skinfix x2.5, sunday riley x2.6, herbivore x2.6, peter thomas roth x2.7, dermalogica x2.9, tatcha x2.9
+ingredients (x price per ml, 95% ci): centella x0.86 [0.74-0.99], salicylic acid x0.89 [0.80-0.99], snail mucin x0.90 [0.77-1.05], ceramides x0.93 [0.84-1.04], niacinamide x0.96 [0.88-1.05], hyaluronic acid x1.01 [0.93-1.10], tranexamic acid x1.06 [0.83-1.35], peptides x1.07 [0.98-1.18], vitamin c x1.09 [0.98-1.20], squalane x1.10 [0.95-1.28], retinoid x1.20 [1.06-1.35], glycolic/lactic x1.21 [1.04-1.41]
+vitamin c serums: 20 products, per 30 ml $17 to $118

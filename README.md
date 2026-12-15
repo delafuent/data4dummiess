@@ -14,6 +14,7 @@ datasets, the analysis and the images that were posted, so anyone can check the 
 | When did everyone become a runner? | [`when_did_everyone_become_a_runner/`](when_did_everyone_become_a_runner/) | Worldwide Google Trends interest in running vs yoga, pilates, padel and crossfit (2004-2026), searches for run clubs and parkrun, and London Marathon ballot applications (2011-2027 races). |
 | The internet's obsession with red flags | [`the_internets_obsession_with_red_flags/`](the_internets_obsession_with_red_flags/) | Worldwide Google Trends searches for red flag, green flag, gaslighting, love bombing and toxic relationship (2004-2026), Google Books Ngram frequencies of the same phrases (1900-2022), and "red flag" posts in r/datingoverthirty via the Arctic Shift archive. |
 | Entry-level jobs that require experience | [`entry_level_jobs_that_require_experience/`](entry_level_jobs_that_require_experience/) | Hacker News hiring threads 2011-2026: senior mentions vs junior, years of experience asked + paris snapshot (france travail). |
+| The economics of skincare | [`the_economics_of_skincare/`](the_economics_of_skincare/) | 570 products from 37 brand stores: price per ml, brand premium, vitamin C serums, which ingredients cost more. |
 
 More publications will be added as new folders.
 
