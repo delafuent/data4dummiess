@@ -13,7 +13,7 @@ datasets, the analysis and the images that were posted, so anyone can check the 
 | How much is your master's degree worth? | [`how_much_is_your_masters_degree_worth/`](how_much_is_your_masters_degree_worth/) | Earnings of master's (or doctoral) graduates vs bachelor's in 39 countries (OECD Education at a Glance), by age and field of study, plus the tertiary premium by sector in the EU (Eurostat SES 2022). |
 | When did everyone become a runner? | [`when_did_everyone_become_a_runner/`](when_did_everyone_become_a_runner/) | Worldwide Google Trends interest in running vs yoga, pilates, padel and crossfit (2004-2026), searches for run clubs and parkrun, and London Marathon ballot applications (2011-2027 races). |
 | The internet's obsession with red flags | [`the_internets_obsession_with_red_flags/`](the_internets_obsession_with_red_flags/) | Worldwide Google Trends searches for red flag, green flag, gaslighting, love bombing and toxic relationship (2004-2026), Google Books Ngram frequencies of the same phrases (1900-2022), and "red flag" posts in r/datingoverthirty via the Arctic Shift archive. |
-| Entry-level jobs that require experience | [`entry_level_jobs_that_require_experience/`](entry_level_jobs_that_require_experience/) | Hacker News hiring threads 2011-2026: senior mentions vs junior, years of experience asked. |
+| Entry-level jobs that require experience | [`entry_level_jobs_that_require_experience/`](entry_level_jobs_that_require_experience/) | Hacker News hiring threads 2011-2026: senior mentions vs junior, years of experience asked + paris snapshot (france travail). |
 
 More publications will be added as new folders.
 

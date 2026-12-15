@@ -194,7 +194,56 @@ post("not_just_hn", 4, "it's not just hacker news",
      source="data: indeed hiring lab, 'the labor market is tilting toward seniority' (23 jul 2026) and "
             "'experience requirements have tightened amid the tech hiring freeze' (30 jul 2025).")
 
-# ---------------------------------------------------------------- 5. method
+
+# ---------------------------------------------------------------- 5-6. paris (france travail, snapshot)
+FT_DATE = "15 dec 2026"
+ft = pd.read_csv(HERE / "data" / "france_travail_paris_2026-12-15.csv")
+ft["stated"] = ft.exp_lt1 + ft.exp_1to3 + ft.exp_gt3
+for c in ("exp_lt1", "exp_1to3", "exp_gt3"): ft[c + "_pct"] = ft[c] / ft.stated * 100
+FT_SOURCE = (f"data: france travail (candidat.francetravail.fr), job offers in paris (75) posted on france travail itself, "
+             f"counts by experience asked, read on {FT_DATE}. a snapshot of open offers, not a trend.")
+EXP = [("exp_lt1_pct", "less than 1 year", NEON), ("exp_1to3_pct", "1 to 3 years", VIOLET), ("exp_gt3_pct", "more than 3 years", ORANGE)]
+
+def stacked(rows, label_w=330, bar_h=0.62, fs=19):
+    def draw(fig, rect, s):
+        lw = label_w * s / 1080
+        ax = fig.add_axes([rect[0] + lw, rect[1], rect[2] - lw, rect[3]], facecolor=BG)
+        n = len(rows)
+        for i, (_, r) in enumerate(rows.iterrows()):
+            yy = n - 1 - i; left = 0
+            for col, _, colr in EXP:
+                v = r[col]
+                ax.barh(yy, v, left=left, height=bar_h, color=colr, zorder=2, linewidth=0)
+                if v >= 7:
+                    ax.text(left + v / 2, yy, f"{v:.0f}%", ha="center", va="center", fontfamily=SANS, fontweight="bold",
+                            fontsize=px(fs * 0.85 * s), color=BG if colr != NEON else INK)
+                left += v
+            ax.text(-2, yy, r.group_en, ha="right", va="center", fontfamily=SANS, fontsize=px(fs * s), color=INK)
+        ax.set_xlim(0, 100); ax.set_ylim(-0.6, n - 0.4)
+        ax.set_xticks([]); ax.set_yticks([])
+        style(ax, s)
+    return draw
+
+a = ft.set_index("code")
+post("paris_too", 5, "in paris, too",
+     f"of {int(a.loc['ALL','stated']):,} job offers in paris that say how much experience they want, only "
+     f"{a.loc['ALL','exp_lt1_pct']:.0f}% ask for less than a year. for managerial jobs, {a.loc['9','exp_lt1_pct']:.0f}%.",
+     stacked(ft[ft.group != "domain"].assign(group_en=["all jobs", "managerial (cadre)", "non-managerial"]), label_w=300, bar_h=0.5, fs=22),
+     f"each bar splits the offers that state the experience they want (100%). france travail is france's public "
+     f"employment service; we read the counts from its own search filters on {FT_DATE}. "
+     f"{int(a.loc['ALL','offers_total'] - a.loc['ALL','stated']):,} more offers don't say.",
+     legend=[(lab, col) for _, lab, col in EXP], source=FT_SOURCE)
+
+dom = ft[(ft.group == "domain") & (ft.stated >= 50)].sort_values("exp_gt3_pct", ascending=False)
+post("paris_by_job", 6, "it depends a lot on the job",
+     f"in paris, {a.loc['M18','exp_gt3_pct']:.0f}% of it and telecom offers ask for more than 3 years. in secretarial work, "
+     f"{a.loc['M16','exp_lt1_pct']:.0f}% take people with less than a year.",
+     stacked(dom),
+     f"same france travail offers, split by job family (only families with 50+ offers that state the experience asked). "
+     f"sorted by the share asking for more than 3 years.",
+     legend=[(lab, col) for _, lab, col in EXP], source=FT_SOURCE)
+
+# ---------------------------------------------------------------- 7. method
 def method(fig, rect, s):
     W, H = fig.get_size_inches() * DPI
     x0, y0, w, h = rect
@@ -203,7 +252,7 @@ def method(fig, rect, s):
         "each top-level comment is one job post, usually one company: 93,719 posts in total.",
         "we searched each post for words: senior (sr., staff, principal), junior (entry level, new grad, early career) and 'x years'.",
         "it's a word count, not a reading: 'senior' may describe the team, and big companies list many roles in one post.",
-        "hacker news leans to us tech startups, so we checked the trend against indeed's data, which points the same way.",
+        "hacker news leans to us tech startups, so we checked it against indeed (us) and france travail (paris), which point the same way.",
     ]
     cols = [ORANGE, VIOLET, INK, ORANGE, VIOLET]
     y = y0 + h - 6 / H
@@ -214,6 +263,6 @@ def method(fig, rect, s):
         fig.text(x0 + 64 * s / W, y - 2 / H, tw, ha="left", va="top", fontfamily=SANS, fontsize=px(24 * s), color=INK, linespacing=1.3)
         y -= (max(n * 24 * s * 1.45, 46 * s) + 24 * s) / H
 
-post("how_we_did_it", 5, "how we did it", "five steps, zero formulas.", method,
+post("how_we_did_it", 7, "how we did it", "five steps, zero formulas.", method,
      "'entry level, 3+ years required' is not just a meme: in tech, the jobs that train beginners are a "
      "thin slice (about 4%) of a shrinking pie.")

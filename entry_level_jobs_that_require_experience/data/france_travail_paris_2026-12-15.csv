@@ -1,0 +1,25 @@
+group,code,group_en,offers_total,exp_lt1,exp_1to3,exp_gt3
+all,ALL,all jobs,3119,193,1386,649
+qualification,9,managers and professionals (cadre),621,15,231,286
+qualification,0,non-managerial (non cadre),2498,178,1153,363
+domain,M,accounting and admin,141,3,60,68
+domain,B,arts and crafts,13,2,5,4
+domain,C,banking and insurance,47,4,24,9
+domain,F,construction,201,7,83,71
+domain,D,retail and sales,416,22,219,52
+domain,E,communication and media,44,2,20,13
+domain,M14,consulting,31,2,8,11
+domain,M13,executive management,4,0,3,1
+domain,A,farming and green spaces,18,3,6,6
+domain,G,hotels and restaurants,364,37,230,37
+domain,C15,real estate,45,2,20,4
+domain,H,industry,152,5,58,56
+domain,M18,it and telecom,243,6,57,166
+domain,I,installation and maintenance,206,11,114,45
+domain,M17,marketing,61,1,24,25
+domain,M15,human resources,70,4,36,18
+domain,J,health,238,6,76,5
+domain,M16,secretarial and assistant,116,21,54,13
+domain,K,personal and public services,592,51,226,33
+domain,L,performing arts,14,1,8,3
+domain,N,transport and logistics,103,3,53,9

@@ -7,3 +7,6 @@ hn_who_is_hiring_monthly.csv: one row per monthly 'ask hn: who is hiring?' threa
   senior = \b(senior|sr\.|staff engineer|principal engineer|staff software)\b
   years = 1-25 before 'years ... experience' or after 'experience ... '; minimum per post. downloaded 14 dec 2026.
 indeed_hiring_lab_context.csv: figures quoted from indeed hiring lab posts (urls in the file), not computed by us.
+france_travail_paris_2026-12-15.csv: candidat.francetravail.fr/offres/recherche, lieux=75D, offers posted on france travail only
+  (partner sites excluded), read 15 dec 2026. counts from the search filters: experience (moins de 1 an / 1 a 3 ans / plus de 3 ans;
+  the rest is 'non renseignee'), by qualification (cadre 9 / non cadre 0) and by domaine professionnel. snapshot of open offers.
