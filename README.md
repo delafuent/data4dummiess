@@ -16,6 +16,7 @@ datasets, the analysis and the images that were posted, so anyone can check the 
 | Entry-level jobs that require experience | [`entry_level_jobs_that_require_experience/`](entry_level_jobs_that_require_experience/) | Hacker News hiring threads 2011-2026: senior mentions vs junior, years of experience asked + paris snapshot (france travail). |
 | The economics of skincare | [`the_economics_of_skincare/`](the_economics_of_skincare/) | 570 products from 37 brand stores: price per ml, brand premium, vitamin C serums, which ingredients cost more. |
 | Is analog coming back? | [`is_analog_coming_back/`](is_analog_coming_back/) | Worldwide Google Trends searches (2004-2026) for film cameras, instax, vinyl records, record players, cassettes, walkmans, flip phones, alarm clocks, CD players, iPods and DVDs: what came back and what didn't. |
+| An ode to Kendall Roy | [`an_ode_to_kendall_roy/`](an_ode_to_kendall_roy/) | who reddit talks about after each succession episode, and in what tone (550,700 comments + the guardian). |
 
 More publications will be added as new folders.
 
